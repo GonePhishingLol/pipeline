@@ -13,6 +13,7 @@ import (
 	"gonephishing/services"
 )
 
+// new repo
 func main() {
 	var (
 		mode = flag.String("mode", "poll", "Mode: 'once' for single collection, 'poll' for continuous polling")

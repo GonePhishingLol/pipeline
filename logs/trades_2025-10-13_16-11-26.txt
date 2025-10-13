@@ -1,0 +1,84 @@
+Polymarket Trade Watcher - Started at 2025-10-13 16:11:26
+Threshold: $100.00
+=                                                                               =
+
+🚨 LARGE TRADE ALERT - 2025-10-13 16:11:29
+💰 Value: $690.00
+📊 Market: Mariners vs. Blue Jays
+📈 Side: BUY
+📏 Size: 750
+💵 Price: 0.920000
+👤 Wallet: 0x3672C7cC02b4A1c57D3CA1DC4Eb3303A8eebedBD
+🔗 Transaction: 0xd24db2d586356e62e2fca0ff5cb9dc77a210d636191537c379f54bdd729bd7ab
+⏰ Time: 2025-10-13 16:11:29
+
+🚨 LARGE TRADE ALERT - 2025-10-13 16:11:31
+💰 Value: $107.45
+📊 Market: Bills vs. Falcons
+📈 Side: BUY
+📏 Size: 307
+💵 Price: 0.350000
+👤 Wallet: 0x0d3b10b8eAC8b089C6e4A695e65d8E044167C46b
+🔗 Transaction: 0x0b3a9882d59f4cfee71329e4ba64481d9ecbd9bd1f958afd9503b8bd421ea48a
+⏰ Time: 2025-10-13 16:11:31
+
+🚨 LARGE TRADE ALERT - 2025-10-13 16:11:31
+💰 Value: $1033.50
+📊 Market: Bills vs. Falcons
+📈 Side: BUY
+📏 Size: 1590
+💵 Price: 0.650000
+👤 Wallet: 0x53757615dE1c42b83F893b79d4241A009Dc2aEeA
+🔗 Transaction: 0x1e4315d7d9f6ee6124282c1b1c9eee4f6360e84f2c04cc066146eb027413cd74
+⏰ Time: 2025-10-13 16:11:31
+
+🚨 LARGE TRADE ALERT - 2025-10-13 16:11:31
+💰 Value: $3277.04
+📊 Market: Mariners vs. Blue Jays
+📈 Side: BUY
+📏 Size: 3562
+💵 Price: 0.920000
+👤 Wallet: 0x3672C7cC02b4A1c57D3CA1DC4Eb3303A8eebedBD
+🔗 Transaction: 0x0378fbfff0332805e16922d8b63175fdbcbb66c6b91b19de42a202c4e3dfef48
+⏰ Time: 2025-10-13 16:11:31
+
+🚨 LARGE TRADE ALERT - 2025-10-13 16:11:31
+💰 Value: $556.50
+📊 Market: Bills vs. Falcons
+📈 Side: BUY
+📏 Size: 1590
+💵 Price: 0.350000
+👤 Wallet: 0x0d3b10b8eAC8b089C6e4A695e65d8E044167C46b
+🔗 Transaction: 0x1e4315d7d9f6ee6124282c1b1c9eee4f6360e84f2c04cc066146eb027413cd74
+⏰ Time: 2025-10-13 16:11:31
+
+🚨 LARGE TRADE ALERT - 2025-10-13 16:11:31
+💰 Value: $799.20
+📊 Market: Will the price of Bitcoin be above $126,000 on October 14?
+📈 Side: BUY
+📏 Size: 800
+💵 Price: 0.999000
+👤 Wallet: 0x77c323D28790842aA71Bb6fEE8f726c03D134BA8
+🔗 Transaction: 0xac51a4553a17b54036c0ffa99eb83de1eec164e738e1467e2a56e940aa0f7410
+⏰ Time: 2025-10-13 16:11:31
+
+🚨 LARGE TRADE ALERT - 2025-10-13 16:11:31
+💰 Value: $199.55
+📊 Market: Bills vs. Falcons
+📈 Side: BUY
+📏 Size: 307
+💵 Price: 0.650000
+👤 Wallet: 0x8E271ED58f6b2BA458A5B46f37Dc8a6B06A90EE1
+🔗 Transaction: 0x0b3a9882d59f4cfee71329e4ba64481d9ecbd9bd1f958afd9503b8bd421ea48a
+⏰ Time: 2025-10-13 16:11:31
+
+🚨 LARGE TRADE ALERT - 2025-10-13 16:11:31
+💰 Value: $284.96
+📊 Market: Mariners vs. Blue Jays
+📈 Side: BUY
+📏 Size: 3562
+💵 Price: 0.080000
+👤 Wallet: 0x53757615dE1c42b83F893b79d4241A009Dc2aEeA
+🔗 Transaction: 0x0378fbfff0332805e16922d8b63175fdbcbb66c6b91b19de42a202c4e3dfef48
+⏰ Time: 2025-10-13 16:11:31
+

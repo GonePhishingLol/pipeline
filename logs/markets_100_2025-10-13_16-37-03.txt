@@ -1,0 +1,1208 @@
+100 Markets Collection - 2025-10-13 16:37:03
+Total markets collected: 100
+=================================================================================
+
+Market 1:
+  ID: 12
+  Question: Will Joe Biden get Coronavirus before the election?
+  Condition ID: 0xe3b423dfad8c22ff75c9899c4e8176f628cf4ad4caa00481764d320e7415f7a9
+  Category: US-current-affairs
+  Closed: true
+  Created At: 2020-10-02 16:10:01
+  Volume: 32257.445115
+  Liquidity: 0
+  Order Min Size: 0.00
+  UMA Resolution Status: 
+
+Market 2:
+  ID: 17
+  Question: Will Airbnb begin publicly trading before Jan 1, 2021?
+  Condition ID: 0x44f10d1cd5aaed4b7ae0b5edb76790f54f45dc0bcaa86831c83d865c774fbb90
+  Category: Tech
+  Closed: true
+  Created At: 2020-10-02 19:20:04
+  Volume: 89665.252158
+  Liquidity: 0
+  Order Min Size: 0.00
+  UMA Resolution Status: 
+
+Market 3:
+  ID: 18
+  Question: Will a new Supreme Court Justice be confirmed before Nov 3rd, 2020?
+  Condition ID: 0x3e0524de013d9dc359f5eb370773f25de2f03d3200294cfd0fa7dac2f399d101
+  Category: US-current-affairs
+  Closed: true
+  Created At: 2020-10-02 19:20:04
+  Volume: 43279.456005
+  Liquidity: 0
+  Order Min Size: 0.00
+  UMA Resolution Status: 
+
+Market 4:
+  ID: 19
+  Question: Will Kim Kardashian and Kanye West divorce before Jan 1, 2021?
+  Condition ID: 0x9b946f54f3428aafc308c33aa04a943fe13a011bdac9a9b66e1ba16c416ca256
+  Category: Pop-Culture 
+  Closed: true
+  Created At: 2020-10-02 19:20:04
+  Volume: 22067.475119
+  Liquidity: 0.179651
+  Order Min Size: 0.00
+  UMA Resolution Status: 
+
+Market 5:
+  ID: 20
+  Question: Will Coinbase begin publicly trading before Jan 1, 2021?
+  Condition ID: 0x5d1a1ab716fd06943441fe27cde0089651ce769bec55e191b6953468a0e9f0d0
+  Category: Crypto
+  Closed: true
+  Created At: 2020-10-02 19:20:04
+  Volume: 116803.377183
+  Liquidity: 0.367501
+  Order Min Size: 0.00
+  UMA Resolution Status: 
+
+Market 6:
+  ID: 36
+  Question: What will the price of Bitcoin be on November 4th, 2020?
+  Condition ID: 0xd903891c2b9046cae14615afc4c5245370143503f7b2dfc13919acee07a1696d
+  Category: Crypto
+  Closed: true
+  Created At: 2020-10-02 20:00:04
+  Volume: 59755.804763
+  Liquidity: 0
+  Order Min Size: 0.00
+  UMA Resolution Status: 
+
+Market 7:
+  ID: 40
+  Question: Will Trump win the 2020 U.S. presidential election?
+  Condition ID: 0xf2e631ea675c5b09caea0bf65cf7887e25907af2657c8c907f02d9afbff20d05
+  Category: US-current-affairs
+  Closed: true
+  Created At: 2020-10-09 17:00:08
+  Volume: 10802601.987023
+  Liquidity: 68.283267
+  Order Min Size: 0.00
+  UMA Resolution Status: 
+
+Market 8:
+  ID: 42
+  Question: Will there be an Emergency Use Authorization (EUA) granted for a COVID-19 vaccine prior to Nov 3 2020?
+  Condition ID: 0xfa8cc293e14872fca0c7e8b240360683e392e1d7a4b5ac7616b1f7e50c454ad2
+  Category: Coronavirus
+  Closed: true
+  Created At: 2020-10-12 22:00:05
+  Volume: 21881.05833
+  Liquidity: 0
+  Order Min Size: 0.00
+  UMA Resolution Status: 
+
+Market 9:
+  ID: 43
+  Question: What will the total value locked (TVL) in DeFi be at the end of 2020, according to DefiPulse?
+  Condition ID: 0x7333b6e016f7f60d86f15f11ed0b41b69deec0b6d73b86933639b1f39a545d87
+  Category: Crypto
+  Closed: true
+  Created At: 2020-10-12 22:00:05
+  Volume: 46944.579746
+  Liquidity: 4.601742
+  Order Min Size: 0.00
+  UMA Resolution Status: 
+
+Market 10:
+  ID: 44
+  Question: What will the USD price of Filecoin ($FIL) be on November 17th, 2020?
+  Condition ID: 0xb2eecb8d14e871c5b82a3b037fc5f8b703c218e41aa578c8e870244585b9db78
+  Category: Crypto
+  Closed: true
+  Created At: 2020-10-12 22:00:05
+  Volume: 69947.098531
+  Liquidity: 190.134841
+  Order Min Size: 0.00
+  UMA Resolution Status: 
+
+Market 11:
+  ID: 46
+  Question: Will Drake release a new studio album before the end of 2020?
+  Condition ID: 0x3afe074f2b831c7a4b6817a2a0121e143db78b59f18c1e5ae5957ba53899c1aa
+  Category: Pop-Culture 
+  Closed: true
+  Created At: 2020-10-12 22:00:05
+  Volume: 31841.386373
+  Liquidity: 0
+  Order Min Size: 0.00
+  UMA Resolution Status: 
+
+Market 12:
+  ID: 47
+  Question: Which party will win Florida in the 2020 presidential election?
+  Condition ID: 0xc64973cf7a20b3b114af9d918960f47cd1a70f2119819f7a434dfedc977560f0
+  Category: US-current-affairs
+  Closed: true
+  Created At: 2020-10-12 22:00:05
+  Volume: 243053.252109
+  Liquidity: 0
+  Order Min Size: 0.00
+  UMA Resolution Status: 
+
+Market 13:
+  ID: 48
+  Question: How many confirmed Coronavirus cases will there be at EOY in the USA?
+  Condition ID: 0x15ab6203f3d170e3db1282986f2bf38f6d17e63ba4ae8393d05ba5902ebb42db
+  Category: Coronavirus
+  Closed: true
+  Created At: 2020-10-12 22:00:05
+  Volume: 72112.484035
+  Liquidity: 1.937475
+  Order Min Size: 0.00
+  UMA Resolution Status: 
+
+Market 14:
+  ID: 56
+  Question: Who will win the 2020 MLB World Series?
+  Condition ID: 0x49f8ecc29c12ec5ed2a5085bb152b052dc8d5611389f0f2ffe66390404a9b782
+  Category: Pop-Culture 
+  Closed: true
+  Created At: 2020-10-20 18:20:05
+  Volume: 107601.586423
+  Liquidity: 0
+  Order Min Size: 0.00
+  UMA Resolution Status: 
+
+Market 15:
+  ID: 57
+  Question: Will Dharma’s Phase 1 Retroactive UNI Distribution proposal pass?
+  Condition ID: 0xde12c76b349c3b90ed4855ad22ee2e6f794b5c440de91388d86ace1dd0da358f
+  Category: Crypto
+  Closed: true
+  Created At: 2020-10-21 21:00:05
+  Volume: 35661.941003
+  Liquidity: 0
+  Order Min Size: 0.00
+  UMA Resolution Status: 
+
+Market 16:
+  ID: 59
+  Question: Will there be a federal charge filed against Hunter Biden before 2021?
+  Condition ID: 0x1eb44a4bc1927ce53afd89826def6b5752eaeb384726b4eb4ff31349b1e6523f
+  Category: US-current-affairs
+  Closed: true
+  Created At: 2020-10-21 21:00:06
+  Volume: 127476.154269
+  Liquidity: 0.13149
+  Order Min Size: 0.00
+  UMA Resolution Status: 
+
+Market 17:
+  ID: 63
+  Question: Will BTC break $15k before 2021?
+  Condition ID: 0x7b02c10a310f38be83ae0dbbb5caa96722a69ae1488b1ac5c2003bccd70ac021
+  Category: Crypto
+  Closed: true
+  Created At: 2020-10-22 16:50:03
+  Volume: 224706.488667
+  Liquidity: 0
+  Order Min Size: 0.00
+  UMA Resolution Status: 
+
+Market 18:
+  ID: 64
+  Question: Will Khabib win his UFC 254 Fight?
+  Condition ID: 0x128dd10748d92137d5057bed92b6c187c0a000a9a94f1a75d4a618b09eac629b
+  Category: Pop-Culture 
+  Closed: true
+  Created At: 2020-10-23 21:10:04
+  Volume: 17497.115264
+  Liquidity: 0
+  Order Min Size: 0.00
+  UMA Resolution Status: 
+
+Market 19:
+  ID: 65
+  Question: Will 538 outperform The Economist in forecasting the 2020 Presidential Election?
+  Condition ID: 0xdc9bc87850a00c051c902f6d10355ec6412a08a56aa2e81b59beb3e9b80a11b3
+  Category: US-current-affairs
+  Closed: true
+  Created At: 2020-10-27 17:35:06
+  Volume: 81312.461764
+  Liquidity: 0
+  Order Min Size: 0.00
+  UMA Resolution Status: 
+
+Market 20:
+  ID: 66
+  Question: Who will win the 2020 League of Legends World Championship?
+  Condition ID: 0x780c0f4d66006c95e346b3fdb296707b234aba1a00e7acba6323d1c2f856b6f9
+  Category: Pop-Culture 
+  Closed: true
+  Created At: 2020-10-27 21:40:03
+  Volume: 84205.451739
+  Liquidity: 0
+  Order Min Size: 0.00
+  UMA Resolution Status: 
+
+Market 21:
+  ID: 67
+  Question: Which party will win Pennsylvania in the 2020 presidential election?
+  Condition ID: 0x080a58fb24fbea95a744adb41c1eb2d321be81cd571d17185ecbe0eda19cf21a
+  Category: US-current-affairs
+  Closed: true
+  Created At: 2020-10-28 20:20:03
+  Volume: 1421876.344845
+  Liquidity: 0
+  Order Min Size: 0.00
+  UMA Resolution Status: 
+
+Market 22:
+  ID: 69
+  Question: Which party will win Texas in the 2020 presidential election?
+  Condition ID: 0x3a28635bce8cf50695662a828248ed73b01e6c55e9ce54a967451281669aeb78
+  Category: US-current-affairs
+  Closed: true
+  Created At: 2020-10-28 20:20:03
+  Volume: 194336.890284
+  Liquidity: 0
+  Order Min Size: 0.00
+  UMA Resolution Status: 
+
+Market 23:
+  ID: 70
+  Question: Which party will win North Carolina in the 2020 presidential election?
+  Condition ID: 0x8a5b6ae9b967ce2a154bfe07a9db6034bb3bc11f432a57c1ab8ae21c51ff1837
+  Category: US-current-affairs
+  Closed: true
+  Created At: 2020-10-28 20:20:03
+  Volume: 244840.590497
+  Liquidity: 0
+  Order Min Size: 0.00
+  UMA Resolution Status: 
+
+Market 24:
+  ID: 71
+  Question: Which party will win Georgia in the 2020 presidential election?
+  Condition ID: 0x10ee8590fc06e7ce83463337f6bd3b38cee702667bd291712fcda5081e5e2a8d
+  Category: US-current-affairs
+  Closed: true
+  Created At: 2020-10-28 20:20:03
+  Volume: 1253550.166932
+  Liquidity: 0
+  Order Min Size: 0.00
+  UMA Resolution Status: 
+
+Market 25:
+  ID: 72
+  Question: Which party will win Arizona in the 2020 Presidential Election?
+  Condition ID: 0x1411e65d309cfa0a748328b159ae593a4cbddbb76aecbf0086d24eef06aa6843
+  Category: US-current-affairs
+  Closed: true
+  Created At: 2020-10-29 15:50:05
+  Volume: 1506034.746644
+  Liquidity: 5.470261
+  Order Min Size: 0.00
+  UMA Resolution Status: 
+
+Market 26:
+  ID: 73
+  Question: Will Donald Trump tweet announcing that he won the election before November 5th 2020?
+  Condition ID: 0x47f9555fa286a9cabb9de41d66ae5220a194a49dcc1084ded95af63c809f4c0b
+  Category: US-current-affairs
+  Closed: true
+  Created At: 2020-10-30 15:45:08
+  Volume: 127490.669491
+  Liquidity: 3.295904
+  Order Min Size: 0.00
+  UMA Resolution Status: 
+
+Market 27:
+  ID: 74
+  Question: Will the Associated Press publish a tweet calling the 2020 US presidential election before November 6?
+  Condition ID: 0x9129b6cb16ec8f79fd92d0d3377c554bb17fd31589bfef607f5bba1de5218a28
+  Category: US-current-affairs
+  Closed: true
+  Created At: 2020-11-04 16:15:05
+  Volume: 261432.197705
+  Liquidity: 0
+  Order Min Size: 0.00
+  UMA Resolution Status: 
+
+Market 28:
+  ID: 75
+  Question: Will the Ethereum 2.0 Genesis Event happen successfully on December 1st, 2020?
+  Condition ID: 0xa415326794437d158e8e8a4d9db412b09a31e8b585996f1bad817ee3162588b0
+  Category: Crypto
+  Closed: true
+  Created At: 2020-11-04 19:25:05
+  Volume: 560270.423771
+  Liquidity: 7.877976
+  Order Min Size: 0.00
+  UMA Resolution Status: 
+
+Market 29:
+  ID: 76
+  Question: Will $BTC break $20k before 2021?
+  Condition ID: 0xa670159e0a8868ed1ca0013cf026805c1c5ffbf778a1d5030218471620211222
+  Category: Crypto
+  Closed: true
+  Created At: 2020-11-06 21:50:06
+  Volume: 1467610.681134
+  Liquidity: 1170.706736
+  Order Min Size: 0.00
+  UMA Resolution Status: 
+
+Market 30:
+  ID: 77
+  Question: Will Donald Trump formally concede the 2020 US Election before December 1st, 2020?
+  Condition ID: 0xa23e60a31b36c537605edf9eebb3e2be252046f1ffb19ade09f97d47429b5470
+  Category: US-current-affairs
+  Closed: true
+  Created At: 2020-11-06 23:05:12
+  Volume: 454342.990794
+  Liquidity: 8688.076983
+  Order Min Size: 0.00
+  UMA Resolution Status: 
+
+Market 31:
+  ID: 78
+  Question: Will LaMelo Ball be the first pick in the 2020 NBA draft?
+  Condition ID: 0xaf3282bade49b72710ee874b7975af821cdb64408e965c21700db35e6a207003
+  Category: Sports
+  Closed: true
+  Created At: 2020-11-06 23:05:12
+  Volume: 143938.782615
+  Liquidity: 0
+  Order Min Size: 0.00
+  UMA Resolution Status: 
+
+Market 32:
+  ID: 86
+  Question: Will Kanye West release a new studio album before 2021?
+  Condition ID: 0x54e378137aba7b5e2a6629faefb773fe1754b28f0a2282ed748e494545727cee
+  Category: Pop-Culture 
+  Closed: true
+  Created At: 2020-11-07 20:35:05
+  Volume: 54154.420953
+  Liquidity: 0
+  Order Min Size: 0.00
+  UMA Resolution Status: 
+
+Market 33:
+  ID: 87
+  Question: Will Donald Trump attend Joe Biden’s inauguration ceremony in person?
+  Condition ID: 0xf845fae0304d7c0e02f3928ead5f58936e087286f9eb220221689be292b51d18
+  Category: US-current-affairs
+  Closed: true
+  Created At: 2020-11-07 21:05:04
+  Volume: 192840.874875
+  Liquidity: 54.798207
+  Order Min Size: 0.00
+  UMA Resolution Status: 
+
+Market 34:
+  ID: 92
+  Question: What will Airbnb's market cap be at close on its 1st day publicly trading?
+  Condition ID: 0xa3d1b46ac7ebfaf90925fddf1b8eb5d2e6ac074acbae28b927a96519c19d12a0
+  Category: Tech
+  Closed: true
+  Created At: 2020-11-07 21:35:04
+  Volume: 114807.198845
+  Liquidity: 0
+  Order Min Size: 0.00
+  UMA Resolution Status: 
+
+Market 35:
+  ID: 93
+  Question: Will Donald Trump be inaugurated for his second term as President of the USA on Inauguration Day, January 20th, 2021?
+  Condition ID: 0x4afe273cde9f431f55621c666b7552f11cb8acbc36e06c39ea7e87564a02b34a
+  Category: US-current-affairs
+  Closed: true
+  Created At: 2020-11-08 19:50:06
+  Volume: 30207577.413504
+  Liquidity: 43.468918
+  Order Min Size: 0.00
+  UMA Resolution Status: 
+
+Market 36:
+  ID: 96
+  Question: Will Trump win any of Pennsylvania, Arizona or Georgia?
+  Condition ID: 0x26db7bd60779c008fe75ad575d53b4bbab32101ead3fd8e005f057d5547ddc26
+  Category: US-current-affairs
+  Closed: true
+  Created At: 2020-11-11 17:35:06
+  Volume: 1376323.081579
+  Liquidity: 2.945378
+  Order Min Size: 0.00
+  UMA Resolution Status: 
+
+Market 37:
+  ID: 97
+  Question: Will any art piece on Superrare sell for more than $100k before 2021?
+  Condition ID: 0x466c0923487b199c6d60d533bcabde40fe6ba848d96116fb9465ab55fc50ca5d
+  Category: Crypto
+  Closed: true
+  Created At: 2020-11-11 18:15:05
+  Volume: 44204.852746
+  Liquidity: 0.000056
+  Order Min Size: 0.00
+  UMA Resolution Status: 
+
+Market 38:
+  ID: 98
+  Question: Will Uniswap v3 launch before 2021?
+  Condition ID: 0x42fe32be346eef59ded4a190529dba0e4de3e144b10daabd0da971e11f90dd42
+  Category: Crypto
+  Closed: true
+  Created At: 2020-11-11 18:25:08
+  Volume: 87371.439296
+  Liquidity: 0
+  Order Min Size: 0.00
+  UMA Resolution Status: 
+
+Market 39:
+  ID: 99
+  Question: Will the Seahawks or the Rams win their week 10 NFL matchup?
+  Condition ID: 0xb000ca27d1dafadf8a24b2db8390129e8cbdc88312fb89e7f3c17d3465063346
+  Category: Sports
+  Closed: true
+  Created At: 2020-11-12 21:55:08
+  Volume: 140094.576395
+  Liquidity: 0
+  Order Min Size: 0.00
+  UMA Resolution Status: 
+
+Market 40:
+  ID: 100
+  Question: Will indoor dining be prohibited in NYC at any point before 2021?
+  Condition ID: 0xe5cf4bf60005716b8da1ce87c3d5ab12ffe2eadfbcbac22ab39666514131a908
+  Category: Coronavirus
+  Closed: true
+  Created At: 2020-11-13 18:40:06
+  Volume: 195834.468106
+  Liquidity: 0.000031
+  Order Min Size: 0.00
+  UMA Resolution Status: 
+
+Market 41:
+  ID: 101
+  Question: Will Pfizer's COVID-19 vaccine be the first to receive FDA approval or Emergency Use Authorization (EUA)?
+  Condition ID: 0x797330e1fc7eac7d4b41dea0643f3565325687a3fda1024273fd261de9256876
+  Category: Coronavirus
+  Closed: true
+  Created At: 2020-11-16 19:35:07
+  Volume: 151822.615733
+  Liquidity: 0
+  Order Min Size: 0.00
+  UMA Resolution Status: 
+
+Market 42:
+  ID: 102
+  Question: Will Sushiswap have more TVL than Uniswap at any time before November 24th, according to DefiPulse?
+  Condition ID: 0xad0260abe32eefb63e0734f5bca0e7649910a027000ab1a57c0b8ce167ee3763
+  Category: Crypto
+  Closed: true
+  Created At: 2020-11-17 18:40:13
+  Volume: 139390.060805
+  Liquidity: 0
+  Order Min Size: 0.00
+  UMA Resolution Status: 
+
+Market 43:
+  ID: 103
+  Question: Will $BTC break $20k before Thanksgiving?
+  Condition ID: 0xb787f500a7b6e105eb6eddcb47df6a6de87ea4f26059e917daea1bbf54c8accb
+  Category: Crypto
+  Closed: true
+  Created At: 2020-11-18 17:50:08
+  Volume: 457360.180333
+  Liquidity: 0
+  Order Min Size: 0.00
+  UMA Resolution Status: 
+
+Market 44:
+  ID: 105
+  Question: Will Liverpool beat Leicester City in their Matchday 9 game?
+  Condition ID: 0x4da97a67cde2c4567fa81229cae80dbf4e286356e0e5dab231846b00f91b0419
+  Category: Sports
+  Closed: true
+  Created At: 2020-11-20 18:00:08
+  Volume: 50163.470657
+  Liquidity: 0
+  Order Min Size: 0.00
+  UMA Resolution Status: 
+
+Market 45:
+  ID: 107
+  Question: Will Deiveson Figueiredo win his UFC 255 match?
+  Condition ID: 0x953456ca4bc5036ba8c2b4a5d096e484095f4ffcac5531ff2bd3b898f44d29eb
+  Category: Sports
+  Closed: true
+  Created At: 2020-11-20 18:05:07
+  Volume: 69325.229436
+  Liquidity: 0
+  Order Min Size: 0.00
+  UMA Resolution Status: 
+
+Market 46:
+  ID: 108
+  Question: What will the average sale price of the Jordan 1 Mocha on StockX be on Christmas Day?
+  Condition ID: 0x84eb28ffdc52f4d4b89c6721f22b05fb77592d85a9f5d4b587ffe3f47c672a0e
+  Category: Pop-Culture 
+  Closed: true
+  Created At: 2020-11-23 17:25:07
+  Volume: 21681.539389
+  Liquidity: 0
+  Order Min Size: 0.00
+  UMA Resolution Status: 
+
+Market 47:
+  ID: 109
+  Question: Will Trump Pardon Himself in His First Term?
+  Condition ID: 0xfd2cee9fee9a5d171aa909dd6a17dba52488dda7754f9791d29d14711583f34e
+  Category: US-current-affairs
+  Closed: true
+  Created At: 2020-11-23 17:25:07
+  Volume: 566518.152363
+  Liquidity: 99.338559
+  Order Min Size: 0.00
+  UMA Resolution Status: 
+
+Market 48:
+  ID: 110
+  Question: Which party will win the U.S. Senate runoff in Georgia? (Ossoff - D vs. Perdue - R)
+  Condition ID: 0xea1cd8e9df99aba5bec306a63074175da203509d7e4a749643da6fc8367e57df
+  Category: US-current-affairs
+  Closed: true
+  Created At: 2020-11-23 19:00:09
+  Volume: 206128.535439
+  Liquidity: 0
+  Order Min Size: 0.00
+  UMA Resolution Status: 
+
+Market 49:
+  ID: 111
+  Question: Which party will win the U.S. Senate special election in Georgia? (Loeffler - R vs Warnock - D)
+  Condition ID: 0x829b85b2ad61476ce1a92364f1c1c61ad53487b9476d13397ef346beebda1200
+  Category: US-current-affairs
+  Closed: true
+  Created At: 2020-11-23 19:00:09
+  Volume: 237532.290807
+  Liquidity: 45.370082
+  Order Min Size: 0.00
+  UMA Resolution Status: 
+
+Market 50:
+  ID: 114
+  Question: Will Coinbase reach #1 in the Finance category on the US iOS App Store before 2021?
+  Condition ID: 0xe71f1c8d994dd447eba467c762f54598b0b0845ab5be4cafe9852bdb94720e57
+  Category: Crypto
+  Closed: true
+  Created At: 2020-11-24 16:15:09
+  Volume: 195420.953091
+  Liquidity: 0
+  Order Min Size: 0.00
+  UMA Resolution Status: 
+
+Market 51:
+  ID: 115
+  Question: Superbowl 55: Kansas City Chiefs vs Tampa Bay Buccaneers
+  Condition ID: 0x969375bf68d9051086aeccbce277e0cb0f09cb0cf56351c39906ab292c2dd9bb
+  Category: Sports
+  Closed: true
+  Created At: 2020-11-25 16:40:09
+  Volume: 649402.092029
+  Liquidity: 40.005841
+  Order Min Size: 0.00
+  UMA Resolution Status: 
+
+Market 52:
+  ID: 119
+  Question: Will Jake Paul win his boxing match against Nate Robinson?
+  Condition ID: 0xca22eaf16179c94a6547c71ec9381adaf51f27f1b863e7f43c94155e253fca5e
+  Category: Sports
+  Closed: true
+  Created At: 2020-11-25 19:00:13
+  Volume: 22955.070649
+  Liquidity: 0
+  Order Min Size: 0.00
+  UMA Resolution Status: 
+
+Market 53:
+  ID: 120
+  Question: Will Mike Tyson win his boxing match against Roy Jones Jr?
+  Condition ID: 0x57030aa588d4e7da748f861da54fea976fe8f1fe5440cd8843e305732a682d02
+  Category: Sports
+  Closed: true
+  Created At: 2020-11-25 19:00:13
+  Volume: 39083.392778
+  Liquidity: 0.000018
+  Order Min Size: 0.00
+  UMA Resolution Status: 
+
+Market 54:
+  ID: 1499
+  Question: Will Donald Trump join Parler before Inauguration Day?
+  Condition ID: 0xfab8da8106977db4baa3ce621b9e7c3009504898b8f0288e61e214f142b21752
+  Category: US-current-affairs
+  Closed: true
+  Created At: 2020-12-04 20:25:15
+  Volume: 172744.38442
+  Liquidity: 0
+  Order Min Size: 0.00
+  UMA Resolution Status: 
+
+Market 55:
+  ID: 1500
+  Question: What will the average sale price of a PS5 be on StockX on Christmas Day?
+  Condition ID: 0x857f48d29cca01c923fe79be5dbf9c40358c7f10c698d619999a39c93aee3120
+  Category: Pop-Culture 
+  Closed: true
+  Created At: 2020-12-04 20:25:15
+  Volume: 113361.639986
+  Liquidity: 0
+  Order Min Size: 0.00
+  UMA Resolution Status: 
+
+Market 56:
+  ID: 1547
+  Question: What rating will theneedledrop give Drake’s "Certified Lover Boy"?
+  Condition ID: 0xe5ab12148e77074efb23d7cde07c896c06b67daf0ce9695821f6cb7e22c17ae6
+  Category: Pop-Culture 
+  Closed: true
+  Created At: 2020-12-04 22:05:15
+  Volume: 7105.380354
+  Liquidity: 0.00001
+  Order Min Size: 0.00
+  UMA Resolution Status: 
+
+Market 57:
+  ID: 3339
+  Question: Will Floyd Mayweather beat Logan Paul in their boxing exhibition match?
+  Condition ID: 0xc5c91389c94882189c8f29c371e1f4850818543cf7daed0d4fe482baff5b436d
+  Category: Sports
+  Closed: true
+  Created At: 2020-12-07 18:45:12
+  Volume: 101440.222822
+  Liquidity: 1.159156
+  Order Min Size: 0.00
+  UMA Resolution Status: 
+
+Market 58:
+  ID: 3971
+  Question: Will Donald Trump pardon Julian Assange?
+  Condition ID: 0x4d6b8c01606d5631a1edbb24bee3f120d47ce3bd4e906797849cc91c89146452
+  Category: US-current-affairs
+  Closed: true
+  Created At: 2020-12-08 18:50:28
+  Volume: 270406.028611
+  Liquidity: 0.000121
+  Order Min Size: 0.00
+  UMA Resolution Status: 
+
+Market 59:
+  ID: 5790
+  Question: Will Playboi Carti release a new album before 2021?
+  Condition ID: 0x6854930460bb5bcefa01138a1423a7d5d687babd3fe2cb26178d6cd3bf3b8abe
+  Category: Pop-Culture 
+  Closed: true
+  Created At: 2020-12-11 16:30:28
+  Volume: 56571.134485
+  Liquidity: 0
+  Order Min Size: 0.00
+  UMA Resolution Status: 
+
+Market 60:
+  ID: 7715
+  Question: Will Donald Trump pardon Ross Ulbricht?
+  Condition ID: 0x50f991d1bae967cfd5fc9fc5443bfb0bf9f41d04f101ff4b537a479829c0cbd6
+  Category: US-current-affairs
+  Closed: true
+  Created At: 2020-12-14 18:15:16
+  Volume: 77843.512628
+  Liquidity: 0
+  Order Min Size: 0.00
+  UMA Resolution Status: 
+
+Market 61:
+  ID: 7716
+  Question: Will Donald Trump pardon Edward Snowden?
+  Condition ID: 0xf31a2f0e144551495f5cbef228b2d5362591f359884ae82000d17698e7bf45e9
+  Category: US-current-affairs
+  Closed: true
+  Created At: 2020-12-14 18:20:15
+  Volume: 47949.009134
+  Liquidity: 0
+  Order Min Size: 0.00
+  UMA Resolution Status: 
+
+Market 62:
+  ID: 7740
+  Question: Will any Electoral College Certificates of Vote be formally challenged in Congress?
+  Condition ID: 0xe9b05f9f28541aa6e0ef301170590bc55f9d7099378f7c7674a83b42d799f4a4
+  Category: US-current-affairs
+  Closed: true
+  Created At: 2020-12-14 19:10:14
+  Volume: 265340.926545
+  Liquidity: 0
+  Order Min Size: 0.00
+  UMA Resolution Status: 
+
+Market 63:
+  ID: 7747
+  Question: Which party will control the senate?
+  Condition ID: 0xe4efc9fa3b52765ddd4fb07523d9ec9be09e453324ebdaafa61f4cb44d8bf289
+  Category: US-current-affairs
+  Closed: true
+  Created At: 2020-12-14 19:20:22
+  Volume: 304097.469926
+  Liquidity: 6.263726
+  Order Min Size: 0.00
+  UMA Resolution Status: 
+
+Market 64:
+  ID: 8938
+  Question: Will ETH be above $1,500 on January 27th?
+  Condition ID: 0x8b255158454d4a2afeea47f8f0cdf0cbe1eb4f0f62c60d9abfc91d60515bfecd
+  Category: Crypto
+  Closed: true
+  Created At: 2020-12-16 17:05:22
+  Volume: 759196.237185
+  Liquidity: 0.000068
+  Order Min Size: 0.00
+  UMA Resolution Status: 
+
+Market 65:
+  ID: 8939
+  Question: Will $BTC break $25k before March 1st?
+  Condition ID: 0x9cff735d7e2d1c7ed06cdc30f206e66dbf8331c493f0d260f6f777b6a7f72908
+  Category: Crypto
+  Closed: true
+  Created At: 2020-12-16 17:05:22
+  Volume: 565291.198531
+  Liquidity: 0.000006
+  Order Min Size: 0.00
+  UMA Resolution Status: 
+
+Market 66:
+  ID: 10196
+  Question: What will Coinbase’s market cap be 1 week after it starts publicly trading?
+  Condition ID: 0xca42b7a053230f908739ddd68a4b89d4f0c56fc104ecfa46e9d0d2c60ba0523e
+  Category: Crypto
+  Closed: true
+  Created At: 2020-12-18 19:05:35
+  Volume: 489636.840329
+  Liquidity: 61.074887
+  Order Min Size: 0.00
+  UMA Resolution Status: 
+
+Market 67:
+  ID: 11987
+  Question: Will Tesla announce a Bitcoin purchase before March 1, 2021?
+  Condition ID: 0x14e78d6faab38ec2a0897c238bff6e4694666fb7f81e2f496e545a82905909a9
+  Category: Crypto
+  Closed: true
+  Created At: 2020-12-21 20:20:46
+  Volume: 1278837.735124
+  Liquidity: 0.000168
+  Order Min Size: 0.00
+  UMA Resolution Status: 
+
+Market 68:
+  ID: 11988
+  Question: Will Bitcoin or Tesla have a higher market cap on March 1, 2021?
+  Condition ID: 0x4fe47d1e4a42e7fe7bfd5614b1814de557251747d048566c6e6c002fd00e3b77
+  Category: Tech
+  Closed: true
+  Created At: 2020-12-21 20:20:46
+  Volume: 154400.485529
+  Liquidity: 2.687799
+  Order Min Size: 0.00
+  UMA Resolution Status: 
+
+Market 69:
+  ID: 11991
+  Question: Will 100 million people have received a dose of an approved COVID-19 vaccine in the US by April 1, 2021?
+  Condition ID: 0x27d2c539ab4f349b603d4a47f071f581c06fd13f668d58ed35ae96eada116961
+  Category: Coronavirus
+  Closed: true
+  Created At: 2020-12-21 20:30:44
+  Volume: 7116763.863114
+  Liquidity: 83.003653
+  Order Min Size: 0.00
+  UMA Resolution Status: 
+
+Market 70:
+  ID: 12015
+  Question: Will President Trump be suspended from Twitter before April 1, 2021?
+  Condition ID: 0xa568ae80b6f68331265707522c441eed3b7553eac8ca1178a141e14ea327ef47
+  Category: US-current-affairs
+  Closed: true
+  Created At: 2020-12-21 21:20:51
+  Volume: 160336.519211
+  Liquidity: 0.000001
+  Order Min Size: 0.00
+  UMA Resolution Status: 
+
+Market 71:
+  ID: 12016
+  Question: Will Andrew Yang win the Democratic primary for Mayor of New York City in 2021?
+  Condition ID: 0xf5b392f05bef47906dc0a753def7625069dfd1c2ece454fecf695c048fc118d1
+  Category: US-current-affairs
+  Closed: true
+  Created At: 2020-12-21 21:20:51
+  Volume: 1258244.218619
+  Liquidity: 2045.016719
+  Order Min Size: 0.00
+  UMA Resolution Status: 
+
+Market 72:
+  ID: 12017
+  Question: Will Kim Kardashian or Kanye West file for divorce before March 1, 2021?
+  Condition ID: 0x357e2d2afdedf5e7e46e2d1231bfe7a4f70f2893fe95c00e46b35d649d47f002
+  Category: Pop-Culture 
+  Closed: true
+  Created At: 2020-12-21 21:20:51
+  Volume: 40940.904626
+  Liquidity: 962.430075
+  Order Min Size: 0.00
+  UMA Resolution Status: 
+
+Market 73:
+  ID: 12576
+  Question: Will Coinbase delist Ripple (XRP) before they begin publicly trading?
+  Condition ID: 0xc4adc685a5b2016a9dca1d32d2722a79bfd69a9ec39630f59751b16dde2f67eb
+  Category: Crypto
+  Closed: true
+  Created At: 2020-12-22 19:40:47
+  Volume: 176805.568527
+  Liquidity: 0.000093
+  Order Min Size: 0.00
+  UMA Resolution Status: 
+
+Market 74:
+  ID: 13107
+  Question: Will Joe Biden be inaugurated as President of the USA on January 20th, 2021?
+  Condition ID: 0xf86032dc2a893df839b93c7868e6cb206db8d5f083c2861554e7fd1deab7dd52
+  Category: US-current-affairs
+  Closed: true
+  Created At: 2020-12-23 16:15:24
+  Volume: 8582604.040652
+  Liquidity: 40.886614
+  Order Min Size: 0.00
+  UMA Resolution Status: 
+
+Market 75:
+  ID: 18286
+  Question: Will Donald Trump pardon a family member before Inauguration Day?
+  Condition ID: 0x83a5e4d3cc2a5347a190304f2c057747fd234aa9c0b721bba468427924a0ed18
+  Category: US-current-affairs
+  Closed: true
+  Created At: 2021-01-01 20:45:51
+  Volume: 122101.594931
+  Liquidity: 0
+  Order Min Size: 0.00
+  UMA Resolution Status: 
+
+Market 76:
+  ID: 25367
+  Question: Will $BTC break $50k before April 1st, 2021?
+  Condition ID: 0xe97a28fbd11bc755d4dff8a710d64b1a9ffd10324adbdcf391da64da60a96e2e
+  Category: Crypto
+  Closed: true
+  Created At: 2021-01-04 17:20:08
+  Volume: 1164000.478137
+  Liquidity: 238.094982
+  Order Min Size: 0.00
+  UMA Resolution Status: 
+
+Market 77:
+  ID: 29908
+  Question: Will the Titans or the Ravens win their January 10th NFL Wild Card matchup?
+  Condition ID: 0x765953d81258da919d339eb84bcafdba4be42c9e37103a3d78e9c0e36ea83444
+  Category: Sports
+  Closed: true
+  Created At: 2021-01-06 20:45:03
+  Volume: 20653.74779
+  Liquidity: 0
+  Order Min Size: 0.00
+  UMA Resolution Status: 
+
+Market 78:
+  ID: 29919
+  Question: Will Trump complete his first term?
+  Condition ID: 0x0cbb7ed4ac49acb774cecae3429d05a74e60adb41d44c091df7b95dde5a00ccf
+  Category: US-current-affairs
+  Closed: true
+  Created At: 2021-01-06 20:55:05
+  Volume: 692311.018313
+  Liquidity: 0.000033
+  Order Min Size: 0.00
+  UMA Resolution Status: 
+
+Market 79:
+  ID: 30941
+  Question: Will Joe Biden be President of the USA on March 1, 2021?
+  Condition ID: 0x510eac74d6a9b9c2eb2958677d145851e1648a9e020d9b03a1466e500d9c2e5b
+  Category: US-current-affairs
+  Closed: true
+  Created At: 2021-01-07 16:35:01
+  Volume: 5603735.590555
+  Liquidity: 0.104587
+  Order Min Size: 0.00
+  UMA Resolution Status: 
+
+Market 80:
+  ID: 31023
+  Question: Who will the world's richest person be on February 27, 2021?
+  Condition ID: 0x74020daaabdfffc4b1f8648a678ff8610f65cbc2b5005956185920bdfc2711db
+  Category: Tech
+  Closed: true
+  Created At: 2021-01-07 18:20:03
+  Volume: 182205.347577
+  Liquidity: 1723.058544
+  Order Min Size: 0.00
+  UMA Resolution Status: 
+
+Market 81:
+  ID: 31064
+  Question: Will Donald Trump be impeached again before the end of his term?
+  Condition ID: 0xae9d0ce9578b795d446dbba1c6776579219597f74e0bcdc2d4bc11f1dc619e7d
+  Category: US-current-affairs
+  Closed: true
+  Created At: 2021-01-07 19:05:03
+  Volume: 269766.48903
+  Liquidity: 0.000003
+  Order Min Size: 0.00
+  UMA Resolution Status: 
+
+Market 82:
+  ID: 34767
+  Question: Will an official Presidential inauguration take place in-person outside the US Capitol on January 20th, 2021?
+  Condition ID: 0x60e4236398c327691bfd2f70346aab13bb84a6422c56276c49436e54e57e2688
+  Category: US-current-affairs
+  Closed: true
+  Created At: 2021-01-10 18:05:05
+  Volume: 41274.849967
+  Liquidity: 0
+  Order Min Size: 0.00
+  UMA Resolution Status: 
+
+Market 83:
+  ID: 35974
+  Question: Will the Senate convict Donald Trump on impeachment by April 29, 2021?
+  Condition ID: 0x0faf43bffe9cbba6b42ea5272fd96d3a84e5a82832390c5e45a1ab1c80c84d94
+  Category: US-current-affairs
+  Closed: true
+  Created At: 2021-01-11 17:15:10
+  Volume: 449246.109862
+  Liquidity: 0.03717
+  Order Min Size: 0.00
+  UMA Resolution Status: 
+
+Market 84:
+  ID: 35976
+  Question: Will Joe Biden be officially inaugurated as President in-person outside the US capitol on January 20th, 2021?
+  Condition ID: 0x2552743e295cc1c0fcb8d1b1a1207cacd0702d22f6df27ad5b2a87288b0a1654
+  Category: US-current-affairs
+  Closed: true
+  Created At: 2021-01-11 17:15:10
+  Volume: 874854.208294
+  Liquidity: 0.000002
+  Order Min Size: 0.00
+  UMA Resolution Status: 
+
+Market 85:
+  ID: 35983
+  Question: Will Donald Trump's Twitter account be active on March 1, 2021?
+  Condition ID: 0x97df378a5b16d48801fb94df0f9cb19985982111c019c0c66ccf269275fa0c27
+  Category: US-current-affairs
+  Closed: true
+  Created At: 2021-01-11 17:20:05
+  Volume: 135580.143423
+  Liquidity: 0.000147
+  Order Min Size: 0.00
+  UMA Resolution Status: 
+
+Market 86:
+  ID: 35988
+  Question: $2000 stimulus checks by February 28, 2021?
+  Condition ID: 0x1f794487d63963d94abe0b3d99dac24d39620ed45e769f84f0cc66560644bce4
+  Category: US-current-affairs
+  Closed: true
+  Created At: 2021-01-11 17:25:07
+  Volume: 488335.604514
+  Liquidity: 0.000207
+  Order Min Size: 0.00
+  UMA Resolution Status: 
+
+Market 87:
+  ID: 40935
+  Question: Donald Trump federally charged by February 20th?
+  Condition ID: 0xbd3e2bb197d4dcce400db04bfe7e8b43ec8b1d906ca0a9e10e81f4ee0f680166
+  Category: US-current-affairs
+  Closed: true
+  Created At: 2021-01-14 21:15:05
+  Volume: 155062.394444
+  Liquidity: 9708.484873
+  Order Min Size: 0.00
+  UMA Resolution Status: 
+
+Market 88:
+  ID: 40936
+  Question: Will Conor McGregor win his UFC 257 match on January 23?
+  Condition ID: 0xfe575cc33040b6dfd9254b39ba6bc89cd1c69fadeb04e274503a27892de36875
+  Category: Sports
+  Closed: true
+  Created At: 2021-01-14 21:15:05
+  Volume: 103855.267262
+  Liquidity: 0.000036
+  Order Min Size: 0.00
+  UMA Resolution Status: 
+
+Market 89:
+  ID: 42114
+  Question: Will the Rams or the Packers win their Jan 16th matchup?
+  Condition ID: 0x6f0fcc08b5867d44dd7237eb6a53d399f7cf422796378acf1f5b4e41421af1d5
+  Category: Sports
+  Closed: true
+  Created At: 2021-01-15 15:15:04
+  Volume: 4747.920188
+  Liquidity: 0
+  Order Min Size: 0.00
+  UMA Resolution Status: 
+
+Market 90:
+  ID: 42115
+  Question: Will the Buccaneers or the Saints win their Jan 17th matchup?
+  Condition ID: 0x8184cf050517b5980bd92ff26818b8de5a78905d1737f10a05afd41551eb6074
+  Category: Sports
+  Closed: true
+  Created At: 2021-01-15 15:15:04
+  Volume: 21200.67645
+  Liquidity: 0
+  Order Min Size: 0.00
+  UMA Resolution Status: 
+
+Market 91:
+  ID: 42120
+  Question: Will the Browns or the Chiefs win their Jan 17th matchup?
+  Condition ID: 0x8667bf71c111f359d56bace73b5213a8dfb332638ac5b6ff99ea0a70d7ab0b5c
+  Category: Sports
+  Closed: true
+  Created At: 2021-01-15 15:15:04
+  Volume: 89077.426678
+  Liquidity: 0
+  Order Min Size: 0.00
+  UMA Resolution Status: 
+
+Market 92:
+  ID: 42121
+  Question: Will the Ravens or Bills win their January 16th matchup?
+  Condition ID: 0xf270803dfab4f5aa7f9e9a4996ce3425f219102f35ac062275fe19842bfd46fe
+  Category: Sports
+  Closed: true
+  Created At: 2021-01-15 15:15:04
+  Volume: 9820.220409
+  Liquidity: 0
+  Order Min Size: 0.00
+  UMA Resolution Status: 
+
+Market 93:
+  ID: 42404
+  Question: Will YFI total supply be greater than 30,000 by March 15th?
+  Condition ID: 0x74080a012fd9fd452ec61f12e7a97cff25cfb598dd458acce8cef9220a3205a0
+  Category: Crypto
+  Closed: true
+  Created At: 2021-01-15 19:35:04
+  Volume: 56433.345679
+  Liquidity: 3.513259
+  Order Min Size: 0.00
+  UMA Resolution Status: 
+
+Market 94:
+  ID: 46924
+  Question: How many tweets will @DonaldJTrumpJr post from Jan 18th to 25th?
+  Condition ID: 0x9ebe7361d7eb51a88a4b5b80eddc99ad2f193ed78005c0be899595f8177fb16d
+  Category: US-current-affairs
+  Closed: true
+  Created At: 2021-01-18 16:55:03
+  Volume: 157817.485837
+  Liquidity: 0.000055
+  Order Min Size: 0.00
+  UMA Resolution Status: 
+
+Market 95:
+  ID: 46928
+  Question: Will the US have fewer than 50,000 new COVID-19 cases on any day before March 15, 2021?
+  Condition ID: 0x1c378cdab51cb29778fecab9340ace6e93029c58a26498e12556f0a35208e44a
+  Category: Coronavirus
+  Closed: true
+  Created At: 2021-01-18 17:00:06
+  Volume: 1283321.582851
+  Liquidity: 1.277538
+  Order Min Size: 0.00
+  UMA Resolution Status: 
+
+Market 96:
+  ID: 47250
+  Question: Will Donald Trump be President of the USA on March 31, 2021?
+  Condition ID: 0x46f4890c7c37a14453d8381426d70596213a4e25dd76d6b7b927a8940b49bf66
+  Category: US-current-affairs
+  Closed: true
+  Created At: 2021-01-18 21:20:01
+  Volume: 6253674.443228
+  Liquidity: 1.442885
+  Order Min Size: 0.00
+  UMA Resolution Status: 
+
+Market 97:
+  ID: 48678
+  Question: Will the Green Bay Packers or the Tampa Bay Buccaneers win the NFC Championship?
+  Condition ID: 0xb6efcb062820c882a6a7c4753c1160fe7d00e46608c5b945e7881f091f2316e5
+  Category: Sports
+  Closed: true
+  Created At: 2021-01-21 18:45:06
+  Volume: 149008.388504
+  Liquidity: 0.004038
+  Order Min Size: 0.00
+  UMA Resolution Status: 
+
+Market 98:
+  ID: 48681
+  Question: Will the Buffalo Bills or the Kansas City Chiefs win the AFC Championship?
+  Condition ID: 0x5e933fe041011c8f8b2f776998bb76bc254deaea4fb04f796002443029a9d0e0
+  Category: Sports
+  Closed: true
+  Created At: 2021-01-21 18:45:06
+  Volume: 64464.326718
+  Liquidity: 0.00385
+  Order Min Size: 0.00
+  UMA Resolution Status: 
+
+Market 99:
+  ID: 57333
+  Question: Will DeFi Dominance on CoinGecko be above 10% on March 15, 2021?
+  Condition ID: 0xb555dac3f7803d1257c8e525b3d56c800dd8bbef84c4f4b3b9aa724f1a492ada
+  Category: Crypto
+  Closed: true
+  Created At: 2021-01-25 18:10:03
+  Volume: 131944.146992
+  Liquidity: 1871.70284
+  Order Min Size: 0.00
+  UMA Resolution Status: 
+
+Market 100:
+  ID: 57337
+  Question: How many Senators will vote to convict Donald Trump on incitement by March 1?
+  Condition ID: 0x0f0194c3dfcf5a40939044b3ce41e70041c8d2af2817070c488c271b51df02b5
+  Category: US-current-affairs
+  Closed: true
+  Created At: 2021-01-25 18:10:03
+  Volume: 229323.537104
+  Liquidity: 0.812904
+  Order Min Size: 0.00
+  UMA Resolution Status: 
+
+=================================================================================
+SUMMARY:
+Total markets fetched: 100
+Markets stored in Supabase: 100

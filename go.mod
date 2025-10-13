@@ -1,8 +1,8 @@
 module gonephishing
 
-go 1.23.0
+go 1.24.1
 
-toolchain go1.24.0
+toolchain go1.24.9
 
 require (
 	github.com/gorilla/websocket v1.5.3
@@ -11,6 +11,7 @@ require (
 )
 
 require (
+	github.com/Matthew17-21/go-polymarket-real-time-data-client v1.0.1 // indirect
 	github.com/jackc/pgpassfile v1.0.0 // indirect
 	github.com/jackc/pgservicefile v0.0.0-20240606120523-5a60cdf6a761 // indirect
 	github.com/jackc/puddle/v2 v2.2.2 // indirect

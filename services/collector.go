@@ -2,8 +2,12 @@ package services
 
 import (
 	"context"
+	"encoding/json"
+	"fmt"
 	"log"
+	"os"
 	"strconv"
+	"strings"
 	"time"
 
 	"gonephishing/api"
@@ -100,6 +104,341 @@ func (c *DataCollector) CollectMarkets(ctx context.Context) error {
 	}
 
 	log.Printf("Collected %d markets from closed political events", totalMarkets)
+	return nil
+}
+
+// CollectClosedMarkets fetches and logs closed markets to text files
+func (c *DataCollector) CollectClosedMarkets(ctx context.Context) error {
+	log.Println("Collecting closed markets from Gamma API...")
+
+	closedMarkets, err := c.polymarketClient.GetAllClosedMarkets(ctx)
+	if err != nil {
+		return err
+	}
+
+	log.Printf("Found %d closed markets", len(closedMarkets))
+
+	// Create logs directory if it doesn't exist
+	if err := os.MkdirAll("logs", 0755); err != nil {
+		return fmt.Errorf("failed to create logs directory: %w", err)
+	}
+
+	// Generate timestamp for filename
+	timestamp := time.Now().Format("2006-01-02_15-04-05")
+	filename := fmt.Sprintf("logs/closed_markets_%s.txt", timestamp)
+
+	// Create and open file for writing
+	file, err := os.Create(filename)
+	if err != nil {
+		return fmt.Errorf("failed to create log file: %w", err)
+	}
+	defer file.Close()
+
+	// Write header
+	_, err = file.WriteString(fmt.Sprintf("Closed Markets Collection - %s\n", time.Now().Format("2006-01-02 15:04:05")))
+	if err != nil {
+		return fmt.Errorf("failed to write header: %w", err)
+	}
+	_, err = file.WriteString(fmt.Sprintf("Total closed markets: %d\n", len(closedMarkets)))
+	if err != nil {
+		return fmt.Errorf("failed to write count: %w", err)
+	}
+	_, err = file.WriteString("=" + strings.Repeat("=", 80) + "\n\n")
+	if err != nil {
+		return fmt.Errorf("failed to write separator: %w", err)
+	}
+
+	// Write each closed market
+	for i, market := range closedMarkets {
+		_, err = file.WriteString(fmt.Sprintf("Market %d:\n", i+1))
+		if err != nil {
+			return fmt.Errorf("failed to write market header: %w", err)
+		}
+		_, err = file.WriteString(fmt.Sprintf("  ID: %s\n", market.ID))
+		if err != nil {
+			return fmt.Errorf("failed to write market ID: %w", err)
+		}
+		_, err = file.WriteString(fmt.Sprintf("  Question: %s\n", market.Question))
+		if err != nil {
+			return fmt.Errorf("failed to write market question: %w", err)
+		}
+		_, err = file.WriteString(fmt.Sprintf("  Condition ID: %s\n", market.ConditionID))
+		if err != nil {
+			return fmt.Errorf("failed to write condition ID: %w", err)
+		}
+		_, err = file.WriteString(fmt.Sprintf("  Category: %s\n", market.Category))
+		if err != nil {
+			return fmt.Errorf("failed to write category: %w", err)
+		}
+		_, err = file.WriteString(fmt.Sprintf("  Closed: %t\n", market.Closed))
+		if err != nil {
+			return fmt.Errorf("failed to write closed status: %w", err)
+		}
+		_, err = file.WriteString(fmt.Sprintf("  Created At: %s\n", market.CreatedAt.Format("2006-01-02 15:04:05")))
+		if err != nil {
+			return fmt.Errorf("failed to write created at: %w", err)
+		}
+		_, err = file.WriteString(fmt.Sprintf("  Volume: %s\n", market.Volume))
+		if err != nil {
+			return fmt.Errorf("failed to write volume: %w", err)
+		}
+		_, err = file.WriteString(fmt.Sprintf("  Liquidity: %s\n", market.Liquidity))
+		if err != nil {
+			return fmt.Errorf("failed to write liquidity: %w", err)
+		}
+		_, err = file.WriteString(fmt.Sprintf("  UMA Resolution Status: %s\n", market.UmaResolutionStatus))
+		if err != nil {
+			return fmt.Errorf("failed to write resolution status: %w", err)
+		}
+		_, err = file.WriteString("\n")
+		if err != nil {
+			return fmt.Errorf("failed to write newline: %w", err)
+		}
+	}
+
+	// Also create a JSON file for structured data
+	jsonFilename := fmt.Sprintf("logs/closed_markets_%s.json", timestamp)
+	jsonFile, err := os.Create(jsonFilename)
+	if err != nil {
+		return fmt.Errorf("failed to create JSON log file: %w", err)
+	}
+	defer jsonFile.Close()
+
+	jsonData, err := json.MarshalIndent(closedMarkets, "", "  ")
+	if err != nil {
+		return fmt.Errorf("failed to marshal markets to JSON: %w", err)
+	}
+
+	_, err = jsonFile.Write(jsonData)
+	if err != nil {
+		return fmt.Errorf("failed to write JSON data: %w", err)
+	}
+
+	log.Printf("Closed markets logged to %s and %s", filename, jsonFilename)
+	return nil
+}
+
+// CollectClosedMarketsAndTrades fetches closed markets, stores them in Supabase, then collects trades
+func (c *DataCollector) CollectClosedMarketsAndTrades(ctx context.Context) error {
+	log.Println("🚀 Starting closed markets and trades collection...")
+
+	// Step 1: Fetch all closed markets using pagination
+	log.Println("📊 Fetching all closed markets...")
+	closedMarkets, err := c.polymarketClient.GetAllClosedMarkets(ctx)
+	if err != nil {
+		return fmt.Errorf("failed to fetch closed markets: %w", err)
+	}
+
+	log.Printf("✅ Found %d closed markets", len(closedMarkets))
+
+	// Step 2: Store closed markets in Supabase
+	log.Println("💾 Storing closed markets in Supabase...")
+	storedCount := 0
+	for _, gammaMarket := range closedMarkets {
+		market := c.polymarketClient.ConvertGammaMarketToMarket(gammaMarket)
+
+		err := c.db.UpsertMarket(ctx, &market)
+		if err != nil {
+			log.Printf("❌ Error storing market %s: %v", market.ConditionID, err)
+			continue
+		}
+		storedCount++
+	}
+
+	log.Printf("✅ Stored %d closed markets in Supabase", storedCount)
+
+	// Step 3: Collect trades for each closed market
+	log.Println("📈 Collecting trades for closed markets...")
+	tradeCount := 0
+	for i, gammaMarket := range closedMarkets {
+		log.Printf("📊 Processing market %d/%d: %s", i+1, len(closedMarkets), gammaMarket.Question)
+
+		trades, err := c.polymarketClient.GetAllTradesForMarket(ctx, gammaMarket.ConditionID)
+		if err != nil {
+			log.Printf("❌ Error fetching trades for market %s: %v", gammaMarket.ConditionID, err)
+			continue
+		}
+
+		log.Printf("   Found %d trades", len(trades))
+
+		// Store trades in Supabase
+		for _, dataAPITrade := range trades {
+			trade := c.polymarketClient.ConvertDataAPITradeToTrade(dataAPITrade)
+			trade.ConditionID = gammaMarket.ConditionID
+
+			err := c.db.UpsertTrade(ctx, &trade)
+			if err != nil {
+				log.Printf("❌ Error storing trade %s: %v", trade.TransactionHash, err)
+				continue
+			}
+			tradeCount++
+		}
+	}
+
+	log.Printf("✅ Collection complete! Stored %d markets and %d trades", storedCount, tradeCount)
+	return nil
+}
+
+// CollectTradesForClosedMarketsWithLogging fetches and logs trades for closed markets
+func (c *DataCollector) CollectTradesForClosedMarketsWithLogging(ctx context.Context) error {
+	log.Println("Collecting trades for closed markets...")
+
+	closedMarkets, err := c.polymarketClient.GetAllClosedMarkets(ctx)
+	if err != nil {
+		return err
+	}
+
+	log.Printf("Found %d closed markets, collecting trades for each", len(closedMarkets))
+
+	// Create logs directory if it doesn't exist
+	if err := os.MkdirAll("logs", 0755); err != nil {
+		return fmt.Errorf("failed to create logs directory: %w", err)
+	}
+
+	// Generate timestamp for filename
+	timestamp := time.Now().Format("2006-01-02_15-04-05")
+	filename := fmt.Sprintf("logs/closed_markets_trades_%s.txt", timestamp)
+
+	// Create and open file for writing
+	file, err := os.Create(filename)
+	if err != nil {
+		return fmt.Errorf("failed to create log file: %w", err)
+	}
+	defer file.Close()
+
+	// Write header
+	_, err = file.WriteString(fmt.Sprintf("Closed Markets Trades Collection - %s\n", time.Now().Format("2006-01-02 15:04:05")))
+	if err != nil {
+		return fmt.Errorf("failed to write header: %w", err)
+	}
+	_, err = file.WriteString(fmt.Sprintf("Total closed markets: %d\n", len(closedMarkets)))
+	if err != nil {
+		return fmt.Errorf("failed to write count: %w", err)
+	}
+	_, err = file.WriteString("=" + strings.Repeat("=", 80) + "\n\n")
+	if err != nil {
+		return fmt.Errorf("failed to write separator: %w", err)
+	}
+
+	totalTrades := 0
+	marketsWithTrades := 0
+
+	// Process each closed market
+	for i, market := range closedMarkets {
+		log.Printf("Processing market %d/%d: %s", i+1, len(closedMarkets), market.Question)
+
+		_, err = file.WriteString(fmt.Sprintf("Market %d: %s\n", i+1, market.Question))
+		if err != nil {
+			return fmt.Errorf("failed to write market header: %w", err)
+		}
+		_, err = file.WriteString(fmt.Sprintf("  Condition ID: %s\n", market.ConditionID))
+		if err != nil {
+			return fmt.Errorf("failed to write condition ID: %w", err)
+		}
+
+		// Get trades for this market
+		trades, err := c.polymarketClient.GetAllTradesForMarket(ctx, market.ConditionID)
+		if err != nil {
+			log.Printf("Error fetching trades for market %s: %v", market.ConditionID, err)
+			_, err = file.WriteString(fmt.Sprintf("  Error fetching trades: %v\n\n", err))
+			if err != nil {
+				return fmt.Errorf("failed to write error: %w", err)
+			}
+			continue
+		}
+
+		if len(trades) > 0 {
+			marketsWithTrades++
+			totalTrades += len(trades)
+			log.Printf("Found %d trades for market %s", len(trades), market.Question)
+
+			_, err = file.WriteString(fmt.Sprintf("  Trades found: %d\n", len(trades)))
+			if err != nil {
+				return fmt.Errorf("failed to write trade count: %w", err)
+			}
+
+			// Write first few trades as examples
+			maxTradesToShow := 5
+			if len(trades) < maxTradesToShow {
+				maxTradesToShow = len(trades)
+			}
+
+			for j := 0; j < maxTradesToShow; j++ {
+				trade := trades[j]
+				_, err = file.WriteString(fmt.Sprintf("    Trade %d:\n", j+1))
+				if err != nil {
+					return fmt.Errorf("failed to write trade header: %w", err)
+				}
+				_, err = file.WriteString(fmt.Sprintf("      Wallet: %s\n", trade.ProxyWallet))
+				if err != nil {
+					return fmt.Errorf("failed to write wallet: %w", err)
+				}
+				_, err = file.WriteString(fmt.Sprintf("      Side: %s\n", trade.Side))
+				if err != nil {
+					return fmt.Errorf("failed to write side: %w", err)
+				}
+				_, err = file.WriteString(fmt.Sprintf("      Price: %.6f\n", trade.Price))
+				if err != nil {
+					return fmt.Errorf("failed to write price: %w", err)
+				}
+				_, err = file.WriteString(fmt.Sprintf("      Size: %.6f\n", trade.Size))
+				if err != nil {
+					return fmt.Errorf("failed to write size: %w", err)
+				}
+				_, err = file.WriteString(fmt.Sprintf("      Timestamp: %s\n", time.Unix(int64(trade.Timestamp), 0).Format("2006-01-02 15:04:05")))
+				if err != nil {
+					return fmt.Errorf("failed to write timestamp: %w", err)
+				}
+			}
+
+			if len(trades) > maxTradesToShow {
+				_, err = file.WriteString(fmt.Sprintf("    ... and %d more trades\n", len(trades)-maxTradesToShow))
+				if err != nil {
+					return fmt.Errorf("failed to write more trades note: %w", err)
+				}
+			}
+		} else {
+			_, err = file.WriteString("  No trades found\n")
+			if err != nil {
+				return fmt.Errorf("failed to write no trades: %w", err)
+			}
+		}
+
+		_, err = file.WriteString("\n")
+		if err != nil {
+			return fmt.Errorf("failed to write newline: %w", err)
+		}
+
+		// Add a small delay between markets to be respectful to the API
+		time.Sleep(200 * time.Millisecond)
+	}
+
+	// Write summary
+	_, err = file.WriteString("=" + strings.Repeat("=", 80) + "\n")
+	if err != nil {
+		return fmt.Errorf("failed to write summary separator: %w", err)
+	}
+	_, err = file.WriteString(fmt.Sprintf("SUMMARY:\n"))
+	if err != nil {
+		return fmt.Errorf("failed to write summary header: %w", err)
+	}
+	_, err = file.WriteString(fmt.Sprintf("Total markets processed: %d\n", len(closedMarkets)))
+	if err != nil {
+		return fmt.Errorf("failed to write total markets: %w", err)
+	}
+	_, err = file.WriteString(fmt.Sprintf("Markets with trades: %d\n", marketsWithTrades))
+	if err != nil {
+		return fmt.Errorf("failed to write markets with trades: %w", err)
+	}
+	_, err = file.WriteString(fmt.Sprintf("Total trades found: %d\n", totalTrades))
+	if err != nil {
+		return fmt.Errorf("failed to write total trades: %w", err)
+	}
+
+	log.Printf("Trades collection completed: %d markets processed, %d had trades, %d total trades",
+		len(closedMarkets), marketsWithTrades, totalTrades)
+	log.Printf("Trades logged to %s", filename)
+
 	return nil
 }
 
@@ -272,19 +611,19 @@ func (c *DataCollector) UpdateTraderStats(ctx context.Context) error {
 func (c *DataCollector) RunFullCollection(ctx context.Context) error {
 	log.Println("Starting full data collection cycle...")
 
+	// Collect closed markets and their trades (stores in Supabase)
+	if err := c.CollectClosedMarketsAndTrades(ctx); err != nil {
+		log.Printf("Error collecting closed markets and trades: %v", err)
+	}
+
 	// Collect events
 	if err := c.CollectEvents(ctx); err != nil {
 		log.Printf("Error collecting events: %v", err)
 	}
 
-	// Collect markets
+	// Collect markets from closed political events
 	if err := c.CollectMarkets(ctx); err != nil {
 		log.Printf("Error collecting markets: %v", err)
-	}
-
-	// Collect trades for closed markets
-	if err := c.CollectTradesForClosedMarkets(ctx); err != nil {
-		log.Printf("Error collecting trades: %v", err)
 	}
 
 	// Update market resolutions
@@ -341,4 +680,196 @@ func (c *DataCollector) GetTopTraders(ctx context.Context, limit int) ([]models.
 // GetTraderRanking returns traders ranked by specified criteria
 func (c *DataCollector) GetTraderRanking(ctx context.Context, sortBy string, limit int) ([]models.TraderStats, error) {
 	return c.rankingService.GetTraderRanking(ctx, sortBy, limit)
+}
+
+// Collect100MarketsAndStore fetches exactly 100 closed markets, logs them, and stores them in Supabase
+func (c *DataCollector) Collect100MarketsAndStore(ctx context.Context) error {
+	log.Println("🎯 Collecting exactly 100 closed markets...")
+
+	// First, ensure we have a default event in the database
+	log.Println("📋 Ensuring default event exists...")
+	defaultEvent := models.Event{
+		EventID:   1,
+		Slug:      "default-closed-markets",
+		Title:     "Default Event for Closed Markets",
+		NegRisk:   false,
+		CreatedAt: time.Now(),
+	}
+
+	err := c.db.UpsertEvent(ctx, &defaultEvent)
+	if err != nil {
+		log.Printf("❌ Error creating default event: %v", err)
+		return fmt.Errorf("failed to create default event: %w", err)
+	}
+	log.Println("✅ Default event ensured")
+
+	// Fetch closed markets with a limit of 100
+	closedMarkets, err := c.polymarketClient.GetAllClosedMarketsWithLimit(ctx, 100)
+	if err != nil {
+		return fmt.Errorf("failed to fetch closed markets: %w", err)
+	}
+
+	log.Printf("✅ Found %d closed markets", len(closedMarkets))
+
+	// Create logs directory if it doesn't exist
+	if err := os.MkdirAll("logs", 0755); err != nil {
+		return fmt.Errorf("failed to create logs directory: %w", err)
+	}
+
+	// Generate timestamp for filename
+	timestamp := time.Now().Format("2006-01-02_15-04-05")
+	filename := fmt.Sprintf("logs/markets_100_%s.txt", timestamp)
+
+	// Create and open file for writing
+	file, err := os.Create(filename)
+	if err != nil {
+		return fmt.Errorf("failed to create log file: %w", err)
+	}
+	defer file.Close()
+
+	// Write header
+	_, err = file.WriteString(fmt.Sprintf("100 Markets Collection - %s\n", time.Now().Format("2006-01-02 15:04:05")))
+	if err != nil {
+		return fmt.Errorf("failed to write header: %w", err)
+	}
+	_, err = file.WriteString(fmt.Sprintf("Total markets collected: %d\n", len(closedMarkets)))
+	if err != nil {
+		return fmt.Errorf("failed to write count: %w", err)
+	}
+	_, err = file.WriteString("=" + strings.Repeat("=", 80) + "\n\n")
+	if err != nil {
+		return fmt.Errorf("failed to write separator: %w", err)
+	}
+
+	// Store markets in Supabase and log them
+	storedCount := 0
+	createdEvents := make(map[int64]bool) // Track which events we've already created
+
+	for i, gammaMarket := range closedMarkets {
+		// First, ensure the event exists
+		if len(gammaMarket.Events) > 0 {
+			eventID, err := strconv.ParseInt(gammaMarket.Events[0].ID, 10, 64)
+			if err == nil && !createdEvents[eventID] {
+				// Create the event if we haven't already
+				event := c.polymarketClient.ConvertGammaEventToEvent(gammaMarket.Events[0])
+				err := c.db.UpsertEvent(ctx, &event)
+				if err != nil {
+					log.Printf("⚠️  Warning: Could not create event %d: %v", eventID, err)
+				} else {
+					createdEvents[eventID] = true
+					log.Printf("✅ Created event %d: %s", eventID, event.Title)
+				}
+			}
+		}
+
+		// Convert to internal market format
+		market := c.polymarketClient.ConvertGammaMarketToMarket(gammaMarket)
+
+		// Store in Supabase
+		err := c.db.UpsertMarket(ctx, &market)
+		if err != nil {
+			log.Printf("❌ Error storing market %s: %v", market.ConditionID, err)
+			_, err = file.WriteString(fmt.Sprintf("Market %d: %s - ERROR STORING: %v\n", i+1, gammaMarket.Question, err))
+			if err != nil {
+				return fmt.Errorf("failed to write error: %w", err)
+			}
+			continue
+		}
+		storedCount++
+
+		// Log market details
+		_, err = file.WriteString(fmt.Sprintf("Market %d:\n", i+1))
+		if err != nil {
+			return fmt.Errorf("failed to write market header: %w", err)
+		}
+		_, err = file.WriteString(fmt.Sprintf("  ID: %s\n", gammaMarket.ID))
+		if err != nil {
+			return fmt.Errorf("failed to write market ID: %w", err)
+		}
+		_, err = file.WriteString(fmt.Sprintf("  Question: %s\n", gammaMarket.Question))
+		if err != nil {
+			return fmt.Errorf("failed to write market question: %w", err)
+		}
+		_, err = file.WriteString(fmt.Sprintf("  Condition ID: %s\n", gammaMarket.ConditionID))
+		if err != nil {
+			return fmt.Errorf("failed to write condition ID: %w", err)
+		}
+		_, err = file.WriteString(fmt.Sprintf("  Category: %s\n", gammaMarket.Category))
+		if err != nil {
+			return fmt.Errorf("failed to write category: %w", err)
+		}
+		_, err = file.WriteString(fmt.Sprintf("  Closed: %t\n", gammaMarket.Closed))
+		if err != nil {
+			return fmt.Errorf("failed to write closed status: %w", err)
+		}
+		_, err = file.WriteString(fmt.Sprintf("  Created At: %s\n", gammaMarket.CreatedAt.Format("2006-01-02 15:04:05")))
+		if err != nil {
+			return fmt.Errorf("failed to write created at: %w", err)
+		}
+		_, err = file.WriteString(fmt.Sprintf("  Volume: %s\n", gammaMarket.Volume))
+		if err != nil {
+			return fmt.Errorf("failed to write volume: %w", err)
+		}
+		_, err = file.WriteString(fmt.Sprintf("  Liquidity: %s\n", gammaMarket.Liquidity))
+		if err != nil {
+			return fmt.Errorf("failed to write liquidity: %w", err)
+		}
+		_, err = file.WriteString(fmt.Sprintf("  Order Min Size: %.2f\n", gammaMarket.OrderMinSize))
+		if err != nil {
+			return fmt.Errorf("failed to write order min size: %w", err)
+		}
+		_, err = file.WriteString(fmt.Sprintf("  Event ID: %d\n", market.EventID))
+		if err != nil {
+			return fmt.Errorf("failed to write event ID: %w", err)
+		}
+		_, err = file.WriteString(fmt.Sprintf("  UMA Resolution Status: %s\n", gammaMarket.UmaResolutionStatus))
+		if err != nil {
+			return fmt.Errorf("failed to write resolution status: %w", err)
+		}
+		_, err = file.WriteString("\n")
+		if err != nil {
+			return fmt.Errorf("failed to write newline: %w", err)
+		}
+	}
+
+	// Write summary
+	_, err = file.WriteString("=" + strings.Repeat("=", 80) + "\n")
+	if err != nil {
+		return fmt.Errorf("failed to write summary separator: %w", err)
+	}
+	_, err = file.WriteString(fmt.Sprintf("SUMMARY:\n"))
+	if err != nil {
+		return fmt.Errorf("failed to write summary header: %w", err)
+	}
+	_, err = file.WriteString(fmt.Sprintf("Total markets fetched: %d\n", len(closedMarkets)))
+	if err != nil {
+		return fmt.Errorf("failed to write total fetched: %w", err)
+	}
+	_, err = file.WriteString(fmt.Sprintf("Markets stored in Supabase: %d\n", storedCount))
+	if err != nil {
+		return fmt.Errorf("failed to write stored count: %w", err)
+	}
+
+	// Also create a JSON file for structured data
+	jsonFilename := fmt.Sprintf("logs/markets_100_%s.json", timestamp)
+	jsonFile, err := os.Create(jsonFilename)
+	if err != nil {
+		return fmt.Errorf("failed to create JSON log file: %w", err)
+	}
+	defer jsonFile.Close()
+
+	jsonData, err := json.MarshalIndent(closedMarkets, "", "  ")
+	if err != nil {
+		return fmt.Errorf("failed to marshal markets to JSON: %w", err)
+	}
+
+	_, err = jsonFile.Write(jsonData)
+	if err != nil {
+		return fmt.Errorf("failed to write JSON data: %w", err)
+	}
+
+	log.Printf("✅ Successfully collected and stored %d markets out of %d fetched", storedCount, len(closedMarkets))
+	log.Printf("📄 Markets logged to %s and %s", filename, jsonFilename)
+
+	return nil
 }

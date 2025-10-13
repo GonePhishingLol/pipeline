@@ -1,0 +1,64 @@
+Polymarket Trade Watcher - Started at 2025-10-13 16:12:06
+Threshold: $100.00
+=                                                                               =
+
+🚨 LARGE TRADE ALERT - 2025-10-13 16:12:09
+💰 Value: $136.00
+📊 Market: Bitcoin Up or Down - October 13, 7PM ET
+📈 Side: BUY
+📏 Size: 200
+💵 Price: 0.680000
+👤 Wallet: 0xca85f4b9e472B542e1DF039594eeAebb6d466bF2
+🔗 Transaction: 0xee3e7ec62bd176b069a407b372df6c2f7f6114afaf328bb72df1f07d2a3078bc
+⏰ Time: 2025-10-13 16:12:09
+
+🚨 LARGE TRADE ALERT - 2025-10-13 16:12:13
+💰 Value: $5999.52
+📊 Market: Spread: Bills (-4.5)
+📈 Side: BUY
+📏 Size: 10714
+💵 Price: 0.559970
+👤 Wallet: 0x04B9F4CAAe4C1bBEc6c6183dD4994e723e09CdAa
+🔗 Transaction: 0xb02dbda416bc4c207f2f0793d849c42ee2eba98d284e4c2697bfe9c7e205da36
+⏰ Time: 2025-10-13 16:12:13
+
+🚨 LARGE TRADE ALERT - 2025-10-13 16:12:13
+💰 Value: $124.74
+📊 Market: Will Nikki Haley win the 2028 US Presidential Election?
+📈 Side: SELL
+📏 Size: 126
+💵 Price: 0.990000
+👤 Wallet: 0xB111B717ca0B17d997CF3cd796798E82A7b4bA0C
+🔗 Transaction: 0xe5ec04b5fbe7233a964ac19d0b6d6b540127ec57b591902dc9fcc1c3948a4a34
+⏰ Time: 2025-10-13 16:12:13
+
+🚨 LARGE TRADE ALERT - 2025-10-13 16:12:13
+💰 Value: $3216.84
+📊 Market: Spread: Bills (-4.5)
+📈 Side: BUY
+📏 Size: 7311
+💵 Price: 0.440000
+👤 Wallet: 0xee613B3FC183ee44F9Da9c05F53e2Da107E3DeBf
+🔗 Transaction: 0xb02dbda416bc4c207f2f0793d849c42ee2eba98d284e4c2697bfe9c7e205da36
+⏰ Time: 2025-10-13 16:12:13
+
+🚨 LARGE TRADE ALERT - 2025-10-13 16:12:13
+💰 Value: $1380.28
+📊 Market: Spread: Bills (-4.5)
+📈 Side: BUY
+📏 Size: 3137
+💵 Price: 0.440000
+👤 Wallet: 0x51373c6B56e4a38bF97c301efbfF840fc8451556
+🔗 Transaction: 0xb02dbda416bc4c207f2f0793d849c42ee2eba98d284e4c2697bfe9c7e205da36
+⏰ Time: 2025-10-13 16:12:13
+
+🚨 LARGE TRADE ALERT - 2025-10-13 16:12:14
+💰 Value: $102.96
+📊 Market: Spread: Bills (-4.5)
+📈 Side: BUY
+📏 Size: 234
+💵 Price: 0.440000
+👤 Wallet: 0x4231E98f3b1044C3B34bF19Cb27B9441d157F63e
+🔗 Transaction: 0xb02dbda416bc4c207f2f0793d849c42ee2eba98d284e4c2697bfe9c7e205da36
+⏰ Time: 2025-10-13 16:12:13
+

@@ -5,6 +5,7 @@ import (
 	"encoding/json"
 	"fmt"
 	"io"
+	"log"
 	"net/http"
 	"strconv"
 	"strings"
@@ -90,6 +91,149 @@ func (p *PolymarketClient) GetMarkets(ctx context.Context) ([]models.GammaMarket
 	}
 
 	return markets, nil
+}
+
+// GetMarketsWithPagination fetches markets with pagination support
+func (p *PolymarketClient) GetMarketsWithPagination(ctx context.Context, limit, offset int) ([]models.GammaMarket, error) {
+	url := fmt.Sprintf("%s/markets?limit=%d&offset=%d", p.gammaAPIURL, limit, offset)
+	req, err := http.NewRequestWithContext(ctx, "GET", url, nil)
+	if err != nil {
+		return nil, fmt.Errorf("failed to create request: %w", err)
+	}
+
+	resp, err := p.httpClient.Do(req)
+	if err != nil {
+		return nil, fmt.Errorf("failed to fetch markets: %w", err)
+	}
+	defer resp.Body.Close()
+
+	if resp.StatusCode != http.StatusOK {
+		return nil, fmt.Errorf("API returned status %d", resp.StatusCode)
+	}
+
+	body, err := io.ReadAll(resp.Body)
+	if err != nil {
+		return nil, fmt.Errorf("failed to read response body: %w", err)
+	}
+
+	var markets []models.GammaMarket
+	if err := json.Unmarshal(body, &markets); err != nil {
+		return nil, fmt.Errorf("failed to unmarshal markets: %w", err)
+	}
+
+	return markets, nil
+}
+
+// GetAllMarkets fetches all markets using pagination
+func (p *PolymarketClient) GetAllMarkets(ctx context.Context) ([]models.GammaMarket, error) {
+	var allMarkets []models.GammaMarket
+	limit := 100
+	offset := 0
+
+	for {
+		markets, err := p.GetMarketsWithPagination(ctx, limit, offset)
+		if err != nil {
+			// Retry logic for connection issues
+			if strings.Contains(err.Error(), "connection reset") || strings.Contains(err.Error(), "timeout") {
+				log.Printf("⚠️  Connection issue at offset %d, retrying in 2 seconds...", offset)
+				time.Sleep(2 * time.Second)
+				continue
+			}
+			return nil, fmt.Errorf("failed to fetch markets at offset %d: %w", offset, err)
+		}
+
+		if len(markets) == 0 {
+			break
+		}
+
+		allMarkets = append(allMarkets, markets...)
+		offset += limit
+
+		log.Printf("📊 Fetched %d markets (total: %d)", len(markets), len(allMarkets))
+
+		// Add a longer delay to be respectful to the API
+		time.Sleep(500 * time.Millisecond)
+	}
+
+	return allMarkets, nil
+}
+
+// GetClosedMarkets fetches and filters only closed markets from Gamma API
+func (p *PolymarketClient) GetClosedMarkets(ctx context.Context) ([]models.GammaMarket, error) {
+	markets, err := p.GetMarkets(ctx)
+	if err != nil {
+		return nil, err
+	}
+
+	var closedMarkets []models.GammaMarket
+	for _, market := range markets {
+		if market.Closed {
+			closedMarkets = append(closedMarkets, market)
+		}
+	}
+
+	return closedMarkets, nil
+}
+
+// GetAllClosedMarkets fetches all closed markets using the closed=true parameter
+func (p *PolymarketClient) GetAllClosedMarkets(ctx context.Context) ([]models.GammaMarket, error) {
+	return p.GetAllClosedMarketsWithLimit(ctx, 10000) // Default limit of 10,000 markets
+}
+
+// GetAllClosedMarketsWithLimit fetches closed markets with a specified limit
+func (p *PolymarketClient) GetAllClosedMarketsWithLimit(ctx context.Context, maxMarkets int) ([]models.GammaMarket, error) {
+	var allClosedMarkets []models.GammaMarket
+	limit := 100
+	offset := 0
+
+	for len(allClosedMarkets) < maxMarkets {
+		url := fmt.Sprintf("%s/markets?closed=true&limit=%d&offset=%d", p.gammaAPIURL, limit, offset)
+		req, err := http.NewRequestWithContext(ctx, "GET", url, nil)
+		if err != nil {
+			return nil, fmt.Errorf("failed to create request: %w", err)
+		}
+
+		resp, err := p.httpClient.Do(req)
+		if err != nil {
+			// Retry logic for connection issues
+			if strings.Contains(err.Error(), "connection reset") || strings.Contains(err.Error(), "timeout") {
+				log.Printf("⚠️  Connection issue at offset %d, retrying in 2 seconds...", offset)
+				time.Sleep(2 * time.Second)
+				continue
+			}
+			return nil, fmt.Errorf("failed to fetch closed markets at offset %d: %w", offset, err)
+		}
+		defer resp.Body.Close()
+
+		if resp.StatusCode != http.StatusOK {
+			body, _ := io.ReadAll(resp.Body)
+			return nil, fmt.Errorf("API returned status %d: %s", resp.StatusCode, string(body))
+		}
+
+		body, err := io.ReadAll(resp.Body)
+		if err != nil {
+			return nil, fmt.Errorf("failed to read response body: %w", err)
+		}
+
+		var markets []models.GammaMarket
+		if err := json.Unmarshal(body, &markets); err != nil {
+			return nil, fmt.Errorf("failed to unmarshal closed markets: %w", err)
+		}
+
+		if len(markets) == 0 {
+			break
+		}
+
+		allClosedMarkets = append(allClosedMarkets, markets...)
+		offset += limit
+
+		log.Printf("📊 Fetched %d closed markets (total: %d)", len(markets), len(allClosedMarkets))
+
+		// Add a delay to be respectful to the API
+		time.Sleep(500 * time.Millisecond)
+	}
+
+	return allClosedMarkets, nil
 }
 
 // Data API methods
@@ -193,6 +337,32 @@ func (p *PolymarketClient) GetTradesByCondition(ctx context.Context, conditionID
 	return &response, nil
 }
 
+// GetAllTradesForMarket fetches all trades for a specific market using pagination
+func (p *PolymarketClient) GetAllTradesForMarket(ctx context.Context, conditionID string) ([]models.DataAPITrade, error) {
+	var allTrades []models.DataAPITrade
+	limit := 100
+	page := 1
+
+	for {
+		response, err := p.GetTradesByCondition(ctx, conditionID, page, limit)
+		if err != nil {
+			return nil, fmt.Errorf("failed to fetch trades for market %s at page %d: %w", conditionID, page, err)
+		}
+
+		if len(response.Data) == 0 {
+			break
+		}
+
+		allTrades = append(allTrades, response.Data...)
+		page++
+
+		// Add a small delay to be respectful to the API
+		time.Sleep(100 * time.Millisecond)
+	}
+
+	return allTrades, nil
+}
+
 func (p *PolymarketClient) GetAllTrades(ctx context.Context, batchSize int) ([]models.DataAPITrade, error) {
 	var allTrades []models.DataAPITrade
 	page := 1
@@ -292,8 +462,15 @@ func (p *PolymarketClient) ConvertGammaEventToEvent(gammaEvent models.GammaEvent
 }
 
 func (p *PolymarketClient) ConvertGammaMarketToMarket(gammaMarket models.GammaMarket) models.Market {
-	// Extract event ID from the market's parent event or use a default
-	eventID := int64(0) // You might need to get this from the parent event
+	// Extract event ID from the events array, or use default if none exists
+	eventID := int64(1) // Default fallback
+
+	if len(gammaMarket.Events) > 0 {
+		// Use the first event's ID
+		if parsedID, err := strconv.ParseInt(gammaMarket.Events[0].ID, 10, 64); err == nil {
+			eventID = parsedID
+		}
+	}
 
 	return models.Market{
 		ConditionID:     gammaMarket.ConditionID,

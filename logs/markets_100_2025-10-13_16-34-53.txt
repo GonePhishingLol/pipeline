@@ -1,0 +1,108 @@
+100 Markets Collection - 2025-10-13 16:34:53
+Total markets collected: 100
+=================================================================================
+
+Market 1: Will Joe Biden get Coronavirus before the election? - ERROR STORING: ERROR: insert or update on table "markets" violates foreign key constraint "markets_event_id_fkey" (SQLSTATE 23503)
+Market 2: Will Airbnb begin publicly trading before Jan 1, 2021? - ERROR STORING: ERROR: insert or update on table "markets" violates foreign key constraint "markets_event_id_fkey" (SQLSTATE 23503)
+Market 3: Will a new Supreme Court Justice be confirmed before Nov 3rd, 2020? - ERROR STORING: ERROR: insert or update on table "markets" violates foreign key constraint "markets_event_id_fkey" (SQLSTATE 23503)
+Market 4: Will Kim Kardashian and Kanye West divorce before Jan 1, 2021? - ERROR STORING: ERROR: insert or update on table "markets" violates foreign key constraint "markets_event_id_fkey" (SQLSTATE 23503)
+Market 5: Will Coinbase begin publicly trading before Jan 1, 2021? - ERROR STORING: ERROR: insert or update on table "markets" violates foreign key constraint "markets_event_id_fkey" (SQLSTATE 23503)
+Market 6: What will the price of Bitcoin be on November 4th, 2020? - ERROR STORING: ERROR: insert or update on table "markets" violates foreign key constraint "markets_event_id_fkey" (SQLSTATE 23503)
+Market 7: Will Trump win the 2020 U.S. presidential election? - ERROR STORING: ERROR: insert or update on table "markets" violates foreign key constraint "markets_event_id_fkey" (SQLSTATE 23503)
+Market 8: Will there be an Emergency Use Authorization (EUA) granted for a COVID-19 vaccine prior to Nov 3 2020? - ERROR STORING: ERROR: insert or update on table "markets" violates foreign key constraint "markets_event_id_fkey" (SQLSTATE 23503)
+Market 9: What will the total value locked (TVL) in DeFi be at the end of 2020, according to DefiPulse? - ERROR STORING: ERROR: insert or update on table "markets" violates foreign key constraint "markets_event_id_fkey" (SQLSTATE 23503)
+Market 10: What will the USD price of Filecoin ($FIL) be on November 17th, 2020? - ERROR STORING: ERROR: insert or update on table "markets" violates foreign key constraint "markets_event_id_fkey" (SQLSTATE 23503)
+Market 11: Will Drake release a new studio album before the end of 2020? - ERROR STORING: ERROR: insert or update on table "markets" violates foreign key constraint "markets_event_id_fkey" (SQLSTATE 23503)
+Market 12: Which party will win Florida in the 2020 presidential election? - ERROR STORING: ERROR: insert or update on table "markets" violates foreign key constraint "markets_event_id_fkey" (SQLSTATE 23503)
+Market 13: How many confirmed Coronavirus cases will there be at EOY in the USA? - ERROR STORING: ERROR: insert or update on table "markets" violates foreign key constraint "markets_event_id_fkey" (SQLSTATE 23503)
+Market 14: Who will win the 2020 MLB World Series? - ERROR STORING: ERROR: insert or update on table "markets" violates foreign key constraint "markets_event_id_fkey" (SQLSTATE 23503)
+Market 15: Will Dharma’s Phase 1 Retroactive UNI Distribution proposal pass? - ERROR STORING: ERROR: insert or update on table "markets" violates foreign key constraint "markets_event_id_fkey" (SQLSTATE 23503)
+Market 16: Will there be a federal charge filed against Hunter Biden before 2021? - ERROR STORING: ERROR: insert or update on table "markets" violates foreign key constraint "markets_event_id_fkey" (SQLSTATE 23503)
+Market 17: Will BTC break $15k before 2021? - ERROR STORING: ERROR: insert or update on table "markets" violates foreign key constraint "markets_event_id_fkey" (SQLSTATE 23503)
+Market 18: Will Khabib win his UFC 254 Fight? - ERROR STORING: ERROR: insert or update on table "markets" violates foreign key constraint "markets_event_id_fkey" (SQLSTATE 23503)
+Market 19: Will 538 outperform The Economist in forecasting the 2020 Presidential Election? - ERROR STORING: ERROR: insert or update on table "markets" violates foreign key constraint "markets_event_id_fkey" (SQLSTATE 23503)
+Market 20: Who will win the 2020 League of Legends World Championship? - ERROR STORING: ERROR: insert or update on table "markets" violates foreign key constraint "markets_event_id_fkey" (SQLSTATE 23503)
+Market 21: Which party will win Pennsylvania in the 2020 presidential election? - ERROR STORING: ERROR: insert or update on table "markets" violates foreign key constraint "markets_event_id_fkey" (SQLSTATE 23503)
+Market 22: Which party will win Texas in the 2020 presidential election? - ERROR STORING: ERROR: insert or update on table "markets" violates foreign key constraint "markets_event_id_fkey" (SQLSTATE 23503)
+Market 23: Which party will win North Carolina in the 2020 presidential election? - ERROR STORING: ERROR: insert or update on table "markets" violates foreign key constraint "markets_event_id_fkey" (SQLSTATE 23503)
+Market 24: Which party will win Georgia in the 2020 presidential election? - ERROR STORING: ERROR: insert or update on table "markets" violates foreign key constraint "markets_event_id_fkey" (SQLSTATE 23503)
+Market 25: Which party will win Arizona in the 2020 Presidential Election? - ERROR STORING: ERROR: insert or update on table "markets" violates foreign key constraint "markets_event_id_fkey" (SQLSTATE 23503)
+Market 26: Will Donald Trump tweet announcing that he won the election before November 5th 2020? - ERROR STORING: ERROR: insert or update on table "markets" violates foreign key constraint "markets_event_id_fkey" (SQLSTATE 23503)
+Market 27: Will the Associated Press publish a tweet calling the 2020 US presidential election before November 6? - ERROR STORING: ERROR: insert or update on table "markets" violates foreign key constraint "markets_event_id_fkey" (SQLSTATE 23503)
+Market 28: Will the Ethereum 2.0 Genesis Event happen successfully on December 1st, 2020? - ERROR STORING: ERROR: insert or update on table "markets" violates foreign key constraint "markets_event_id_fkey" (SQLSTATE 23503)
+Market 29: Will $BTC break $20k before 2021? - ERROR STORING: ERROR: insert or update on table "markets" violates foreign key constraint "markets_event_id_fkey" (SQLSTATE 23503)
+Market 30: Will Donald Trump formally concede the 2020 US Election before December 1st, 2020? - ERROR STORING: ERROR: insert or update on table "markets" violates foreign key constraint "markets_event_id_fkey" (SQLSTATE 23503)
+Market 31: Will LaMelo Ball be the first pick in the 2020 NBA draft? - ERROR STORING: ERROR: insert or update on table "markets" violates foreign key constraint "markets_event_id_fkey" (SQLSTATE 23503)
+Market 32: Will Kanye West release a new studio album before 2021? - ERROR STORING: ERROR: insert or update on table "markets" violates foreign key constraint "markets_event_id_fkey" (SQLSTATE 23503)
+Market 33: Will Donald Trump attend Joe Biden’s inauguration ceremony in person? - ERROR STORING: ERROR: insert or update on table "markets" violates foreign key constraint "markets_event_id_fkey" (SQLSTATE 23503)
+Market 34: What will Airbnb's market cap be at close on its 1st day publicly trading? - ERROR STORING: ERROR: insert or update on table "markets" violates foreign key constraint "markets_event_id_fkey" (SQLSTATE 23503)
+Market 35: Will Donald Trump be inaugurated for his second term as President of the USA on Inauguration Day, January 20th, 2021? - ERROR STORING: ERROR: insert or update on table "markets" violates foreign key constraint "markets_event_id_fkey" (SQLSTATE 23503)
+Market 36: Will Trump win any of Pennsylvania, Arizona or Georgia? - ERROR STORING: ERROR: insert or update on table "markets" violates foreign key constraint "markets_event_id_fkey" (SQLSTATE 23503)
+Market 37: Will any art piece on Superrare sell for more than $100k before 2021? - ERROR STORING: ERROR: insert or update on table "markets" violates foreign key constraint "markets_event_id_fkey" (SQLSTATE 23503)
+Market 38: Will Uniswap v3 launch before 2021? - ERROR STORING: ERROR: insert or update on table "markets" violates foreign key constraint "markets_event_id_fkey" (SQLSTATE 23503)
+Market 39: Will the Seahawks or the Rams win their week 10 NFL matchup? - ERROR STORING: ERROR: insert or update on table "markets" violates foreign key constraint "markets_event_id_fkey" (SQLSTATE 23503)
+Market 40: Will indoor dining be prohibited in NYC at any point before 2021? - ERROR STORING: ERROR: insert or update on table "markets" violates foreign key constraint "markets_event_id_fkey" (SQLSTATE 23503)
+Market 41: Will Pfizer's COVID-19 vaccine be the first to receive FDA approval or Emergency Use Authorization (EUA)? - ERROR STORING: ERROR: insert or update on table "markets" violates foreign key constraint "markets_event_id_fkey" (SQLSTATE 23503)
+Market 42: Will Sushiswap have more TVL than Uniswap at any time before November 24th, according to DefiPulse? - ERROR STORING: ERROR: insert or update on table "markets" violates foreign key constraint "markets_event_id_fkey" (SQLSTATE 23503)
+Market 43: Will $BTC break $20k before Thanksgiving? - ERROR STORING: ERROR: insert or update on table "markets" violates foreign key constraint "markets_event_id_fkey" (SQLSTATE 23503)
+Market 44: Will Liverpool beat Leicester City in their Matchday 9 game? - ERROR STORING: ERROR: insert or update on table "markets" violates foreign key constraint "markets_event_id_fkey" (SQLSTATE 23503)
+Market 45: Will Deiveson Figueiredo win his UFC 255 match? - ERROR STORING: ERROR: insert or update on table "markets" violates foreign key constraint "markets_event_id_fkey" (SQLSTATE 23503)
+Market 46: What will the average sale price of the Jordan 1 Mocha on StockX be on Christmas Day? - ERROR STORING: ERROR: insert or update on table "markets" violates foreign key constraint "markets_event_id_fkey" (SQLSTATE 23503)
+Market 47: Will Trump Pardon Himself in His First Term? - ERROR STORING: ERROR: insert or update on table "markets" violates foreign key constraint "markets_event_id_fkey" (SQLSTATE 23503)
+Market 48: Which party will win the U.S. Senate runoff in Georgia? (Ossoff - D vs. Perdue - R) - ERROR STORING: ERROR: insert or update on table "markets" violates foreign key constraint "markets_event_id_fkey" (SQLSTATE 23503)
+Market 49: Which party will win the U.S. Senate special election in Georgia? (Loeffler - R vs Warnock - D) - ERROR STORING: ERROR: insert or update on table "markets" violates foreign key constraint "markets_event_id_fkey" (SQLSTATE 23503)
+Market 50: Will Coinbase reach #1 in the Finance category on the US iOS App Store before 2021? - ERROR STORING: ERROR: insert or update on table "markets" violates foreign key constraint "markets_event_id_fkey" (SQLSTATE 23503)
+Market 51: Superbowl 55: Kansas City Chiefs vs Tampa Bay Buccaneers - ERROR STORING: ERROR: insert or update on table "markets" violates foreign key constraint "markets_event_id_fkey" (SQLSTATE 23503)
+Market 52: Will Jake Paul win his boxing match against Nate Robinson? - ERROR STORING: ERROR: insert or update on table "markets" violates foreign key constraint "markets_event_id_fkey" (SQLSTATE 23503)
+Market 53: Will Mike Tyson win his boxing match against Roy Jones Jr? - ERROR STORING: ERROR: insert or update on table "markets" violates foreign key constraint "markets_event_id_fkey" (SQLSTATE 23503)
+Market 54: Will Donald Trump join Parler before Inauguration Day? - ERROR STORING: ERROR: insert or update on table "markets" violates foreign key constraint "markets_event_id_fkey" (SQLSTATE 23503)
+Market 55: What will the average sale price of a PS5 be on StockX on Christmas Day? - ERROR STORING: ERROR: insert or update on table "markets" violates foreign key constraint "markets_event_id_fkey" (SQLSTATE 23503)
+Market 56: What rating will theneedledrop give Drake’s "Certified Lover Boy"? - ERROR STORING: ERROR: insert or update on table "markets" violates foreign key constraint "markets_event_id_fkey" (SQLSTATE 23503)
+Market 57: Will Floyd Mayweather beat Logan Paul in their boxing exhibition match? - ERROR STORING: ERROR: insert or update on table "markets" violates foreign key constraint "markets_event_id_fkey" (SQLSTATE 23503)
+Market 58: Will Donald Trump pardon Julian Assange? - ERROR STORING: ERROR: insert or update on table "markets" violates foreign key constraint "markets_event_id_fkey" (SQLSTATE 23503)
+Market 59: Will Playboi Carti release a new album before 2021? - ERROR STORING: ERROR: insert or update on table "markets" violates foreign key constraint "markets_event_id_fkey" (SQLSTATE 23503)
+Market 60: Will Donald Trump pardon Ross Ulbricht? - ERROR STORING: ERROR: insert or update on table "markets" violates foreign key constraint "markets_event_id_fkey" (SQLSTATE 23503)
+Market 61: Will Donald Trump pardon Edward Snowden? - ERROR STORING: ERROR: insert or update on table "markets" violates foreign key constraint "markets_event_id_fkey" (SQLSTATE 23503)
+Market 62: Will any Electoral College Certificates of Vote be formally challenged in Congress? - ERROR STORING: ERROR: insert or update on table "markets" violates foreign key constraint "markets_event_id_fkey" (SQLSTATE 23503)
+Market 63: Which party will control the senate? - ERROR STORING: ERROR: insert or update on table "markets" violates foreign key constraint "markets_event_id_fkey" (SQLSTATE 23503)
+Market 64: Will ETH be above $1,500 on January 27th? - ERROR STORING: ERROR: insert or update on table "markets" violates foreign key constraint "markets_event_id_fkey" (SQLSTATE 23503)
+Market 65: Will $BTC break $25k before March 1st? - ERROR STORING: ERROR: insert or update on table "markets" violates foreign key constraint "markets_event_id_fkey" (SQLSTATE 23503)
+Market 66: What will Coinbase’s market cap be 1 week after it starts publicly trading? - ERROR STORING: ERROR: insert or update on table "markets" violates foreign key constraint "markets_event_id_fkey" (SQLSTATE 23503)
+Market 67: Will Tesla announce a Bitcoin purchase before March 1, 2021? - ERROR STORING: ERROR: insert or update on table "markets" violates foreign key constraint "markets_event_id_fkey" (SQLSTATE 23503)
+Market 68: Will Bitcoin or Tesla have a higher market cap on March 1, 2021? - ERROR STORING: ERROR: insert or update on table "markets" violates foreign key constraint "markets_event_id_fkey" (SQLSTATE 23503)
+Market 69: Will 100 million people have received a dose of an approved COVID-19 vaccine in the US by April 1, 2021? - ERROR STORING: ERROR: insert or update on table "markets" violates foreign key constraint "markets_event_id_fkey" (SQLSTATE 23503)
+Market 70: Will President Trump be suspended from Twitter before April 1, 2021? - ERROR STORING: ERROR: insert or update on table "markets" violates foreign key constraint "markets_event_id_fkey" (SQLSTATE 23503)
+Market 71: Will Andrew Yang win the Democratic primary for Mayor of New York City in 2021? - ERROR STORING: ERROR: insert or update on table "markets" violates foreign key constraint "markets_event_id_fkey" (SQLSTATE 23503)
+Market 72: Will Kim Kardashian or Kanye West file for divorce before March 1, 2021? - ERROR STORING: context canceled
+Market 73: Will Coinbase delist Ripple (XRP) before they begin publicly trading? - ERROR STORING: context canceled
+Market 74: Will Joe Biden be inaugurated as President of the USA on January 20th, 2021? - ERROR STORING: context canceled
+Market 75: Will Donald Trump pardon a family member before Inauguration Day? - ERROR STORING: context canceled
+Market 76: Will $BTC break $50k before April 1st, 2021? - ERROR STORING: context canceled
+Market 77: Will the Titans or the Ravens win their January 10th NFL Wild Card matchup? - ERROR STORING: context canceled
+Market 78: Will Trump complete his first term? - ERROR STORING: context canceled
+Market 79: Will Joe Biden be President of the USA on March 1, 2021? - ERROR STORING: context canceled
+Market 80: Who will the world's richest person be on February 27, 2021? - ERROR STORING: context canceled
+Market 81: Will Donald Trump be impeached again before the end of his term? - ERROR STORING: context canceled
+Market 82: Will an official Presidential inauguration take place in-person outside the US Capitol on January 20th, 2021? - ERROR STORING: context canceled
+Market 83: Will the Senate convict Donald Trump on impeachment by April 29, 2021? - ERROR STORING: context canceled
+Market 84: Will Joe Biden be officially inaugurated as President in-person outside the US capitol on January 20th, 2021? - ERROR STORING: context canceled
+Market 85: Will Donald Trump's Twitter account be active on March 1, 2021? - ERROR STORING: context canceled
+Market 86: $2000 stimulus checks by February 28, 2021? - ERROR STORING: context canceled
+Market 87: Donald Trump federally charged by February 20th? - ERROR STORING: context canceled
+Market 88: Will Conor McGregor win his UFC 257 match on January 23? - ERROR STORING: context canceled
+Market 89: Will the Rams or the Packers win their Jan 16th matchup? - ERROR STORING: context canceled
+Market 90: Will the Buccaneers or the Saints win their Jan 17th matchup? - ERROR STORING: context canceled
+Market 91: Will the Browns or the Chiefs win their Jan 17th matchup? - ERROR STORING: context canceled
+Market 92: Will the Ravens or Bills win their January 16th matchup? - ERROR STORING: context canceled
+Market 93: Will YFI total supply be greater than 30,000 by March 15th? - ERROR STORING: context canceled
+Market 94: How many tweets will @DonaldJTrumpJr post from Jan 18th to 25th? - ERROR STORING: context canceled
+Market 95: Will the US have fewer than 50,000 new COVID-19 cases on any day before March 15, 2021? - ERROR STORING: context canceled
+Market 96: Will Donald Trump be President of the USA on March 31, 2021? - ERROR STORING: context canceled
+Market 97: Will the Green Bay Packers or the Tampa Bay Buccaneers win the NFC Championship? - ERROR STORING: context canceled
+Market 98: Will the Buffalo Bills or the Kansas City Chiefs win the AFC Championship? - ERROR STORING: context canceled
+Market 99: Will DeFi Dominance on CoinGecko be above 10% on March 15, 2021? - ERROR STORING: context canceled
+Market 100: How many Senators will vote to convict Donald Trump on incitement by March 1? - ERROR STORING: context canceled
+=================================================================================
+SUMMARY:
+Total markets fetched: 100
+Markets stored in Supabase: 0

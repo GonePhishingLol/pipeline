@@ -1,0 +1,196 @@
+Polymarket Trade Watcher - Started at 2025-10-13 16:48:06
+Threshold: $1500.00
+=                                                                               =
+
+{
+  "asset": {
+    "icon": "https://polymarket-upload.s3.us-east-2.amazonaws.com/counter-strike-image-16c415c538.png",
+    "id": "103929299733382353365727709042788583322758230626891469566373172333045323592424"
+  },
+  "market": {
+    "condition_id": "0xd9e4f2fe4c87e79c79a4a0e9190265a4b3540198c7228fbeca1a50b61412370a",
+    "event_slug": "cs2-faze-fut-2025-10-14",
+    "slug": "cs2-faze-fut-2025-10-14",
+    "title": "Counter-Strike: FaZe vs FUT Esports (BO1)"
+  },
+  "timestamp": "2025-10-13T16:48:07-07:00",
+  "trade": {
+    "outcome": "FUT Esports",
+    "outcome_index": 1,
+    "price": 0.31,
+    "side": "BUY",
+    "size": 12000
+  },
+  "trade_timestamp": "2025-10-13 16:48:07",
+  "trader": {
+    "bio": "",
+    "name": "illumizzz",
+    "pseudonym": "Incompatible-Parcel",
+    "wallet": "0x9E2f652eDCC5f944f33f68410d10eA4464a9EC47"
+  },
+  "transaction": {
+    "hash": "0xb2a28bad1f352a90b8e77e350d16039d8e2dec6bace7a99ce9081201f06648ee"
+  },
+  "value": 3720
+}
+,
+{
+  "asset": {
+    "icon": "https://polymarket-upload.s3.us-east-2.amazonaws.com/counter-strike-image-16c415c538.png",
+    "id": "45421931224734453539438752387506372739130258286532991358564872898050450596592"
+  },
+  "market": {
+    "condition_id": "0xd9e4f2fe4c87e79c79a4a0e9190265a4b3540198c7228fbeca1a50b61412370a",
+    "event_slug": "cs2-faze-fut-2025-10-14",
+    "slug": "cs2-faze-fut-2025-10-14",
+    "title": "Counter-Strike: FaZe vs FUT Esports (BO1)"
+  },
+  "timestamp": "2025-10-13T16:48:08-07:00",
+  "trade": {
+    "outcome": "FaZe",
+    "outcome_index": 0,
+    "price": 0.69,
+    "side": "BUY",
+    "size": 18802
+  },
+  "trade_timestamp": "2025-10-13 16:48:07",
+  "trader": {
+    "bio": "",
+    "name": "ScroooogeMcDuck",
+    "pseudonym": "Big-Neighbour",
+    "wallet": "0xC35049Bc7B6Bd28A49a40B261466ca91AAd63669"
+  },
+  "transaction": {
+    "hash": "0xb2a28bad1f352a90b8e77e350d16039d8e2dec6bace7a99ce9081201f06648ee"
+  },
+  "value": 12973.38
+}
+,
+{
+  "asset": {
+    "icon": "https://polymarket-upload.s3.us-east-2.amazonaws.com/counter-strike-image-16c415c538.png",
+    "id": "103929299733382353365727709042788583322758230626891469566373172333045323592424"
+  },
+  "market": {
+    "condition_id": "0xd9e4f2fe4c87e79c79a4a0e9190265a4b3540198c7228fbeca1a50b61412370a",
+    "event_slug": "cs2-faze-fut-2025-10-14",
+    "slug": "cs2-faze-fut-2025-10-14",
+    "title": "Counter-Strike: FaZe vs FUT Esports (BO1)"
+  },
+  "timestamp": "2025-10-13T16:48:08-07:00",
+  "trade": {
+    "outcome": "FUT Esports",
+    "outcome_index": 1,
+    "price": 0.31,
+    "side": "BUY",
+    "size": 6776
+  },
+  "trade_timestamp": "2025-10-13 16:48:07",
+  "trader": {
+    "bio": "",
+    "name": "hotdog44",
+    "pseudonym": "Both-Risk",
+    "wallet": "0x69378489C322133B285a669963d058dd5c5c085D"
+  },
+  "transaction": {
+    "hash": "0xb2a28bad1f352a90b8e77e350d16039d8e2dec6bace7a99ce9081201f06648ee"
+  },
+  "value": 2100.56
+}
+,
+{
+  "asset": {
+    "icon": "https://polymarket-upload.s3.us-east-2.amazonaws.com/lol-worlds-2025-winner-BXu6kuHtJiSO.jpg",
+    "id": "85133855026604995731668408107062476065390847810306570774358406428516375462003"
+  },
+  "market": {
+    "condition_id": "0x21574e917bb08ba5c808168267737e01fdb61edb38e14ccd94e33f487c8e1204",
+    "event_slug": "lol-worlds-2025-winner",
+    "slug": "will-flyquest-win-lol-worlds-2025",
+    "title": "Will FlyQuest win LoL Worlds 2025?"
+  },
+  "timestamp": "2025-10-13T16:48:45-07:00",
+  "trade": {
+    "outcome": "No",
+    "outcome_index": 1,
+    "price": 0.982,
+    "side": "BUY",
+    "size": 2182
+  },
+  "trade_timestamp": "2025-10-13 16:48:45",
+  "trader": {
+    "bio": "",
+    "name": "0x138aD4FD2E68C3468FaB74a6O1AD166894952a04",
+    "pseudonym": "True-Restriction",
+    "wallet": "0x138aCC285e9125199b9D3B593D01Ee05eF4f2a04"
+  },
+  "transaction": {
+    "hash": "0x2d7c1cd5bbd1d1ac1e4246422435ca991cdf4cfb2d9c49fece65b90227c34bbf"
+  },
+  "value": 2142.724
+}
+,
+{
+  "asset": {
+    "icon": "https://polymarket-upload.s3.us-east-2.amazonaws.com/gaza-mass-population-relocation-in-2025-H5MTpz0MN3Ld.jpg",
+    "id": "6036570196480332368699194832858810396929689584263424568082731156729509264176"
+  },
+  "market": {
+    "condition_id": "0x4bd1327edfdbb3c23f8cc81094435aaa421f1f77a9eab6e867ff055905862a3a",
+    "event_slug": "gaza-mass-population-relocation-in-2025",
+    "slug": "gaza-mass-population-relocation-in-2025",
+    "title": "Gaza mass population relocation in 2025?"
+  },
+  "timestamp": "2025-10-13T16:48:49-07:00",
+  "trade": {
+    "outcome": "No",
+    "outcome_index": 1,
+    "price": 0.9686077680255117,
+    "side": "BUY",
+    "size": 4051
+  },
+  "trade_timestamp": "2025-10-13 16:48:49",
+  "trader": {
+    "bio": "",
+    "name": "dwFqcd4Z",
+    "pseudonym": "Vigilant-Railing",
+    "wallet": "0xe5c215AC428D4143F9eBc817C9Ac6E717A2E2AB0"
+  },
+  "transaction": {
+    "hash": "0x330ee3e23efd6a3dfcad6ad4616dff1ef514dfc5176ae2e00114b3078c1f554d"
+  },
+  "value": 3923.830068271348
+}
+,
+{
+  "asset": {
+    "icon": "https://polymarket-upload.s3.us-east-2.amazonaws.com/gaza-mass-population-relocation-in-2025-H5MTpz0MN3Ld.jpg",
+    "id": "6036570196480332368699194832858810396929689584263424568082731156729509264176"
+  },
+  "market": {
+    "condition_id": "0x4bd1327edfdbb3c23f8cc81094435aaa421f1f77a9eab6e867ff055905862a3a",
+    "event_slug": "gaza-mass-population-relocation-in-2025",
+    "slug": "gaza-mass-population-relocation-in-2025",
+    "title": "Gaza mass population relocation in 2025?"
+  },
+  "timestamp": "2025-10-13T16:48:50-07:00",
+  "trade": {
+    "outcome": "No",
+    "outcome_index": 1,
+    "price": 0.969,
+    "side": "SELL",
+    "size": 1766
+  },
+  "trade_timestamp": "2025-10-13 16:48:49",
+  "trader": {
+    "bio": "",
+    "name": "The Spirit of Ukraine\u003eUMA",
+    "pseudonym": "Impassioned-Watch",
+    "wallet": "0x0C0E270CF879583d6a0142Fc817e05b768d0434e"
+  },
+  "transaction": {
+    "hash": "0x330ee3e23efd6a3dfcad6ad4616dff1ef514dfc5176ae2e00114b3078c1f554d"
+  },
+  "value": 1711.254
+}
+,

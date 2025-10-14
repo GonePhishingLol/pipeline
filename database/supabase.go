@@ -220,6 +220,83 @@ func (s *SupabaseClient) GetTradesByCondition(ctx context.Context, conditionID s
 	return trades, nil
 }
 
+// LiveTrade operations
+func (s *SupabaseClient) UpsertLiveTrade(ctx context.Context, liveTrade *models.LiveTrade) error {
+	query := `
+		INSERT INTO live_trades (
+			transaction_hash, condition_id, proxy_wallet, side, price, size, timestamp,
+			event_slug, market_slug, title, outcome, outcome_index,
+			user_name, user_pseudonym, profile_image,
+			trade_value, capture_threshold, created_at, source
+		) VALUES ($1, $2, $3, $4, $5, $6, $7, $8, $9, $10, $11, $12, $13, $14, $15, $16, $17, $18, $19)
+		ON CONFLICT (transaction_hash) DO UPDATE SET
+			condition_id = EXCLUDED.condition_id,
+			proxy_wallet = EXCLUDED.proxy_wallet,
+			side = EXCLUDED.side,
+			price = EXCLUDED.price,
+			size = EXCLUDED.size,
+			timestamp = EXCLUDED.timestamp,
+			event_slug = EXCLUDED.event_slug,
+			market_slug = EXCLUDED.market_slug,
+			title = EXCLUDED.title,
+			outcome = EXCLUDED.outcome,
+			outcome_index = EXCLUDED.outcome_index,
+			user_name = EXCLUDED.user_name,
+			user_pseudonym = EXCLUDED.user_pseudonym,
+			profile_image = EXCLUDED.profile_image,
+			trade_value = EXCLUDED.trade_value,
+			capture_threshold = EXCLUDED.capture_threshold,
+			source = EXCLUDED.source
+		RETURNING id`
+
+	err := s.pool.QueryRow(ctx, query,
+		liveTrade.TransactionHash, liveTrade.ConditionID, liveTrade.ProxyWallet,
+		liveTrade.Side, liveTrade.Price, liveTrade.Size, liveTrade.Timestamp,
+		liveTrade.EventSlug, liveTrade.MarketSlug, liveTrade.Title,
+		liveTrade.Outcome, liveTrade.OutcomeIndex,
+		liveTrade.UserName, liveTrade.UserPseudonym, liveTrade.ProfileImage,
+		liveTrade.TradeValue, liveTrade.CaptureThreshold, liveTrade.CreatedAt, liveTrade.Source,
+	).Scan(&liveTrade.ID)
+
+	return err
+}
+
+func (s *SupabaseClient) GetLiveTrades(ctx context.Context, limit int) ([]models.LiveTrade, error) {
+	query := `
+		SELECT id, transaction_hash, condition_id, proxy_wallet, side, price, size, timestamp,
+		       event_slug, market_slug, title, outcome, outcome_index,
+		       user_name, user_pseudonym, profile_image,
+		       trade_value, capture_threshold, created_at, source
+		FROM live_trades 
+		ORDER BY timestamp DESC 
+		LIMIT $1`
+
+	rows, err := s.pool.Query(ctx, query, limit)
+	if err != nil {
+		return nil, err
+	}
+	defer rows.Close()
+
+	var liveTrades []models.LiveTrade
+	for rows.Next() {
+		var liveTrade models.LiveTrade
+		err := rows.Scan(
+			&liveTrade.ID, &liveTrade.TransactionHash, &liveTrade.ConditionID,
+			&liveTrade.ProxyWallet, &liveTrade.Side, &liveTrade.Price, &liveTrade.Size,
+			&liveTrade.Timestamp, &liveTrade.EventSlug, &liveTrade.MarketSlug,
+			&liveTrade.Title, &liveTrade.Outcome, &liveTrade.OutcomeIndex,
+			&liveTrade.UserName, &liveTrade.UserPseudonym, &liveTrade.ProfileImage,
+			&liveTrade.TradeValue, &liveTrade.CaptureThreshold, &liveTrade.CreatedAt, &liveTrade.Source,
+		)
+		if err != nil {
+			return nil, err
+		}
+		liveTrades = append(liveTrades, liveTrade)
+	}
+
+	return liveTrades, rows.Err()
+}
+
 // Trader stats operations
 func (s *SupabaseClient) UpsertTraderStats(ctx context.Context, stats *models.TraderStats) error {
 	query := `

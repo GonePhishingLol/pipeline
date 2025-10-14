@@ -34,6 +34,19 @@ type TradeUpdate struct {
 	Price           float64 `json:"price"`
 	Size            float64 `json:"size"`
 	Timestamp       int64   `json:"timestamp"`
+
+	// Enhanced fields from websocket
+	AssetID       string `json:"asset"`
+	EventSlug     string `json:"eventSlug"`
+	MarketSlug    string `json:"slug"`
+	Title         string `json:"title"`
+	Outcome       string `json:"outcome"`
+	OutcomeIndex  int    `json:"outcomeIndex"`
+	Icon          string `json:"icon"`
+	UserName      string `json:"name"`
+	UserBio       string `json:"bio"`
+	UserPseudonym string `json:"pseudonym"`
+	ProfileImage  string `json:"profileImage"`
 }
 
 func NewWebSocketClient(db *database.SupabaseClient, polymarketClient *api.PolymarketClient) *WebSocketClient {
@@ -120,7 +133,7 @@ func (w *WebSocketClient) handleTradeUpdate(ctx context.Context, msg *WebSocketM
 		return
 	}
 
-	// Convert to TradeUpdate struct
+	// Convert to TradeUpdate struct with enhanced fields
 	tradeUpdate := TradeUpdate{
 		TransactionHash: getString(tradeData, "transactionHash"),
 		ConditionID:     getString(tradeData, "conditionId"),
@@ -129,36 +142,80 @@ func (w *WebSocketClient) handleTradeUpdate(ctx context.Context, msg *WebSocketM
 		Price:           getFloat64(tradeData, "price"),
 		Size:            getFloat64(tradeData, "size"),
 		Timestamp:       getInt64(tradeData, "timestamp"),
+
+		// Enhanced fields
+		EventSlug:     getString(tradeData, "eventSlug"),
+		MarketSlug:    getString(tradeData, "slug"),
+		Title:         getString(tradeData, "title"),
+		Outcome:       getString(tradeData, "outcome"),
+		OutcomeIndex:  getInt(tradeData, "outcomeIndex"),
+		UserName:      getString(tradeData, "name"),
+		UserPseudonym: getString(tradeData, "pseudonym"),
+		ProfileImage:  getString(tradeData, "profileImage"),
 	}
 
-	// Convert to internal Trade model
-	trade := models.Trade{
-		TransactionHash: tradeUpdate.TransactionHash,
-		ConditionID:     tradeUpdate.ConditionID,
-		ProxyWallet:     tradeUpdate.ProxyWallet,
-		Side:            tradeUpdate.Side,
-		Price:           tradeUpdate.Price,
-		Size:            tradeUpdate.Size,
-		Timestamp:       time.Unix(tradeUpdate.Timestamp, 0),
-	}
+	// Calculate trade value
+	tradeValue := tradeUpdate.Price * tradeUpdate.Size
+	captureThreshold := 1500.0 // $1,500 threshold
 
-	// Store trade in database
-	err := w.db.UpsertTrade(ctx, &trade)
-	if err != nil {
-		log.Printf("Error storing trade: %v", err)
-		return
-	}
+	// Only capture trades above $1,500 threshold
+	if tradeValue >= captureThreshold {
+		// Convert to LiveTrade model
+		liveTrade := models.LiveTrade{
+			TransactionHash: tradeUpdate.TransactionHash,
+			ConditionID:     tradeUpdate.ConditionID,
+			ProxyWallet:     tradeUpdate.ProxyWallet,
+			Side:            tradeUpdate.Side,
+			Price:           tradeUpdate.Price,
+			Size:            tradeUpdate.Size,
+			Timestamp:       time.Unix(tradeUpdate.Timestamp, 0),
 
-	log.Printf("Stored real-time trade: %s %s %.4f @ %.4f",
-		trade.ProxyWallet, trade.Side, trade.Size, trade.Price)
+			// Market context
+			EventSlug:    tradeUpdate.EventSlug,
+			MarketSlug:   tradeUpdate.MarketSlug,
+			Title:        tradeUpdate.Title,
+			Outcome:      tradeUpdate.Outcome,
+			OutcomeIndex: tradeUpdate.OutcomeIndex,
+
+			// User info
+			UserName:      tradeUpdate.UserName,
+			UserPseudonym: tradeUpdate.UserPseudonym,
+			ProfileImage:  tradeUpdate.ProfileImage,
+
+			// Calculated fields
+			TradeValue:       tradeValue,
+			CaptureThreshold: captureThreshold,
+
+			// Metadata
+			CreatedAt: time.Now(),
+			Source:    "websocket",
+		}
+
+		// Store live trade in database
+		err := w.db.UpsertLiveTrade(ctx, &liveTrade)
+		if err != nil {
+			log.Printf("❌ Error storing live trade: %v", err)
+			return
+		}
+
+		// Enhanced logging for captured trades
+		log.Printf("🎯 CAPTURED TRADE: %s %s %.2f @ %.4f ($%.2f) - %s | %s (Threshold: $%.0f)",
+			liveTrade.ProxyWallet, liveTrade.Side, liveTrade.Size, liveTrade.Price, tradeValue,
+			liveTrade.Title, liveTrade.Outcome, captureThreshold)
+	} else {
+		// Log smaller trades but don't store them
+		log.Printf("📊 Small trade: %s %s %.2f @ %.4f ($%.2f) - %s | %s (Below $%.0f threshold)",
+			tradeUpdate.ProxyWallet, tradeUpdate.Side, tradeUpdate.Size, tradeUpdate.Price, tradeValue,
+			tradeUpdate.Title, tradeUpdate.Outcome, captureThreshold)
+	}
 }
 
-func (w *WebSocketClient) handleMarketUpdate(ctx context.Context, msg *WebSocketMessage) {
+func (w *WebSocketClient) handleMarketUpdate(_ context.Context, msg *WebSocketMessage) {
 	// Handle market updates (price changes, volume, etc.)
 	log.Printf("Received market update: %+v", msg.Data)
 }
 
-func (w *WebSocketClient) handleReconnect(ctx context.Context) {
+func (w *WebSocketClient) handleReconnect(_ context.Context) {
 	log.Println("Attempting to reconnect...")
 
 	// Close existing connection
@@ -197,6 +254,13 @@ func getFloat64(data map[string]interface{}, key string) float64 {
 func getInt64(data map[string]interface{}, key string) int64 {
 	if val, ok := data[key].(float64); ok {
 		return int64(val)
+	}
+	return 0
+}
+
+func getInt(data map[string]interface{}, key string) int {
+	if val, ok := data[key].(float64); ok {
+		return int(val)
 	}
 	return 0
 }

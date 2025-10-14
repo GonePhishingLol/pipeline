@@ -11,6 +11,10 @@ import (
 	"syscall"
 	"time"
 
+	"gonephishing/config"
+	"gonephishing/database"
+	"gonephishing/models"
+
 	polymarketdataclient "github.com/Matthew17-21/go-polymarket-real-time-data-client"
 )
 
@@ -40,11 +44,13 @@ type TradeWatcher struct {
 	client    polymarketdataclient.Client
 	threshold float64
 	logFile   *os.File
+	db        *database.SupabaseClient
 }
 
-func NewTradeWatcher(threshold float64) *TradeWatcher {
+func NewTradeWatcher(threshold float64, db *database.SupabaseClient) *TradeWatcher {
 	return &TradeWatcher{
 		threshold: threshold,
+		db:        db,
 	}
 }
 
@@ -78,9 +84,11 @@ func (tw *TradeWatcher) Start(ctx context.Context) error {
 		return fmt.Errorf("failed to write separator: %w", err)
 	}
 
-	log.Printf("🚀 Starting Polymarket Trade Watcher")
-	log.Printf("💰 Threshold: $%.2f", tw.threshold)
-	log.Printf("📝 Logging to: %s", filename)
+	log.Println(strings.Repeat("=", 80))
+	log.Printf("Starting Polymarket Trade Watcher")
+	log.Printf("Threshold: $%.2f", tw.threshold)
+	log.Printf("Logging to: %s", filename)
+	log.Println(strings.Repeat("=", 80))
 
 	// Create client with callbacks
 	tw.client = polymarketdataclient.New(
@@ -174,6 +182,53 @@ func (tw *TradeWatcher) handleMessage(message []byte) {
 	// Only log and alert on trades above threshold
 	if tradeValue >= tw.threshold {
 		tw.logLargeTrade(trade, tradeValue)
+
+		// Post to Supabase if database is available
+		if tw.db != nil {
+			tw.postToSupabase(trade, tradeValue)
+		}
+	}
+}
+
+func (tw *TradeWatcher) postToSupabase(trade Trade, tradeValue float64) {
+	// Convert to LiveTrade model
+	liveTrade := models.LiveTrade{
+		TransactionHash: trade.TransactionHash,
+		ConditionID:     trade.ConditionID,
+		ProxyWallet:     trade.ProxyWallet,
+		Side:            trade.Side,
+		Price:           trade.Price,
+		Size:            float64(trade.Size),
+		Timestamp:       time.Unix(int64(trade.Timestamp), 0),
+
+		// Market context
+		EventSlug:    trade.EventSlug,
+		MarketSlug:   trade.Slug,
+		Title:        trade.Title,
+		Outcome:      trade.Outcome,
+		OutcomeIndex: trade.OutcomeIndex,
+
+		// User info
+		UserName:      trade.Name,
+		UserPseudonym: trade.Pseudonym,
+		ProfileImage:  trade.ProfileImage,
+
+		// Calculated fields
+		TradeValue:       tradeValue,
+		CaptureThreshold: tw.threshold,
+
+		// Metadata
+		CreatedAt: time.Now(),
+		Source:    "websocket",
+	}
+
+	// Store in Supabase
+	ctx := context.Background()
+	err := tw.db.UpsertLiveTrade(ctx, &liveTrade)
+	if err != nil {
+		log.Printf("❌ Error posting to Supabase: %v", err)
+	} else {
+		log.Printf("✅ Posted to Supabase: %s %s $%.2f", trade.ProxyWallet, trade.Side, tradeValue)
 	}
 }
 
@@ -183,18 +238,18 @@ func (tw *TradeWatcher) logLargeTrade(trade Trade, tradeValue float64) {
 
 	// Beautiful console output with borders
 	fmt.Println("\n" + strings.Repeat("=", 80))
-	fmt.Printf("🚨 LARGE TRADE ALERT - $%.2f 🚨\n", tradeValue)
+	fmt.Printf(" Whale Alert - $%.2f \n", tradeValue)
 	fmt.Println(strings.Repeat("=", 80))
-	fmt.Printf("📊 Market:     %s\n", trade.Title)
-	fmt.Printf("📈 Side:       %s\n", trade.Side)
-	fmt.Printf("💰 Value:      $%.2f\n", tradeValue)
-	fmt.Printf("📏 Size:       %d\n", trade.Size)
-	fmt.Printf("💵 Price:      %.6f\n", trade.Price)
-	fmt.Printf("👤 Wallet:     %s\n", trade.ProxyWallet)
-	fmt.Printf("🔗 Transaction: %s\n", trade.TransactionHash)
-	fmt.Printf("⏰ Time:       %s\n", timestamp)
+	fmt.Printf("Market:     %s\n", trade.Title)
+	fmt.Printf("Side:       %s\n", trade.Side)
+	fmt.Printf("Value:      $%.2f\n", tradeValue)
+	fmt.Printf("Size:       %d\n", trade.Size)
+	fmt.Printf("Price:      %.6f\n", trade.Price)
+	fmt.Printf("Wallet:     %s\n", trade.ProxyWallet)
+	fmt.Printf("Transaction: %s\n", trade.TransactionHash)
+	fmt.Printf("Time:       %s\n", timestamp)
 	if trade.Pseudonym != "" {
-		fmt.Printf("👤 Pseudonym:  %s\n", trade.Pseudonym)
+		fmt.Printf("Pseudonym:  %s\n", trade.Pseudonym)
 	}
 	fmt.Println(strings.Repeat("=", 80) + "\n")
 
@@ -280,12 +335,26 @@ func getInt(data map[string]interface{}, key string) int {
 }
 
 func main() {
-	// Configuration - $150 threshold
+	// Configuration - $1500 threshold for Supabase posting
 	threshold := 150.0
 
-	log.Printf("🚀 Starting Polymarket Trade Watcher (Official Go Client)")
-	log.Printf("💰 Threshold: $%.2f", threshold)
-	log.Printf("🌐 Using github.com/Matthew17-21/go-polymarket-real-time-data-client")
+	fmt.Println(strings.Repeat("=", 80))
+	log.Printf("Starting Polymarket Trade Watcher (Official Go Client)")
+	log.Printf("Threshold: $%.2f", threshold)
+	fmt.Println(strings.Repeat("=", 80))
+
+	// Load configuration
+	cfg, err := config.LoadConfig()
+	if err != nil {
+		log.Fatalf("❌ Failed to load configuration: %v", err)
+	}
+
+	// Initialize database connection
+	db, err := database.NewSupabaseClient(cfg)
+	if err != nil {
+		log.Fatalf("❌ Failed to connect to database: %v", err)
+	}
+	defer db.Close()
 
 	// Set up signal handling for graceful shutdown
 	ctx, cancel := context.WithCancel(context.Background())
@@ -300,8 +369,8 @@ func main() {
 		cancel()
 	}()
 
-	// Create trade watcher
-	watcher := NewTradeWatcher(threshold)
+	// Create trade watcher with database
+	watcher := NewTradeWatcher(threshold, db)
 	defer watcher.Close()
 
 	// Start watching

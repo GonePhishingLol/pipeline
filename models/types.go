@@ -35,6 +35,61 @@ type Trade struct {
 	Price           float64   `json:"price" db:"price"`
 	Size            float64   `json:"size" db:"size"`
 	Timestamp       time.Time `json:"ts" db:"ts"`
+
+	// Enhanced fields from websocket data
+	AssetID      string `json:"asset_id" db:"asset_id"`           // ERC1155 token ID
+	EventSlug    string `json:"event_slug" db:"event_slug"`       // Event slug
+	MarketSlug   string `json:"market_slug" db:"market_slug"`     // Market slug
+	Title        string `json:"title" db:"title"`                 // Event title
+	Outcome      string `json:"outcome" db:"outcome"`             // Human readable outcome
+	OutcomeIndex int    `json:"outcome_index" db:"outcome_index"` // Outcome index
+	Icon         string `json:"icon" db:"icon"`                   // Market icon URL
+
+	// User information
+	UserName      string `json:"user_name" db:"user_name"`           // User display name
+	UserBio       string `json:"user_bio" db:"user_bio"`             // User bio
+	UserPseudonym string `json:"user_pseudonym" db:"user_pseudonym"` // User pseudonym
+	ProfileImage  string `json:"profile_image" db:"profile_image"`   // User profile image
+
+	// Calculated fields
+	TradeValue   float64 `json:"trade_value" db:"trade_value"`       // size * price
+	IsLargeTrade bool    `json:"is_large_trade" db:"is_large_trade"` // Above threshold
+
+	// Metadata
+	CreatedAt time.Time `json:"created_at" db:"created_at"` // When record was created
+	Source    string    `json:"source" db:"source"`         // "websocket" or "api"
+}
+
+// LiveTrade represents a live trade captured above threshold
+type LiveTrade struct {
+	ID              int64     `json:"id" db:"id"`
+	TransactionHash string    `json:"transaction_hash" db:"transaction_hash"`
+	ConditionID     string    `json:"condition_id" db:"condition_id"`
+	ProxyWallet     string    `json:"proxy_wallet" db:"proxy_wallet"`
+	Side            string    `json:"side" db:"side"`
+	Price           float64   `json:"price" db:"price"`
+	Size            float64   `json:"size" db:"size"`
+	Timestamp       time.Time `json:"timestamp" db:"timestamp"`
+
+	// Market context
+	EventSlug    string `json:"event_slug" db:"event_slug"`
+	MarketSlug   string `json:"market_slug" db:"market_slug"`
+	Title        string `json:"title" db:"title"`
+	Outcome      string `json:"outcome" db:"outcome"`
+	OutcomeIndex int    `json:"outcome_index" db:"outcome_index"`
+
+	// User info
+	UserName      string `json:"user_name" db:"user_name"`
+	UserPseudonym string `json:"user_pseudonym" db:"user_pseudonym"`
+	ProfileImage  string `json:"profile_image" db:"profile_image"`
+
+	// Calculated fields
+	TradeValue       float64 `json:"trade_value" db:"trade_value"`             // size * price
+	CaptureThreshold float64 `json:"capture_threshold" db:"capture_threshold"` // threshold that triggered capture
+
+	// Metadata
+	CreatedAt time.Time `json:"created_at" db:"created_at"`
+	Source    string    `json:"source" db:"source"`
 }
 
 // TraderStats represents trader statistics

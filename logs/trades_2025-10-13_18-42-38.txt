@@ -1,0 +1,228 @@
+Polymarket Trade Watcher - Started at 2025-10-13 18:42:38
+Threshold: $1500.00
+=                                                                               =
+
+{
+  "asset": {
+    "icon": "https://polymarket-upload.s3.us-east-2.amazonaws.com/will-rabby-launch-a-token-in-2025-ThrEF3vsCsD0.png",
+    "id": "57882302092592126782691578581802673304607265001996915752559617540233901028646"
+  },
+  "market": {
+    "condition_id": "0x9dcab596b497bb6d0886ecad3063460887077f77029b3522d8f18684479f7488",
+    "event_slug": "will-rabby-launch-a-token-in-2025",
+    "slug": "will-rabby-launch-a-token-in-2025",
+    "title": "Will Rabby launch a token in 2025?"
+  },
+  "timestamp": "2025-10-13T18:42:51-07:00",
+  "trade": {
+    "outcome": "No",
+    "outcome_index": 1,
+    "price": 0.7223715996956385,
+    "side": "BUY",
+    "size": 3460
+  },
+  "trade_timestamp": "2025-10-13 18:42:51",
+  "trader": {
+    "bio": "",
+    "name": "cashsquared",
+    "pseudonym": "Unlucky-Bust",
+    "wallet": "0x58E213aC990f8Ef2E5e8ef9106082298184fdfeA"
+  },
+  "transaction": {
+    "hash": "0x73acbae6fffc7bff7c3a18df1518cca9acf9f93ac945ec4f2207b5829796d916"
+  },
+  "value": 2499.405734946909
+}
+,
+{
+  "asset": {
+    "icon": "https://polymarket-upload.s3.us-east-2.amazonaws.com/us-x-venezuela-military-engagement-by-october-31-vTvJcKGlVvkm.jpg",
+    "id": "108222495243539546187805552650942183230816478636830289122686938116258337681972"
+  },
+  "market": {
+    "condition_id": "0x3d16ed6f91ad7d3ffb1633e792a6b5595cbd30cf8a9f63883ade9e6e97c8bdc8",
+    "event_slug": "us-x-venezuela-military-engagement-by-october-31",
+    "slug": "us-x-venezuela-military-engagement-by-october-31-434",
+    "title": "US x Venezuela military engagement by October 31?"
+  },
+  "timestamp": "2025-10-13T18:43:07-07:00",
+  "trade": {
+    "outcome": "No",
+    "outcome_index": 1,
+    "price": 0.75,
+    "side": "SELL",
+    "size": 4165
+  },
+  "trade_timestamp": "2025-10-13 18:43:07",
+  "trader": {
+    "bio": "",
+    "name": "FridayNight",
+    "pseudonym": "Portly-Yahoo",
+    "wallet": "0xfA323e40632edcA701aBc6c8cf1F82175909bD9a"
+  },
+  "transaction": {
+    "hash": "0x19df2baa6a74f761273f00be1de3dd074e55bd60fd18a12123512a0e864cf8f7"
+  },
+  "value": 3123.75
+}
+,
+{
+  "asset": {
+    "icon": "https://polymarket-upload.s3.us-east-2.amazonaws.com/us-x-venezuela-military-engagement-by-october-31-vTvJcKGlVvkm.jpg",
+    "id": "108222495243539546187805552650942183230816478636830289122686938116258337681972"
+  },
+  "market": {
+    "condition_id": "0x3d16ed6f91ad7d3ffb1633e792a6b5595cbd30cf8a9f63883ade9e6e97c8bdc8",
+    "event_slug": "us-x-venezuela-military-engagement-by-october-31",
+    "slug": "us-x-venezuela-military-engagement-by-october-31-434",
+    "title": "US x Venezuela military engagement by October 31?"
+  },
+  "timestamp": "2025-10-13T18:43:08-07:00",
+  "trade": {
+    "outcome": "No",
+    "outcome_index": 1,
+    "price": 0.75,
+    "side": "SELL",
+    "size": 8930
+  },
+  "trade_timestamp": "2025-10-13 18:43:07",
+  "trader": {
+    "bio": "",
+    "name": "nhpx38txna0500",
+    "pseudonym": "Plain-Napkin",
+    "wallet": "0x712F47Fcc0d828bffE121dbF485F9E29e76dB93b"
+  },
+  "transaction": {
+    "hash": "0x19df2baa6a74f761273f00be1de3dd074e55bd60fd18a12123512a0e864cf8f7"
+  },
+  "value": 6697.5
+}
+,
+{
+  "asset": {
+    "icon": "https://polymarket-upload.s3.us-east-2.amazonaws.com/us-x-venezuela-military-engagement-by-october-31-vTvJcKGlVvkm.jpg",
+    "id": "108222495243539546187805552650942183230816478636830289122686938116258337681972"
+  },
+  "market": {
+    "condition_id": "0x3d16ed6f91ad7d3ffb1633e792a6b5595cbd30cf8a9f63883ade9e6e97c8bdc8",
+    "event_slug": "us-x-venezuela-military-engagement-by-october-31",
+    "slug": "us-x-venezuela-military-engagement-by-october-31-434",
+    "title": "US x Venezuela military engagement by October 31?"
+  },
+  "timestamp": "2025-10-13T18:43:08-07:00",
+  "trade": {
+    "outcome": "No",
+    "outcome_index": 1,
+    "price": 0.75,
+    "side": "SELL",
+    "size": 7556
+  },
+  "trade_timestamp": "2025-10-13 18:43:07",
+  "trader": {
+    "bio": "",
+    "name": "nhpx38txna0500",
+    "pseudonym": "Plain-Napkin",
+    "wallet": "0x712F47Fcc0d828bffE121dbF485F9E29e76dB93b"
+  },
+  "transaction": {
+    "hash": "0x19df2baa6a74f761273f00be1de3dd074e55bd60fd18a12123512a0e864cf8f7"
+  },
+  "value": 5667
+}
+,
+{
+  "asset": {
+    "icon": "https://polymarket-upload.s3.us-east-2.amazonaws.com/us-x-venezuela-military-engagement-by-october-31-vTvJcKGlVvkm.jpg",
+    "id": "108222495243539546187805552650942183230816478636830289122686938116258337681972"
+  },
+  "market": {
+    "condition_id": "0x3d16ed6f91ad7d3ffb1633e792a6b5595cbd30cf8a9f63883ade9e6e97c8bdc8",
+    "event_slug": "us-x-venezuela-military-engagement-by-october-31",
+    "slug": "us-x-venezuela-military-engagement-by-october-31-434",
+    "title": "US x Venezuela military engagement by October 31?"
+  },
+  "timestamp": "2025-10-13T18:43:08-07:00",
+  "trade": {
+    "outcome": "No",
+    "outcome_index": 1,
+    "price": 0.75,
+    "side": "BUY",
+    "size": 23592
+  },
+  "trade_timestamp": "2025-10-13 18:43:07",
+  "trader": {
+    "bio": "",
+    "name": "onekey09",
+    "pseudonym": "Lost-Macadamia",
+    "wallet": "0x45b39E1F71E47fd4AfE4b988FfAd690b644735bC"
+  },
+  "transaction": {
+    "hash": "0x19df2baa6a74f761273f00be1de3dd074e55bd60fd18a12123512a0e864cf8f7"
+  },
+  "value": 17694
+}
+,
+{
+  "asset": {
+    "icon": "https://polymarket-upload.s3.us-east-2.amazonaws.com/will-george-russell-be-the-2025-drivers-champion-y0n8OsGW7Zme.png",
+    "id": "65187476292874040011391040017409862733708080600473269395679062434092470001032"
+  },
+  "market": {
+    "condition_id": "0x7e8953cc66f9dabfe80fb0d1a9284bffb7a293f700b21027261fade58a082d73",
+    "event_slug": "f1-drivers-champion",
+    "slug": "will-george-russell-be-the-2025-drivers-champion",
+    "title": "Will George Russell be the 2025 Drivers Champion?"
+  },
+  "timestamp": "2025-10-13T18:43:13-07:00",
+  "trade": {
+    "outcome": "No",
+    "outcome_index": 1,
+    "price": 0.9929999999965006,
+    "side": "BUY",
+    "size": 1714
+  },
+  "trade_timestamp": "2025-10-13 18:43:12",
+  "trader": {
+    "bio": "",
+    "name": "LightheartedDarell",
+    "pseudonym": "Infatuated-Spool",
+    "wallet": "0x4205532E05345De06fDD0bC72AEbD7477fCD52e8"
+  },
+  "transaction": {
+    "hash": "0x57067dd20c50db3bea269c813eacb15de60b9a291438410a2b17abc14ac0354c"
+  },
+  "value": 1702.001999994002
+}
+,
+{
+  "asset": {
+    "icon": "https://polymarket-upload.s3.us-east-2.amazonaws.com/will-mallorca-win-the-202526-la-liga-6onyh4qFdKiv.png",
+    "id": "48845834359190134639406942541996543077931192719956873891054278184219853251358"
+  },
+  "market": {
+    "condition_id": "0x3bdd5a6ad40137100671169c1a5602992da863643a6c300bd3b76771d55b70f4",
+    "event_slug": "la-liga-winner-114",
+    "slug": "will-mallorca-win-the-202526-la-liga",
+    "title": "Will Mallorca win the 2025–26 La Liga?"
+  },
+  "timestamp": "2025-10-13T18:43:17-07:00",
+  "trade": {
+    "outcome": "No",
+    "outcome_index": 1,
+    "price": 0.998,
+    "side": "BUY",
+    "size": 1527
+  },
+  "trade_timestamp": "2025-10-13 18:43:17",
+  "trader": {
+    "bio": "",
+    "name": "PansyLeo",
+    "pseudonym": "Well-To-Do-Analgesia",
+    "wallet": "0x4e859C5281566D0f530E3EBC694E1f53B019323a"
+  },
+  "transaction": {
+    "hash": "0x71c39718e44055dd29d5fa9ac9181c46428351fcdc1a84d9b87860a4ca0260ff"
+  },
+  "value": 1523.946
+}
+,

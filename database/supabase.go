@@ -55,10 +55,6 @@ func (s *SupabaseClient) Close() {
 	s.pool.Close()
 }
 
-func (s *SupabaseClient) GetPool() *pgxpool.Pool {
-	return s.pool
-}
-
 // Event operations
 func (s *SupabaseClient) UpsertEvent(ctx context.Context, event *models.Event) error {
 	query := `
@@ -340,4 +336,80 @@ func (s *SupabaseClient) UpdateMarketResolution(ctx context.Context, conditionID
 	query := `UPDATE markets SET resolved = true, resolved_outcome = $1 WHERE condition_id = $2`
 	_, err := s.pool.Exec(ctx, query, outcome, conditionID)
 	return err
+}
+
+// UpsertMarketSnapshot inserts or updates a market snapshot
+func (s *SupabaseClient) UpsertMarketSnapshot(ctx context.Context, snapshot *models.MarketSnapshot) error {
+	query := `
+		INSERT INTO market_snapshots (
+			condition_id, event_slug, market_slug, title, description, icon, image,
+			yes_price, no_price, volume_24h, liquidity, active, closed, resolved,
+			last_updated, created_at
+		) VALUES ($1, $2, $3, $4, $5, $6, $7, $8, $9, $10, $11, $12, $13, $14, $15, $16)
+		ON CONFLICT (condition_id) DO UPDATE SET
+			event_slug = EXCLUDED.event_slug,
+			market_slug = EXCLUDED.market_slug,
+			title = EXCLUDED.title,
+			description = EXCLUDED.description,
+			icon = EXCLUDED.icon,
+			image = EXCLUDED.image,
+			yes_price = EXCLUDED.yes_price,
+			no_price = EXCLUDED.no_price,
+			volume_24h = EXCLUDED.volume_24h,
+			liquidity = EXCLUDED.liquidity,
+			active = EXCLUDED.active,
+			closed = EXCLUDED.closed,
+			resolved = EXCLUDED.resolved,
+			last_updated = EXCLUDED.last_updated
+		RETURNING id`
+
+	err := s.pool.QueryRow(ctx, query,
+		snapshot.ConditionID, snapshot.EventSlug, snapshot.MarketSlug, snapshot.Title,
+		snapshot.Description, snapshot.Icon, snapshot.Image,
+		snapshot.YesPrice, snapshot.NoPrice, snapshot.Volume24h, snapshot.Liquidity,
+		snapshot.Active, snapshot.Closed, snapshot.Resolved,
+		snapshot.LastUpdated, snapshot.CreatedAt,
+	).Scan(&snapshot.ID)
+
+	return err
+}
+
+// GetMarketSnapshots retrieves market snapshots
+func (s *SupabaseClient) GetMarketSnapshots(ctx context.Context, limit int) ([]*models.MarketSnapshot, error) {
+	query := `
+		SELECT id, condition_id, event_slug, market_slug, title, description, icon, image,
+		       yes_price, no_price, volume_24h, liquidity, active, closed, resolved,
+		       last_updated, created_at
+		FROM market_snapshots
+		ORDER BY last_updated DESC
+		LIMIT $1`
+
+	rows, err := s.pool.Query(ctx, query, limit)
+	if err != nil {
+		return nil, err
+	}
+	defer rows.Close()
+
+	var snapshots []*models.MarketSnapshot
+	for rows.Next() {
+		snapshot := &models.MarketSnapshot{}
+		err := rows.Scan(
+			&snapshot.ID, &snapshot.ConditionID, &snapshot.EventSlug, &snapshot.MarketSlug,
+			&snapshot.Title, &snapshot.Description, &snapshot.Icon, &snapshot.Image,
+			&snapshot.YesPrice, &snapshot.NoPrice, &snapshot.Volume24h, &snapshot.Liquidity,
+			&snapshot.Active, &snapshot.Closed, &snapshot.Resolved,
+			&snapshot.LastUpdated, &snapshot.CreatedAt,
+		)
+		if err != nil {
+			return nil, err
+		}
+		snapshots = append(snapshots, snapshot)
+	}
+
+	return snapshots, nil
+}
+
+// GetPool returns the database connection pool
+func (s *SupabaseClient) GetPool() *pgxpool.Pool {
+	return s.pool
 }

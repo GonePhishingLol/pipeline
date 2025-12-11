@@ -1,0 +1,836 @@
+Polymarket Trade Watcher - Started at 2025-10-13 17:10:43
+Threshold: $150.00
+=                                                                               =
+
+{
+  "asset": {
+    "icon": "https://polymarket-upload.s3.us-east-2.amazonaws.com/nfl.png",
+    "id": "41363179555803964193865225014057621561864035628882209196629573070642914610300"
+  },
+  "market": {
+    "condition_id": "0x626a49d9b82acaa9e86760c0cddad6a71aceefbef72f4f1c154ff8e358ae88c1",
+    "event_slug": "nfl-buf-atl-2025-10-13",
+    "slug": "nfl-buf-atl-2025-10-13",
+    "title": "Bills vs. Falcons"
+  },
+  "timestamp": "2025-10-13T17:10:47-07:00",
+  "trade": {
+    "outcome": "Bills",
+    "outcome_index": 0,
+    "price": 0.44,
+    "side": "BUY",
+    "size": 1505
+  },
+  "trade_timestamp": "2025-10-13 17:10:47",
+  "trader": {
+    "bio": "",
+    "name": "",
+    "pseudonym": "",
+    "wallet": "0x53757615dE1c42b83F893b79d4241A009Dc2aEeA"
+  },
+  "transaction": {
+    "hash": "0x737f342e7998cff175f706ccff28b937ee8c26c8e0eaf23d14131a5935faf61d"
+  },
+  "value": 662.2
+}
+,
+{
+  "asset": {
+    "icon": "https://polymarket-upload.s3.us-east-2.amazonaws.com/nfl.png",
+    "id": "51515706493006686915467360326198286147336826978259321854447558951715769963574"
+  },
+  "market": {
+    "condition_id": "0x626a49d9b82acaa9e86760c0cddad6a71aceefbef72f4f1c154ff8e358ae88c1",
+    "event_slug": "nfl-buf-atl-2025-10-13",
+    "slug": "nfl-buf-atl-2025-10-13",
+    "title": "Bills vs. Falcons"
+  },
+  "timestamp": "2025-10-13T17:10:48-07:00",
+  "trade": {
+    "outcome": "Falcons",
+    "outcome_index": 1,
+    "price": 0.56,
+    "side": "BUY",
+    "size": 1505
+  },
+  "trade_timestamp": "2025-10-13 17:10:47",
+  "trader": {
+    "bio": "Never Good",
+    "name": "RunSoBad",
+    "pseudonym": "Biodegradable-Restaurant",
+    "wallet": "0x14AC84B66a27FC30E56ED620EbFA61cd8105Cb21"
+  },
+  "transaction": {
+    "hash": "0x737f342e7998cff175f706ccff28b937ee8c26c8e0eaf23d14131a5935faf61d"
+  },
+  "value": 842.8000000000001
+}
+,
+{
+  "asset": {
+    "icon": "https://polymarket-upload.s3.us-east-2.amazonaws.com/nfl.png",
+    "id": "41363179555803964193865225014057621561864035628882209196629573070642914610300"
+  },
+  "market": {
+    "condition_id": "0x626a49d9b82acaa9e86760c0cddad6a71aceefbef72f4f1c154ff8e358ae88c1",
+    "event_slug": "nfl-buf-atl-2025-10-13",
+    "slug": "nfl-buf-atl-2025-10-13",
+    "title": "Bills vs. Falcons"
+  },
+  "timestamp": "2025-10-13T17:10:53-07:00",
+  "trade": {
+    "outcome": "Bills",
+    "outcome_index": 0,
+    "price": 0.4399999992832913,
+    "side": "SELL",
+    "size": 446
+  },
+  "trade_timestamp": "2025-10-13 17:10:53",
+  "trader": {
+    "bio": "",
+    "name": "0xD9E0AACa471f48F91A26E8669A805f2",
+    "pseudonym": "Irresponsible-Autumn",
+    "wallet": "0xD9E0AACa471f489Be338fD0F91A26E8669A805f2"
+  },
+  "transaction": {
+    "hash": "0x4073d5cec73d45a3428f10843f4a2d34a75d397d37dc1a6c69000cf9ed1cbce5"
+  },
+  "value": 196.23999968034792
+}
+,
+{
+  "asset": {
+    "icon": "https://polymarket-upload.s3.us-east-2.amazonaws.com/nfl.png",
+    "id": "41363179555803964193865225014057621561864035628882209196629573070642914610300"
+  },
+  "market": {
+    "condition_id": "0x626a49d9b82acaa9e86760c0cddad6a71aceefbef72f4f1c154ff8e358ae88c1",
+    "event_slug": "nfl-buf-atl-2025-10-13",
+    "slug": "nfl-buf-atl-2025-10-13",
+    "title": "Bills vs. Falcons"
+  },
+  "timestamp": "2025-10-13T17:10:53-07:00",
+  "trade": {
+    "outcome": "Bills",
+    "outcome_index": 0,
+    "price": 0.439999999296,
+    "side": "BUY",
+    "size": 454
+  },
+  "trade_timestamp": "2025-10-13 17:10:53",
+  "trader": {
+    "bio": "",
+    "name": "morgothsmokesDoinks",
+    "pseudonym": "Female-Stump",
+    "wallet": "0x16Bb760bcdfF30AFA426376421383B629416b328"
+  },
+  "transaction": {
+    "hash": "0x4073d5cec73d45a3428f10843f4a2d34a75d397d37dc1a6c69000cf9ed1cbce5"
+  },
+  "value": 199.759999680384
+}
+,
+{
+  "asset": {
+    "icon": "https://polymarket-upload.s3.us-east-2.amazonaws.com/nba.png",
+    "id": "74946310816256363119410691788621819487262304265203677284794892016164614653881"
+  },
+  "market": {
+    "condition_id": "0xf33a5be22ec165ef82835348974cada97d54f31accd146a23ed385db3c223c7c",
+    "event_slug": "nba-mia-atl-2025-10-13",
+    "slug": "nba-mia-atl-2025-10-13",
+    "title": "Heat vs. Hawks"
+  },
+  "timestamp": "2025-10-13T17:10:55-07:00",
+  "trade": {
+    "outcome": "Hawks",
+    "outcome_index": 1,
+    "price": 0.73,
+    "side": "BUY",
+    "size": 270
+  },
+  "trade_timestamp": "2025-10-13 17:10:55",
+  "trader": {
+    "bio": "broken grid",
+    "name": "cigarettes",
+    "pseudonym": "Attentive-Crewman",
+    "wallet": "0xD218E474776403A330142299f7796E8BA32Eb5C9"
+  },
+  "transaction": {
+    "hash": "0xe50421ccbd52fbf8d4f2149a046b0e2ca9d8f09740279e501360f2422cc2a83f"
+  },
+  "value": 197.1
+}
+,
+{
+  "asset": {
+    "icon": "https://polymarket-upload.s3.us-east-2.amazonaws.com/nba.png",
+    "id": "74946310816256363119410691788621819487262304265203677284794892016164614653881"
+  },
+  "market": {
+    "condition_id": "0xf33a5be22ec165ef82835348974cada97d54f31accd146a23ed385db3c223c7c",
+    "event_slug": "nba-mia-atl-2025-10-13",
+    "slug": "nba-mia-atl-2025-10-13",
+    "title": "Heat vs. Hawks"
+  },
+  "timestamp": "2025-10-13T17:10:55-07:00",
+  "trade": {
+    "outcome": "Hawks",
+    "outcome_index": 1,
+    "price": 0.7333436144578312,
+    "side": "SELL",
+    "size": 415
+  },
+  "trade_timestamp": "2025-10-13 17:10:55",
+  "trader": {
+    "bio": "",
+    "name": "R2-D2",
+    "pseudonym": "Buttery-Breeze",
+    "wallet": "0xE68a90Cfc9eA74399C342b178C3d60290E195E25"
+  },
+  "transaction": {
+    "hash": "0xe50421ccbd52fbf8d4f2149a046b0e2ca9d8f09740279e501360f2422cc2a83f"
+  },
+  "value": 304.33759999999995
+}
+,
+{
+  "asset": {
+    "icon": "https://polymarket-upload.s3.us-east-2.amazonaws.com/ETH+fullsize.jpg",
+    "id": "50301498122110347464077218826128404122400164037555559897796174504237527753093"
+  },
+  "market": {
+    "condition_id": "0x2f44bb884816961bfab420c7b346e4f30437ee22abfc449be3864d3db2266eab",
+    "event_slug": "what-price-will-ethereum-hit-in-october-167",
+    "slug": "will-ethereum-reach-5000-in-october",
+    "title": "Will Ethereum reach $5000 in October?"
+  },
+  "timestamp": "2025-10-13T17:10:57-07:00",
+  "trade": {
+    "outcome": "No",
+    "outcome_index": 1,
+    "price": 0.64,
+    "side": "BUY",
+    "size": 4000
+  },
+  "trade_timestamp": "2025-10-13 17:10:57",
+  "trader": {
+    "bio": "",
+    "name": "",
+    "pseudonym": "",
+    "wallet": "0xf705fa045201391D9632b7f3cde06a5e24453Ca7"
+  },
+  "transaction": {
+    "hash": "0x856756363decb52e066d3faefdd06d991ebf1052a53b20725080795c5c23199b"
+  },
+  "value": 2560
+}
+,
+{
+  "asset": {
+    "icon": "https://polymarket-upload.s3.us-east-2.amazonaws.com/nba.png",
+    "id": "74946310816256363119410691788621819487262304265203677284794892016164614653881"
+  },
+  "market": {
+    "condition_id": "0xf33a5be22ec165ef82835348974cada97d54f31accd146a23ed385db3c223c7c",
+    "event_slug": "nba-mia-atl-2025-10-13",
+    "slug": "nba-mia-atl-2025-10-13",
+    "title": "Heat vs. Hawks"
+  },
+  "timestamp": "2025-10-13T17:10:57-07:00",
+  "trade": {
+    "outcome": "Hawks",
+    "outcome_index": 1,
+    "price": 0.7,
+    "side": "BUY",
+    "size": 397
+  },
+  "trade_timestamp": "2025-10-13 17:10:57",
+  "trader": {
+    "bio": "",
+    "name": "RN1",
+    "pseudonym": "Scary-Edible",
+    "wallet": "0x2005D16a84CEEfa912D4e380cD32E7ff827875Ea"
+  },
+  "transaction": {
+    "hash": "0x224c5e2a4d00e7e2227f50fd7f60b9f23a5b8ba2fd68bc6f366ac06c344197b9"
+  },
+  "value": 277.9
+}
+,
+{
+  "asset": {
+    "icon": "https://polymarket-upload.s3.us-east-2.amazonaws.com/nba.png",
+    "id": "74946310816256363119410691788621819487262304265203677284794892016164614653881"
+  },
+  "market": {
+    "condition_id": "0xf33a5be22ec165ef82835348974cada97d54f31accd146a23ed385db3c223c7c",
+    "event_slug": "nba-mia-atl-2025-10-13",
+    "slug": "nba-mia-atl-2025-10-13",
+    "title": "Heat vs. Hawks"
+  },
+  "timestamp": "2025-10-13T17:10:57-07:00",
+  "trade": {
+    "outcome": "Hawks",
+    "outcome_index": 1,
+    "price": 0.72,
+    "side": "BUY",
+    "size": 500
+  },
+  "trade_timestamp": "2025-10-13 17:10:57",
+  "trader": {
+    "bio": "",
+    "name": "dfsgretfewqrfew",
+    "pseudonym": "Blank-Manufacturer",
+    "wallet": "0xFEfb4aB20C207f11278C222e5276546727F74b5D"
+  },
+  "transaction": {
+    "hash": "0x224c5e2a4d00e7e2227f50fd7f60b9f23a5b8ba2fd68bc6f366ac06c344197b9"
+  },
+  "value": 360
+}
+,
+{
+  "asset": {
+    "icon": "https://polymarket-upload.s3.us-east-2.amazonaws.com/ETH+fullsize.jpg",
+    "id": "76152964206618046112817555505028687810674419956056137017091281400049499261687"
+  },
+  "market": {
+    "condition_id": "0x2f44bb884816961bfab420c7b346e4f30437ee22abfc449be3864d3db2266eab",
+    "event_slug": "what-price-will-ethereum-hit-in-october-167",
+    "slug": "will-ethereum-reach-5000-in-october",
+    "title": "Will Ethereum reach $5000 in October?"
+  },
+  "timestamp": "2025-10-13T17:10:57-07:00",
+  "trade": {
+    "outcome": "Yes",
+    "outcome_index": 0,
+    "price": 0.36,
+    "side": "BUY",
+    "size": 4000
+  },
+  "trade_timestamp": "2025-10-13 17:10:57",
+  "trader": {
+    "bio": "",
+    "name": "GetEvenOrGetEvenWorse",
+    "pseudonym": "Black-Homonym",
+    "wallet": "0x6bD4f813091Dc404809BDCD065cc81103BDC8AcA"
+  },
+  "transaction": {
+    "hash": "0x856756363decb52e066d3faefdd06d991ebf1052a53b20725080795c5c23199b"
+  },
+  "value": 1440
+}
+,
+{
+  "asset": {
+    "icon": "https://polymarket-upload.s3.us-east-2.amazonaws.com/nba.png",
+    "id": "74946310816256363119410691788621819487262304265203677284794892016164614653881"
+  },
+  "market": {
+    "condition_id": "0xf33a5be22ec165ef82835348974cada97d54f31accd146a23ed385db3c223c7c",
+    "event_slug": "nba-mia-atl-2025-10-13",
+    "slug": "nba-mia-atl-2025-10-13",
+    "title": "Heat vs. Hawks"
+  },
+  "timestamp": "2025-10-13T17:10:57-07:00",
+  "trade": {
+    "outcome": "Hawks",
+    "outcome_index": 1,
+    "price": 0.71,
+    "side": "BUY",
+    "size": 397
+  },
+  "trade_timestamp": "2025-10-13 17:10:57",
+  "trader": {
+    "bio": "",
+    "name": "RN1",
+    "pseudonym": "Scary-Edible",
+    "wallet": "0x2005D16a84CEEfa912D4e380cD32E7ff827875Ea"
+  },
+  "transaction": {
+    "hash": "0x224c5e2a4d00e7e2227f50fd7f60b9f23a5b8ba2fd68bc6f366ac06c344197b9"
+  },
+  "value": 281.87
+}
+,
+{
+  "asset": {
+    "icon": "https://polymarket-upload.s3.us-east-2.amazonaws.com/nba.png",
+    "id": "74946310816256363119410691788621819487262304265203677284794892016164614653881"
+  },
+  "market": {
+    "condition_id": "0xf33a5be22ec165ef82835348974cada97d54f31accd146a23ed385db3c223c7c",
+    "event_slug": "nba-mia-atl-2025-10-13",
+    "slug": "nba-mia-atl-2025-10-13",
+    "title": "Heat vs. Hawks"
+  },
+  "timestamp": "2025-10-13T17:10:58-07:00",
+  "trade": {
+    "outcome": "Hawks",
+    "outcome_index": 1,
+    "price": 0.71,
+    "side": "BUY",
+    "size": 680
+  },
+  "trade_timestamp": "2025-10-13 17:10:57",
+  "trader": {
+    "bio": "",
+    "name": "RN1",
+    "pseudonym": "Scary-Edible",
+    "wallet": "0x2005D16a84CEEfa912D4e380cD32E7ff827875Ea"
+  },
+  "transaction": {
+    "hash": "0x224c5e2a4d00e7e2227f50fd7f60b9f23a5b8ba2fd68bc6f366ac06c344197b9"
+  },
+  "value": 482.79999999999995
+}
+,
+{
+  "asset": {
+    "icon": "https://polymarket-upload.s3.us-east-2.amazonaws.com/nba.png",
+    "id": "82336979958576865391757756606434884292045859312245199356520872113244464920560"
+  },
+  "market": {
+    "condition_id": "0xf33a5be22ec165ef82835348974cada97d54f31accd146a23ed385db3c223c7c",
+    "event_slug": "nba-mia-atl-2025-10-13",
+    "slug": "nba-mia-atl-2025-10-13",
+    "title": "Heat vs. Hawks"
+  },
+  "timestamp": "2025-10-13T17:10:58-07:00",
+  "trade": {
+    "outcome": "Heat",
+    "outcome_index": 0,
+    "price": 0.2886068453092528,
+    "side": "BUY",
+    "size": 2174
+  },
+  "trade_timestamp": "2025-10-13 17:10:57",
+  "trader": {
+    "bio": "",
+    "name": "peter77777",
+    "pseudonym": "Excited-Reboot",
+    "wallet": "0x161Eb16874E34f545991e774B4E1AC5B65F86eF0"
+  },
+  "transaction": {
+    "hash": "0x224c5e2a4d00e7e2227f50fd7f60b9f23a5b8ba2fd68bc6f366ac06c344197b9"
+  },
+  "value": 627.4312817023156
+}
+,
+{
+  "asset": {
+    "icon": "https://polymarket-upload.s3.us-east-2.amazonaws.com/nfl.png",
+    "id": "74764475795121623056006185669021820483304079465092865059622185495692711341808"
+  },
+  "market": {
+    "condition_id": "0xb4bba8acb4a85c9f4ccd0eec6393e746c0176d271c2d0e52792968a05dd64b0c",
+    "event_slug": "nfl-chi-was-2025-10-13",
+    "slug": "nfl-chi-was-2025-10-13",
+    "title": "Bears vs. Commanders"
+  },
+  "timestamp": "2025-10-13T17:11:03-07:00",
+  "trade": {
+    "outcome": "Commanders",
+    "outcome_index": 1,
+    "price": 0.7,
+    "side": "BUY",
+    "size": 681
+  },
+  "trade_timestamp": "2025-10-13 17:11:03",
+  "trader": {
+    "bio": "",
+    "name": "SpartanWar",
+    "pseudonym": "Serious-Seeker",
+    "wallet": "0x3cdAf931c538750ffa43b4De25366401d7446E17"
+  },
+  "transaction": {
+    "hash": "0x69c2d16fb34b5824ceb327914b576c555ece4b44b271a5973b4e8407f37a0fd6"
+  },
+  "value": 476.7
+}
+,
+{
+  "asset": {
+    "icon": "https://polymarket-upload.s3.us-east-2.amazonaws.com/nfl.png",
+    "id": "18959108866826349833783810516216172919384800898438031659526495847821857557528"
+  },
+  "market": {
+    "condition_id": "0xb4bba8acb4a85c9f4ccd0eec6393e746c0176d271c2d0e52792968a05dd64b0c",
+    "event_slug": "nfl-chi-was-2025-10-13",
+    "slug": "nfl-chi-was-2025-10-13",
+    "title": "Bears vs. Commanders"
+  },
+  "timestamp": "2025-10-13T17:11:03-07:00",
+  "trade": {
+    "outcome": "Bears",
+    "outcome_index": 0,
+    "price": 0.3,
+    "side": "BUY",
+    "size": 681
+  },
+  "trade_timestamp": "2025-10-13 17:11:03",
+  "trader": {
+    "bio": "",
+    "name": "",
+    "pseudonym": "",
+    "wallet": "0x53757615dE1c42b83F893b79d4241A009Dc2aEeA"
+  },
+  "transaction": {
+    "hash": "0x69c2d16fb34b5824ceb327914b576c555ece4b44b271a5973b4e8407f37a0fd6"
+  },
+  "value": 204.29999999999998
+}
+,
+{
+  "asset": {
+    "icon": "https://polymarket-upload.s3.us-east-2.amazonaws.com/will-brad-lander-win-the-2025-nyc-mayoral-election-Z8ZW4E3Ug-ju.jpg",
+    "id": "86276176424193199952319562933712391529470598474997569381838450216892159705728"
+  },
+  "market": {
+    "condition_id": "0x34c989bada239153e86a009b3d25539db4c86fc4df3e01d320f0bee58a7aef45",
+    "event_slug": "new-york-city-mayoral-election",
+    "slug": "will-brad-lander-win-the-2025-nyc-mayoral-election",
+    "title": "Will Brad Lander win the 2025 NYC mayoral election?"
+  },
+  "timestamp": "2025-10-13T17:11:03-07:00",
+  "trade": {
+    "outcome": "No",
+    "outcome_index": 1,
+    "price": 0.999,
+    "side": "BUY",
+    "size": 410
+  },
+  "trade_timestamp": "2025-10-13 17:11:03",
+  "trader": {
+    "bio": "",
+    "name": "0x96416aA8EeDCE5bCA067C68377Da7BA253C66f2f-1760258311168",
+    "pseudonym": "Writhing-Ignorant",
+    "wallet": "0x96416aA8EeDCE5bCA067C68377Da7BA253C66f2f"
+  },
+  "transaction": {
+    "hash": "0x2d8eaec659e0d2662bb42663bd792766985800e979404d22696687e213ddc8f7"
+  },
+  "value": 409.59
+}
+,
+{
+  "asset": {
+    "icon": "https://polymarket-upload.s3.us-east-2.amazonaws.com/nfl.png",
+    "id": "41363179555803964193865225014057621561864035628882209196629573070642914610300"
+  },
+  "market": {
+    "condition_id": "0x626a49d9b82acaa9e86760c0cddad6a71aceefbef72f4f1c154ff8e358ae88c1",
+    "event_slug": "nfl-buf-atl-2025-10-13",
+    "slug": "nfl-buf-atl-2025-10-13",
+    "title": "Bills vs. Falcons"
+  },
+  "timestamp": "2025-10-13T17:11:03-07:00",
+  "trade": {
+    "outcome": "Bills",
+    "outcome_index": 0,
+    "price": 0.43,
+    "side": "BUY",
+    "size": 1845
+  },
+  "trade_timestamp": "2025-10-13 17:11:03",
+  "trader": {
+    "bio": "",
+    "name": "WembytheWhale",
+    "pseudonym": "Several-Cuisine",
+    "wallet": "0xe7caa1cc428E91834a923fF3C68513B63e90a175"
+  },
+  "transaction": {
+    "hash": "0xe523c839131660dc809118422b8332bd50dd887a6bd4deacfcf07a2822d7a4ef"
+  },
+  "value": 793.35
+}
+,
+{
+  "asset": {
+    "icon": "https://polymarket-upload.s3.us-east-2.amazonaws.com/nfl.png",
+    "id": "41363179555803964193865225014057621561864035628882209196629573070642914610300"
+  },
+  "market": {
+    "condition_id": "0x626a49d9b82acaa9e86760c0cddad6a71aceefbef72f4f1c154ff8e358ae88c1",
+    "event_slug": "nfl-buf-atl-2025-10-13",
+    "slug": "nfl-buf-atl-2025-10-13",
+    "title": "Bills vs. Falcons"
+  },
+  "timestamp": "2025-10-13T17:11:03-07:00",
+  "trade": {
+    "outcome": "Bills",
+    "outcome_index": 0,
+    "price": 0.43,
+    "side": "SELL",
+    "size": 1845
+  },
+  "trade_timestamp": "2025-10-13 17:11:03",
+  "trader": {
+    "bio": "",
+    "name": "",
+    "pseudonym": "",
+    "wallet": "0x53757615dE1c42b83F893b79d4241A009Dc2aEeA"
+  },
+  "transaction": {
+    "hash": "0xe523c839131660dc809118422b8332bd50dd887a6bd4deacfcf07a2822d7a4ef"
+  },
+  "value": 793.35
+}
+,
+{
+  "asset": {
+    "icon": "https://polymarket-upload.s3.us-east-2.amazonaws.com/will-trump-visit-china-by-october-31-ujqWMja0Uizt.png",
+    "id": "102652665954921241745169157447280060113772926009745753029489061659654862632571"
+  },
+  "market": {
+    "condition_id": "0x3d69cc559693ee46ba58da16e43c4e75b8da67b99c2e9a9d2f72bb0222d0f137",
+    "event_slug": "will-trump-visit-china-by",
+    "slug": "will-trump-visit-china-by-october-31",
+    "title": "Will Trump visit China by October 31?"
+  },
+  "timestamp": "2025-10-13T17:11:13-07:00",
+  "trade": {
+    "outcome": "No",
+    "outcome_index": 1,
+    "price": 0.9820919648723959,
+    "side": "BUY",
+    "size": 203
+  },
+  "trade_timestamp": "2025-10-13 17:11:13",
+  "trader": {
+    "bio": "",
+    "name": "wsop",
+    "pseudonym": "Austere-Prejudice",
+    "wallet": "0x5faBF1ee1a9932d402C00cE204680d02D40af160"
+  },
+  "transaction": {
+    "hash": "0x034c5e02d5dfdff5e7524711dabd299235a6a92f84e723fe777517959eadb139"
+  },
+  "value": 199.36466886909636
+}
+,
+{
+  "asset": {
+    "icon": "https://polymarket-upload.s3.us-east-2.amazonaws.com/nfl.png",
+    "id": "41363179555803964193865225014057621561864035628882209196629573070642914610300"
+  },
+  "market": {
+    "condition_id": "0x626a49d9b82acaa9e86760c0cddad6a71aceefbef72f4f1c154ff8e358ae88c1",
+    "event_slug": "nfl-buf-atl-2025-10-13",
+    "slug": "nfl-buf-atl-2025-10-13",
+    "title": "Bills vs. Falcons"
+  },
+  "timestamp": "2025-10-13T17:11:19-07:00",
+  "trade": {
+    "outcome": "Bills",
+    "outcome_index": 0,
+    "price": 0.43,
+    "side": "BUY",
+    "size": 1380
+  },
+  "trade_timestamp": "2025-10-13 17:11:19",
+  "trader": {
+    "bio": "",
+    "name": "WembytheWhale",
+    "pseudonym": "Several-Cuisine",
+    "wallet": "0xe7caa1cc428E91834a923fF3C68513B63e90a175"
+  },
+  "transaction": {
+    "hash": "0xb2ffcb98b98bdf22f1ac572bc97fefa5cafc91504be54bd8fc72a8f969bfe2a1"
+  },
+  "value": 593.4
+}
+,
+{
+  "asset": {
+    "icon": "https://polymarket-upload.s3.us-east-2.amazonaws.com/nfl.png",
+    "id": "51515706493006686915467360326198286147336826978259321854447558951715769963574"
+  },
+  "market": {
+    "condition_id": "0x626a49d9b82acaa9e86760c0cddad6a71aceefbef72f4f1c154ff8e358ae88c1",
+    "event_slug": "nfl-buf-atl-2025-10-13",
+    "slug": "nfl-buf-atl-2025-10-13",
+    "title": "Bills vs. Falcons"
+  },
+  "timestamp": "2025-10-13T17:11:19-07:00",
+  "trade": {
+    "outcome": "Falcons",
+    "outcome_index": 1,
+    "price": 0.57,
+    "side": "BUY",
+    "size": 1380
+  },
+  "trade_timestamp": "2025-10-13 17:11:19",
+  "trader": {
+    "bio": "",
+    "name": "GaspardCapital",
+    "pseudonym": "Unnatural-Bungalow",
+    "wallet": "0x781cAf04D98A281712cAf1677877c442789fDB68"
+  },
+  "transaction": {
+    "hash": "0xb2ffcb98b98bdf22f1ac572bc97fefa5cafc91504be54bd8fc72a8f969bfe2a1"
+  },
+  "value": 786.5999999999999
+}
+,
+{
+  "asset": {
+    "icon": "https://polymarket-upload.s3.us-east-2.amazonaws.com/nfl.png",
+    "id": "41363179555803964193865225014057621561864035628882209196629573070642914610300"
+  },
+  "market": {
+    "condition_id": "0x626a49d9b82acaa9e86760c0cddad6a71aceefbef72f4f1c154ff8e358ae88c1",
+    "event_slug": "nfl-buf-atl-2025-10-13",
+    "slug": "nfl-buf-atl-2025-10-13",
+    "title": "Bills vs. Falcons"
+  },
+  "timestamp": "2025-10-13T17:11:21-07:00",
+  "trade": {
+    "outcome": "Bills",
+    "outcome_index": 0,
+    "price": 0.43,
+    "side": "BUY",
+    "size": 762
+  },
+  "trade_timestamp": "2025-10-13 17:11:21",
+  "trader": {
+    "bio": "",
+    "name": "WembytheWhale",
+    "pseudonym": "Several-Cuisine",
+    "wallet": "0xe7caa1cc428E91834a923fF3C68513B63e90a175"
+  },
+  "transaction": {
+    "hash": "0x856860a8148368eb151d87ce855fcc9c40d93bca6fdf32f4aa8eba3282f061ef"
+  },
+  "value": 327.65999999999997
+}
+,
+{
+  "asset": {
+    "icon": "https://polymarket-upload.s3.us-east-2.amazonaws.com/nfl.png",
+    "id": "51515706493006686915467360326198286147336826978259321854447558951715769963574"
+  },
+  "market": {
+    "condition_id": "0x626a49d9b82acaa9e86760c0cddad6a71aceefbef72f4f1c154ff8e358ae88c1",
+    "event_slug": "nfl-buf-atl-2025-10-13",
+    "slug": "nfl-buf-atl-2025-10-13",
+    "title": "Bills vs. Falcons"
+  },
+  "timestamp": "2025-10-13T17:11:21-07:00",
+  "trade": {
+    "outcome": "Falcons",
+    "outcome_index": 1,
+    "price": 0.57,
+    "side": "BUY",
+    "size": 872
+  },
+  "trade_timestamp": "2025-10-13 17:11:21",
+  "trader": {
+    "bio": "",
+    "name": "tcp2",
+    "pseudonym": "Clueless-Subway",
+    "wallet": "0x6B7c75862e64d6E976d2C08AD9F9b54aDd6c5F83"
+  },
+  "transaction": {
+    "hash": "0x856860a8148368eb151d87ce855fcc9c40d93bca6fdf32f4aa8eba3282f061ef"
+  },
+  "value": 497.03999999999996
+}
+,
+{
+  "asset": {
+    "icon": "https://polymarket-upload.s3.us-east-2.amazonaws.com/nfl.png",
+    "id": "41363179555803964193865225014057621561864035628882209196629573070642914610300"
+  },
+  "market": {
+    "condition_id": "0x626a49d9b82acaa9e86760c0cddad6a71aceefbef72f4f1c154ff8e358ae88c1",
+    "event_slug": "nfl-buf-atl-2025-10-13",
+    "slug": "nfl-buf-atl-2025-10-13",
+    "title": "Bills vs. Falcons"
+  },
+  "timestamp": "2025-10-13T17:11:21-07:00",
+  "trade": {
+    "outcome": "Bills",
+    "outcome_index": 0,
+    "price": 0.4300000006394999,
+    "side": "BUY",
+    "size": 437
+  },
+  "trade_timestamp": "2025-10-13 17:11:21",
+  "trader": {
+    "bio": "",
+    "name": "WembytheWhale",
+    "pseudonym": "Several-Cuisine",
+    "wallet": "0xe7caa1cc428E91834a923fF3C68513B63e90a175"
+  },
+  "transaction": {
+    "hash": "0x41b0151dc030593937c6fe55e903891a76b74b5055bfc209d470dded16916677"
+  },
+  "value": 187.91000027946146
+}
+,
+{
+  "asset": {
+    "icon": "https://polymarket-upload.s3.us-east-2.amazonaws.com/nfl.png",
+    "id": "51515706493006686915467360326198286147336826978259321854447558951715769963574"
+  },
+  "market": {
+    "condition_id": "0x626a49d9b82acaa9e86760c0cddad6a71aceefbef72f4f1c154ff8e358ae88c1",
+    "event_slug": "nfl-buf-atl-2025-10-13",
+    "slug": "nfl-buf-atl-2025-10-13",
+    "title": "Bills vs. Falcons"
+  },
+  "timestamp": "2025-10-13T17:11:22-07:00",
+  "trade": {
+    "outcome": "Falcons",
+    "outcome_index": 1,
+    "price": 0.5699999993605,
+    "side": "BUY",
+    "size": 437
+  },
+  "trade_timestamp": "2025-10-13 17:11:21",
+  "trader": {
+    "bio": "",
+    "name": "0x1C36cde7cD05a36FCdD3eC3E1de80E71B1509719-1743689947093",
+    "pseudonym": "Ideal-Sausage",
+    "wallet": "0x1C36cde7cD05a36FCdD3eC3E1de80E71B1509719"
+  },
+  "transaction": {
+    "hash": "0x41b0151dc030593937c6fe55e903891a76b74b5055bfc209d470dded16916677"
+  },
+  "value": 249.08999972053851
+}
+,
+{
+  "asset": {
+    "icon": "https://polymarket-upload.s3.us-east-2.amazonaws.com/nfl.png",
+    "id": "74764475795121623056006185669021820483304079465092865059622185495692711341808"
+  },
+  "market": {
+    "condition_id": "0xb4bba8acb4a85c9f4ccd0eec6393e746c0176d271c2d0e52792968a05dd64b0c",
+    "event_slug": "nfl-chi-was-2025-10-13",
+    "slug": "nfl-chi-was-2025-10-13",
+    "title": "Bears vs. Commanders"
+  },
+  "timestamp": "2025-10-13T17:11:22-07:00",
+  "trade": {
+    "outcome": "Commanders",
+    "outcome_index": 1,
+    "price": 0.7000000018,
+    "side": "BUY",
+    "size": 333
+  },
+  "trade_timestamp": "2025-10-13 17:11:22",
+  "trader": {
+    "bio": "",
+    "name": "SpartanWar",
+    "pseudonym": "Serious-Seeker",
+    "wallet": "0x3cdAf931c538750ffa43b4De25366401d7446E17"
+  },
+  "transaction": {
+    "hash": "0x5d3303c7687b26c275287b57b3a1332d8c9f8fc3bf18262a0ff061a4fa1f3540"
+  },
+  "value": 233.1000005994
+}
+,

@@ -11,8 +11,18 @@ import (
 )
 
 func LoadConfig() (*models.Config, error) {
-	// Load .env file if it exists
-	_ = godotenv.Load()
+	// Load .env file - try multiple locations
+	// Try current directory first
+	if err := godotenv.Load(); err != nil {
+		// Try parent directory (if running from cmd/ subdirectory)
+		if err := godotenv.Load("../.env"); err != nil {
+			// Try two levels up (if running from cmd/polymarket_trade_watcher/)
+			if err := godotenv.Load("../../.env"); err != nil {
+				// Try three levels up (if running from deep subdirectory)
+				_ = godotenv.Load("../../../.env")
+			}
+		}
+	}
 
 	config := &models.Config{
 		SupabaseURL:           getEnv("SUPABASE_URL", ""),
@@ -32,12 +42,15 @@ func LoadConfig() (*models.Config, error) {
 
 	// Validate required configuration
 	if config.SupabaseURL == "" {
-		return nil, fmt.Errorf("SUPABASE_URL is required")
+		// Check if it's in environment at all
+		if os.Getenv("SUPABASE_URL") == "" {
+			return nil, fmt.Errorf("SUPABASE_URL is required - please set it in your .env file or environment variables")
+		}
+		// If it's in env but not loaded, there might be a .env file issue
+		return nil, fmt.Errorf("SUPABASE_URL is required - found in environment but not loaded correctly")
 	}
 
-	// If using Supabase, set default database credentials
 	if config.SupabaseURL != "" {
-		// Use environment variables if provided, otherwise use Supabase defaults
 		if config.DBHost == "" {
 			config.DBHost = "db.fpozssupljanntxgvvog.supabase.co"
 		}
@@ -50,12 +63,10 @@ func LoadConfig() (*models.Config, error) {
 		if config.DBName == "" {
 			config.DBName = "postgres"
 		}
-		// DB_PASSWORD must be provided in .env file (unless using DATABASE_URL)
 		if config.DBPassword == "" && os.Getenv("DATABASE_URL") == "" {
 			return nil, fmt.Errorf("DB_PASSWORD is required for Supabase connection (or use DATABASE_URL)")
 		}
 
-		// Debug logging
 		fmt.Printf("Database config: Host=%s, Port=%s, User=%s, DB=%s, Password=%s\n",
 			config.DBHost, config.DBPort, config.DBUser, config.DBName,
 			func() string {

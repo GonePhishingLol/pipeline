@@ -349,3 +349,24 @@ type Config struct {
 	PollInterval          string
 	BatchSize             int
 }
+
+// MarketSnapshot represents real-time market data for monitoring
+type MarketSnapshot struct {
+	ID          int64     `json:"id" db:"id"`
+	ConditionID string    `json:"condition_id" db:"condition_id"`
+	EventSlug   string    `json:"event_slug" db:"event_slug"`
+	MarketSlug  string    `json:"market_slug" db:"market_slug"`
+	Title       string    `json:"title" db:"title"`
+	Description string    `json:"description" db:"description"`
+	Icon        string    `json:"icon" db:"icon"`
+	Image       string    `json:"image" db:"image"`
+	YesPrice    float64   `json:"yes_price" db:"yes_price"`
+	NoPrice     float64   `json:"no_price" db:"no_price"`
+	Volume24h   float64   `json:"volume_24h" db:"volume_24h"`
+	Liquidity   float64   `json:"liquidity" db:"liquidity"`
+	Active      bool      `json:"active" db:"active"`
+	Closed      bool      `json:"closed" db:"closed"`
+	Resolved    bool      `json:"resolved" db:"resolved"`
+	LastUpdated time.Time `json:"last_updated" db:"last_updated"`
+	CreatedAt   time.Time `json:"created_at" db:"created_at"`
+}

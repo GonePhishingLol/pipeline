@@ -83,7 +83,7 @@ func (rw *RealtimeWatcher) Connect() error {
 	}
 
 	rw.conn = conn
-	log.Println("✅ Connected to Polymarket Real-time Data WebSocket")
+	log.Println(" Connected to Polymarket Real-time Data WebSocket")
 
 	// Subscribe to trades from activity topic
 	subscription := SubscriptionMessage{
@@ -102,7 +102,7 @@ func (rw *RealtimeWatcher) Connect() error {
 		return fmt.Errorf("failed to subscribe to trades: %w", err)
 	}
 
-	log.Println("✅ Subscribed to real-time trades")
+	log.Println(" Subscribed to real-time trades")
 	return nil
 }
 
@@ -136,7 +136,7 @@ func (rw *RealtimeWatcher) Start(ctx context.Context) error {
 		return fmt.Errorf("failed to write separator: %w", err)
 	}
 
-	log.Printf("🚀 Starting real-time trade watcher with threshold $%.2f", rw.threshold)
+	log.Printf(" Starting real-time trade watcher with threshold $%.2f", rw.threshold)
 	log.Printf("📝 Logging to: %s", filename)
 
 	// Start listening for messages
@@ -149,13 +149,13 @@ func (rw *RealtimeWatcher) Start(ctx context.Context) error {
 	for {
 		select {
 		case <-ctx.Done():
-			log.Println("🛑 Real-time watcher stopped")
+			log.Println(" Real-time watcher stopped")
 			return nil
 		case <-ticker.C:
 			// Send ping to keep connection alive
 			err := rw.conn.WriteMessage(websocket.PingMessage, nil)
 			if err != nil {
-				log.Printf("❌ Ping failed: %v", err)
+				log.Printf(" Ping failed: %v", err)
 				rw.handleReconnect(ctx)
 			}
 		}
@@ -173,7 +173,7 @@ func (rw *RealtimeWatcher) listenForMessages(ctx context.Context) {
 			var msg WebSocketMessage
 			err := rw.conn.ReadJSON(&msg)
 			if err != nil {
-				log.Printf("❌ WebSocket read error: %v", err)
+				log.Printf(" WebSocket read error: %v", err)
 				rw.handleReconnect(ctx)
 				return
 			}
@@ -196,7 +196,7 @@ func (rw *RealtimeWatcher) handleMessage(ctx context.Context, msg *WebSocketMess
 	case "crypto_prices":
 		log.Printf("💰 Crypto price update: %s", msg.Type)
 	case "clob_market":
-		log.Printf("📊 CLOB market update: %s", msg.Type)
+		log.Printf(" CLOB market update: %s", msg.Type)
 	case "clob_user":
 		log.Printf("👤 CLOB user update: %s", msg.Type)
 	default:
@@ -208,7 +208,7 @@ func (rw *RealtimeWatcher) handleTradeUpdate(ctx context.Context, msg *WebSocket
 	// Parse trade data from payload
 	tradeData, ok := msg.Payload.(map[string]interface{})
 	if !ok {
-		log.Printf("❌ Invalid trade payload format")
+		log.Printf(" Invalid trade payload format")
 		return
 	}
 
@@ -254,7 +254,7 @@ func (rw *RealtimeWatcher) logLargeTrade(trade Trade, tradeValue float64) {
 	// Console output
 	log.Printf("🚨🚨🚨 LARGE TRADE ALERT 🚨🚨🚨")
 	log.Printf("💰 Value: $%.2f", tradeValue)
-	log.Printf("📊 Market: %s", trade.Title)
+	log.Printf(" Market: %s", trade.Title)
 	log.Printf("📈 Side: %s", trade.Side)
 	log.Printf("👤 Wallet: %s", trade.ProxyWallet)
 	log.Printf("🔗 Transaction: %s", trade.TransactionHash)
@@ -271,7 +271,7 @@ func (rw *RealtimeWatcher) logLargeTrade(trade Trade, tradeValue float64) {
 		log.Printf("Error writing value: %v", err)
 	}
 
-	_, err = rw.logFile.WriteString(fmt.Sprintf("📊 Market: %s\n", trade.Title))
+	_, err = rw.logFile.WriteString(fmt.Sprintf(" Market: %s\n", trade.Title))
 	if err != nil {
 		log.Printf("Error writing market: %v", err)
 	}
@@ -337,11 +337,11 @@ func (rw *RealtimeWatcher) handleReconnect(ctx context.Context) {
 	// Try to reconnect
 	err := rw.Connect()
 	if err != nil {
-		log.Printf("❌ Reconnection failed: %v", err)
+		log.Printf(" Reconnection failed: %v", err)
 		return
 	}
 
-	log.Println("✅ Reconnected successfully")
+	log.Println(" Reconnected successfully")
 
 	// Restart listening
 	go rw.listenForMessages(ctx)
@@ -382,7 +382,7 @@ func main() {
 	// Configuration
 	threshold := 5000.0 // $5,000 threshold
 
-	log.Printf("🚀 Starting Polymarket Real-time Trade Watcher")
+	log.Printf(" Starting Polymarket Real-time Trade Watcher")
 	log.Printf("💰 Threshold: $%.2f", threshold)
 	log.Printf("🌐 Using official Polymarket real-time data client")
 
@@ -395,7 +395,7 @@ func main() {
 
 	go func() {
 		<-sigChan
-		log.Println("🛑 Received shutdown signal, stopping...")
+		log.Println(" Received shutdown signal, stopping...")
 		cancel()
 	}()
 
@@ -406,11 +406,11 @@ func main() {
 	// Connect to WebSocket
 	err := watcher.Connect()
 	if err != nil {
-		log.Fatalf("❌ Failed to connect: %v", err)
+		log.Fatalf(" Failed to connect: %v", err)
 	}
 
 	// Start watching
 	if err := watcher.Start(ctx); err != nil {
-		log.Fatalf("❌ Real-time watcher failed: %v", err)
+		log.Fatalf(" Real-time watcher failed: %v", err)
 	}
 }

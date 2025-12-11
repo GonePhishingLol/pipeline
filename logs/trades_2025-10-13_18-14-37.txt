@@ -1,0 +1,36 @@
+Polymarket Trade Watcher - Started at 2025-10-13 18:14:37
+Threshold: $150.00
+=                                                                               =
+
+{
+  "asset": {
+    "icon": "https://polymarket-upload.s3.us-east-2.amazonaws.com/israel-x-hamas-ceasefire-cancelled-by-october-31-APMH1GLpv6ia.jpg",
+    "id": "75304633108377098637154243025702984257182901004689796425726018184954171607571"
+  },
+  "market": {
+    "condition_id": "0x962c76d11abf9d8ef448281d25f3b8678d54866234a960f0f6e8879c7ae12f2b",
+    "event_slug": "israel-x-hamas-ceasefire-cancelled-by-october-31",
+    "slug": "israel-x-hamas-ceasefire-cancelled-by-october-31",
+    "title": "Israel x Hamas ceasefire cancelled by October 31?"
+  },
+  "timestamp": "2025-10-13T18:14:50-07:00",
+  "trade": {
+    "outcome": "No",
+    "outcome_index": 1,
+    "price": 0.92,
+    "side": "BUY",
+    "size": 437
+  },
+  "trade_timestamp": "2025-10-13 18:14:47",
+  "trader": {
+    "bio": "the weight was never mine to carry",
+    "name": "KokoVeLeon",
+    "pseudonym": "Humiliating-Schoolhouse",
+    "wallet": "0xbFBe6747DE7aD77e3a41d41eA044213a6ddbCcB0"
+  },
+  "transaction": {
+    "hash": "0xd68f735c2b5352bbdbc41fc759bab85f85b9d3fdc8ba685aaec24f0402fa8a87"
+  },
+  "value": 402.04
+}
+,

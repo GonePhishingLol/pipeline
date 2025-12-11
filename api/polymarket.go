@@ -149,7 +149,7 @@ func (p *PolymarketClient) GetAllMarkets(ctx context.Context) ([]models.GammaMar
 		allMarkets = append(allMarkets, markets...)
 		offset += limit
 
-		log.Printf("📊 Fetched %d markets (total: %d)", len(markets), len(allMarkets))
+		log.Printf(" Fetched %d markets (total: %d)", len(markets), len(allMarkets))
 
 		// Add a longer delay to be respectful to the API
 		time.Sleep(500 * time.Millisecond)
@@ -227,7 +227,7 @@ func (p *PolymarketClient) GetAllClosedMarketsWithLimit(ctx context.Context, max
 		allClosedMarkets = append(allClosedMarkets, markets...)
 		offset += limit
 
-		log.Printf("📊 Fetched %d closed markets (total: %d)", len(markets), len(allClosedMarkets))
+		log.Printf(" Fetched %d closed markets (total: %d)", len(markets), len(allClosedMarkets))
 
 		// Add a delay to be respectful to the API
 		time.Sleep(500 * time.Millisecond)

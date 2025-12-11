@@ -1,0 +1,580 @@
+Polymarket Trade Watcher - Started at 2025-10-13 18:56:53
+Threshold: $1500.00
+=                                                                               =
+
+{
+  "asset": {
+    "icon": "https://polymarket-upload.s3.us-east-2.amazonaws.com/BTC+fullsize.png",
+    "id": "23019437890282823486634442635325402351977145745263859964935797724411539334529"
+  },
+  "market": {
+    "condition_id": "0x22508234603d0efe48708c708c4de7aa919d7dc2f3d2e28c23e8c6dec837c94e",
+    "event_slug": "btc-updown-15m-1760408100",
+    "slug": "btc-updown-15m-1760408100",
+    "title": "Bitcoin Up or Down - October 13, 10:15PM-10:30PM ET"
+  },
+  "timestamp": "2025-10-13T18:57:15-07:00",
+  "trade": {
+    "outcome": "Down",
+    "outcome_index": 1,
+    "price": 0.5,
+    "side": "BUY",
+    "size": 4000
+  },
+  "trade_timestamp": "2025-10-13 18:57:15",
+  "trader": {
+    "bio": "",
+    "name": "MoraMarlong",
+    "pseudonym": "Gargantuan-Online",
+    "wallet": "0x725E9e8BbbdD9dcEf4eC822fb8E562F088C88B51"
+  },
+  "transaction": {
+    "hash": "0xdcbd7495cdac2ba35aa827daa12f6ce3dd2d2c76ad8d2bb4c68e207deb020ccb"
+  },
+  "value": 2000
+}
+,
+{
+  "asset": {
+    "icon": "https://polymarket-upload.s3.us-east-2.amazonaws.com/BTC+fullsize.png",
+    "id": "76424502859286179250933433747229583161075434890871559471914285410683707477190"
+  },
+  "market": {
+    "condition_id": "0x22508234603d0efe48708c708c4de7aa919d7dc2f3d2e28c23e8c6dec837c94e",
+    "event_slug": "btc-updown-15m-1760408100",
+    "slug": "btc-updown-15m-1760408100",
+    "title": "Bitcoin Up or Down - October 13, 10:15PM-10:30PM ET"
+  },
+  "timestamp": "2025-10-13T18:57:16-07:00",
+  "trade": {
+    "outcome": "Up",
+    "outcome_index": 0,
+    "price": 0.5,
+    "side": "BUY",
+    "size": 4000
+  },
+  "trade_timestamp": "2025-10-13 18:57:15",
+  "trader": {
+    "bio": "",
+    "name": "HurdJungn",
+    "pseudonym": "Daring-Cabana",
+    "wallet": "0x1a3Dc413E69eEc6715A27Bf6cf8fa3Ebca2d5B33"
+  },
+  "transaction": {
+    "hash": "0xdcbd7495cdac2ba35aa827daa12f6ce3dd2d2c76ad8d2bb4c68e207deb020ccb"
+  },
+  "value": 2000
+}
+,
+{
+  "asset": {
+    "icon": "https://polymarket-upload.s3.us-east-2.amazonaws.com/nfl.png",
+    "id": "74764475795121623056006185669021820483304079465092865059622185495692711341808"
+  },
+  "market": {
+    "condition_id": "0xb4bba8acb4a85c9f4ccd0eec6393e746c0176d271c2d0e52792968a05dd64b0c",
+    "event_slug": "nfl-chi-was-2025-10-13",
+    "slug": "nfl-chi-was-2025-10-13",
+    "title": "Bears vs. Commanders"
+  },
+  "timestamp": "2025-10-13T18:57:39-07:00",
+  "trade": {
+    "outcome": "Commanders",
+    "outcome_index": 1,
+    "price": 0.54,
+    "side": "BUY",
+    "size": 3279
+  },
+  "trade_timestamp": "2025-10-13 18:57:39",
+  "trader": {
+    "bio": "ColeBartiromo on all social media. You can message me on IG or text 8388888885 The laugh at your podcast coming soon",
+    "name": "DollarScholarDestiny",
+    "pseudonym": "Muted-Adrenaline",
+    "wallet": "0x3672C7cC02b4A1c57D3CA1DC4Eb3303A8eebedBD"
+  },
+  "transaction": {
+    "hash": "0x945a35f0c6296e1e16e5638d0a6fcf62babded411e5fee0f4e3211a4e1995660"
+  },
+  "value": 1770.66
+}
+,
+{
+  "asset": {
+    "icon": "https://polymarket-upload.s3.us-east-2.amazonaws.com/nfl.png",
+    "id": "18959108866826349833783810516216172919384800898438031659526495847821857557528"
+  },
+  "market": {
+    "condition_id": "0xb4bba8acb4a85c9f4ccd0eec6393e746c0176d271c2d0e52792968a05dd64b0c",
+    "event_slug": "nfl-chi-was-2025-10-13",
+    "slug": "nfl-chi-was-2025-10-13",
+    "title": "Bears vs. Commanders"
+  },
+  "timestamp": "2025-10-13T18:57:39-07:00",
+  "trade": {
+    "outcome": "Bears",
+    "outcome_index": 0,
+    "price": 0.46,
+    "side": "BUY",
+    "size": 3279
+  },
+  "trade_timestamp": "2025-10-13 18:57:39",
+  "trader": {
+    "bio": "",
+    "name": "CrispyPeppermint",
+    "pseudonym": "Ecstatic-Investigation",
+    "wallet": "0xc9966221540a89EFA8063572555c2d690EE8bb65"
+  },
+  "transaction": {
+    "hash": "0x945a35f0c6296e1e16e5638d0a6fcf62babded411e5fee0f4e3211a4e1995660"
+  },
+  "value": 1508.3400000000001
+}
+,
+{
+  "asset": {
+    "icon": "https://polymarket-upload.s3.us-east-2.amazonaws.com/BTC+fullsize.png",
+    "id": "91453678726792854052469154505868657660357172052222292395710939589867140563978"
+  },
+  "market": {
+    "condition_id": "0xacc4bbc5b49917c3e40bf3b87672bce39491579b5880717c457a721d45f11b37",
+    "event_slug": "btc-updown-15m-1760409000",
+    "slug": "btc-updown-15m-1760409000",
+    "title": "Bitcoin Up or Down - October 13, 10:30PM-10:45PM ET"
+  },
+  "timestamp": "2025-10-13T18:57:45-07:00",
+  "trade": {
+    "outcome": "Down",
+    "outcome_index": 1,
+    "price": 0.5,
+    "side": "BUY",
+    "size": 4000
+  },
+  "trade_timestamp": "2025-10-13 18:57:45",
+  "trader": {
+    "bio": "",
+    "name": "HurdJungn",
+    "pseudonym": "Daring-Cabana",
+    "wallet": "0x1a3Dc413E69eEc6715A27Bf6cf8fa3Ebca2d5B33"
+  },
+  "transaction": {
+    "hash": "0x013b00ecb7ac952f6a26438b72f97fa19e9caae6b861f789fe467b25cfbb8ba2"
+  },
+  "value": 2000
+}
+,
+{
+  "asset": {
+    "icon": "https://polymarket-upload.s3.us-east-2.amazonaws.com/BTC+fullsize.png",
+    "id": "115038181259765093623725668949455743894212045005784634858444240584745947838686"
+  },
+  "market": {
+    "condition_id": "0xacc4bbc5b49917c3e40bf3b87672bce39491579b5880717c457a721d45f11b37",
+    "event_slug": "btc-updown-15m-1760409000",
+    "slug": "btc-updown-15m-1760409000",
+    "title": "Bitcoin Up or Down - October 13, 10:30PM-10:45PM ET"
+  },
+  "timestamp": "2025-10-13T18:57:45-07:00",
+  "trade": {
+    "outcome": "Up",
+    "outcome_index": 0,
+    "price": 0.5,
+    "side": "BUY",
+    "size": 4000
+  },
+  "trade_timestamp": "2025-10-13 18:57:45",
+  "trader": {
+    "bio": "",
+    "name": "MoraMarlong",
+    "pseudonym": "Gargantuan-Online",
+    "wallet": "0x725E9e8BbbdD9dcEf4eC822fb8E562F088C88B51"
+  },
+  "transaction": {
+    "hash": "0x013b00ecb7ac952f6a26438b72f97fa19e9caae6b861f789fe467b25cfbb8ba2"
+  },
+  "value": 2000
+}
+,
+{
+  "asset": {
+    "icon": "https://polymarket-upload.s3.us-east-2.amazonaws.com/jerome+powell+glasses1.png",
+    "id": "75662380910516595836713877605277832183886163391379455962356909608435996726535"
+  },
+  "market": {
+    "condition_id": "0xd6e0317cee513cc3afdc1954ac576b241ad2287536e88b17fd3a77b4c3d0976e",
+    "event_slug": "fed-decision-in-october",
+    "slug": "fed-increases-interest-rates-by-25-bps-after-october-2025-meeting",
+    "title": "Fed increases interest rates by 25+ bps after October 2025 meeting?"
+  },
+  "timestamp": "2025-10-13T18:57:59-07:00",
+  "trade": {
+    "outcome": "No",
+    "outcome_index": 1,
+    "price": 0.998,
+    "side": "BUY",
+    "size": 2977
+  },
+  "trade_timestamp": "2025-10-13 18:57:59",
+  "trader": {
+    "bio": "",
+    "name": "gfg005",
+    "pseudonym": "Thin-Possession",
+    "wallet": "0x786D0173B2f5a769fb5a474fE80287812F4d8aD2"
+  },
+  "transaction": {
+    "hash": "0xf29511c00323f46afce48380377048d967873badbcb89dcdeb434a7ab6ef1f0a"
+  },
+  "value": 2971.046
+}
+,
+{
+  "asset": {
+    "icon": "https://polymarket-upload.s3.us-east-2.amazonaws.com/BTC+fullsize.png",
+    "id": "39553810559625340673946840376726009299235063714109174130854439026941465000608"
+  },
+  "market": {
+    "condition_id": "0x9292d0f3629bc6f982cd444be4810fca594380896f33d34be0da486dcd308d6a",
+    "event_slug": "btc-updown-15m-1760409900",
+    "slug": "btc-updown-15m-1760409900",
+    "title": "Bitcoin Up or Down - October 13, 10:45PM-11:00PM ET"
+  },
+  "timestamp": "2025-10-13T18:58:17-07:00",
+  "trade": {
+    "outcome": "Up",
+    "outcome_index": 0,
+    "price": 0.5,
+    "side": "BUY",
+    "size": 4000
+  },
+  "trade_timestamp": "2025-10-13 18:58:17",
+  "trader": {
+    "bio": "",
+    "name": "HurdJungn",
+    "pseudonym": "Daring-Cabana",
+    "wallet": "0x1a3Dc413E69eEc6715A27Bf6cf8fa3Ebca2d5B33"
+  },
+  "transaction": {
+    "hash": "0x79bb47d9942c0df9ac24be9ef63dc515f038ca3eba9849eb16a7e5bae891261a"
+  },
+  "value": 2000
+}
+,
+{
+  "asset": {
+    "icon": "https://polymarket-upload.s3.us-east-2.amazonaws.com/BTC+fullsize.png",
+    "id": "55912718252356052431526923767130273231656208761031087031138611802477590371959"
+  },
+  "market": {
+    "condition_id": "0x9292d0f3629bc6f982cd444be4810fca594380896f33d34be0da486dcd308d6a",
+    "event_slug": "btc-updown-15m-1760409900",
+    "slug": "btc-updown-15m-1760409900",
+    "title": "Bitcoin Up or Down - October 13, 10:45PM-11:00PM ET"
+  },
+  "timestamp": "2025-10-13T18:58:17-07:00",
+  "trade": {
+    "outcome": "Down",
+    "outcome_index": 1,
+    "price": 0.5,
+    "side": "BUY",
+    "size": 4000
+  },
+  "trade_timestamp": "2025-10-13 18:58:17",
+  "trader": {
+    "bio": "",
+    "name": "MoraMarlong",
+    "pseudonym": "Gargantuan-Online",
+    "wallet": "0x725E9e8BbbdD9dcEf4eC822fb8E562F088C88B51"
+  },
+  "transaction": {
+    "hash": "0x79bb47d9942c0df9ac24be9ef63dc515f038ca3eba9849eb16a7e5bae891261a"
+  },
+  "value": 2000
+}
+,
+{
+  "asset": {
+    "icon": "https://polymarket-upload.s3.us-east-2.amazonaws.com/nfl.png",
+    "id": "51515706493006686915467360326198286147336826978259321854447558951715769963574"
+  },
+  "market": {
+    "condition_id": "0x626a49d9b82acaa9e86760c0cddad6a71aceefbef72f4f1c154ff8e358ae88c1",
+    "event_slug": "nfl-buf-atl-2025-10-13",
+    "slug": "nfl-buf-atl-2025-10-13",
+    "title": "Bills vs. Falcons"
+  },
+  "timestamp": "2025-10-13T18:58:59-07:00",
+  "trade": {
+    "outcome": "Falcons",
+    "outcome_index": 1,
+    "price": 0.7699999999811779,
+    "side": "BUY",
+    "size": 5844
+  },
+  "trade_timestamp": "2025-10-13 18:58:59",
+  "trader": {
+    "bio": "",
+    "name": "TexMexTRex",
+    "pseudonym": "Gullible-Pancreas",
+    "wallet": "0xDd8E67a862BD81067891AD41E86e9673229ef023"
+  },
+  "transaction": {
+    "hash": "0xc740376ac599ae0cd3640b4ce4a264700d7a2f165717feaf41dfc05148d15287"
+  },
+  "value": 4499.879999890003
+}
+,
+{
+  "asset": {
+    "icon": "https://polymarket-upload.s3.us-east-2.amazonaws.com/BTC+fullsize.png",
+    "id": "60147060880024993489343636921589427582925814409374445332452335258411746355179"
+  },
+  "market": {
+    "condition_id": "0xd5c205530d343806cc119c0e24bd1940a0c3b8704099d8f03c0ffc8a81f5b910",
+    "event_slug": "btc-updown-15m-1760410800",
+    "slug": "btc-updown-15m-1760410800",
+    "title": "Bitcoin Up or Down - October 13, 11:00PM-11:15PM ET"
+  },
+  "timestamp": "2025-10-13T18:59:01-07:00",
+  "trade": {
+    "outcome": "Down",
+    "outcome_index": 1,
+    "price": 0.5,
+    "side": "BUY",
+    "size": 4000
+  },
+  "trade_timestamp": "2025-10-13 18:59:01",
+  "trader": {
+    "bio": "",
+    "name": "HurdJungn",
+    "pseudonym": "Daring-Cabana",
+    "wallet": "0x1a3Dc413E69eEc6715A27Bf6cf8fa3Ebca2d5B33"
+  },
+  "transaction": {
+    "hash": "0x80c00da14dd9a69b0cfe9c68bbf12926a45144885d16293eea82c12fc1639ff2"
+  },
+  "value": 2000
+}
+,
+{
+  "asset": {
+    "icon": "https://polymarket-upload.s3.us-east-2.amazonaws.com/BTC+fullsize.png",
+    "id": "38254116013046769579708658640262572782187848554215960533722313760974880124247"
+  },
+  "market": {
+    "condition_id": "0xd5c205530d343806cc119c0e24bd1940a0c3b8704099d8f03c0ffc8a81f5b910",
+    "event_slug": "btc-updown-15m-1760410800",
+    "slug": "btc-updown-15m-1760410800",
+    "title": "Bitcoin Up or Down - October 13, 11:00PM-11:15PM ET"
+  },
+  "timestamp": "2025-10-13T18:59:01-07:00",
+  "trade": {
+    "outcome": "Up",
+    "outcome_index": 0,
+    "price": 0.5,
+    "side": "BUY",
+    "size": 4000
+  },
+  "trade_timestamp": "2025-10-13 18:59:01",
+  "trader": {
+    "bio": "",
+    "name": "MoraMarlong",
+    "pseudonym": "Gargantuan-Online",
+    "wallet": "0x725E9e8BbbdD9dcEf4eC822fb8E562F088C88B51"
+  },
+  "transaction": {
+    "hash": "0x80c00da14dd9a69b0cfe9c68bbf12926a45144885d16293eea82c12fc1639ff2"
+  },
+  "value": 2000
+}
+,
+{
+  "asset": {
+    "icon": "https://polymarket-upload.s3.us-east-2.amazonaws.com/will-the-farmercitizen-movement-win-the-most-seats-in-the-2025-netherlands-parliamentary-election-5HVNmEOb1aoP.png",
+    "id": "36379369088927279355343044818048586156313907047198427333012702733351012710459"
+  },
+  "market": {
+    "condition_id": "0x8be38f21b6c39fff2de0258b1d18fc9feafdef9e95f14d7f81db3bd3d7effeff",
+    "event_slug": "netherlands-parliamentary-election",
+    "slug": "will-the-farmercitizen-movement-win-the-most-seats-in-the-2025-netherlands-parliamentary-election",
+    "title": "Will the Farmer–Citizen Movement win the most seats in the 2025 Netherlands parliamentary election?"
+  },
+  "timestamp": "2025-10-13T18:59:17-07:00",
+  "trade": {
+    "outcome": "No",
+    "outcome_index": 1,
+    "price": 0.999,
+    "side": "BUY",
+    "size": 1526
+  },
+  "trade_timestamp": "2025-10-13 18:59:17",
+  "trader": {
+    "bio": "",
+    "name": "PowerfulNessa",
+    "pseudonym": "Small-Ammunition",
+    "wallet": "0xBc811949A7A5a49E76F15ae3A82909Ba56cFd868"
+  },
+  "transaction": {
+    "hash": "0x95bdfdd479f52951225ef8ae3d6ce7bbe552f7484d8ff411a815b5ff9ce13c4f"
+  },
+  "value": 1524.474
+}
+,
+{
+  "asset": {
+    "icon": "https://polymarket-upload.s3.us-east-2.amazonaws.com/John_Fetterman.png",
+    "id": "68686505966910102763700888296813272792512562699674656659355148432859571994559"
+  },
+  "market": {
+    "condition_id": "0xca1d1139b0c3a29983407f499476ae642482788e841a277eb86faeeb9fa4a85c",
+    "event_slug": "democratic-presidential-nominee-2028",
+    "slug": "will-john-fetterman-win-the-2028-democratic-presidential-nomination-941",
+    "title": "Will John Fetterman win the 2028 Democratic presidential nomination?"
+  },
+  "timestamp": "2025-10-13T18:59:37-07:00",
+  "trade": {
+    "outcome": "No",
+    "outcome_index": 1,
+    "price": 0.9909999999993531,
+    "side": "BUY",
+    "size": 1545
+  },
+  "trade_timestamp": "2025-10-13 18:59:37",
+  "trader": {
+    "bio": "",
+    "name": "FrancescaSirena",
+    "pseudonym": "Whirlwind-Entity",
+    "wallet": "0xDC16859cd4522180a4279B17D8F843DB801c8881"
+  },
+  "transaction": {
+    "hash": "0x1578ae773b30b6cd75574199d376babae8feea35d93c9d225bd43f2f01682f7f"
+  },
+  "value": 1531.0949999990005
+}
+,
+{
+  "asset": {
+    "icon": "https://polymarket-upload.s3.us-east-2.amazonaws.com/will-giorgia-meloni-be-the-first-leader-out-in-2025-slN0RsfY-Joq.jpg",
+    "id": "99776865576253894332357348801460206384820865295373198721361565953937142833804"
+  },
+  "market": {
+    "condition_id": "0xbc52c83d4976a6a0db78cd438920c7c703819707900db5bae00fdac8fe6c5405",
+    "event_slug": "first-leader-out-of-power-in-2025",
+    "slug": "will-giorgia-meloni-be-the-first-leader-out-in-2025",
+    "title": "Will Giorgia Meloni be the first leader out in 2025?"
+  },
+  "timestamp": "2025-10-13T19:00:03-07:00",
+  "trade": {
+    "outcome": "No",
+    "outcome_index": 1,
+    "price": 0.999,
+    "side": "BUY",
+    "size": 1521
+  },
+  "trade_timestamp": "2025-10-13 19:00:03",
+  "trader": {
+    "bio": "",
+    "name": "0xee01b1498015d547d708fFDb80B700b25a3D590f-1739343402259",
+    "pseudonym": "Hard-To-Find-Error",
+    "wallet": "0xee01b1498015d547d708fFDb80B700b25a3D590f"
+  },
+  "transaction": {
+    "hash": "0xfb36a5df45b918a08a2c81d979292c9d05dfb978ce1ca60e3c0046b3d32aec47"
+  },
+  "value": 1519.479
+}
+,
+{
+  "asset": {
+    "icon": "https://polymarket-upload.s3.us-east-2.amazonaws.com/will-giorgia-meloni-be-the-first-leader-out-in-2025-slN0RsfY-Joq.jpg",
+    "id": "99776865576253894332357348801460206384820865295373198721361565953937142833804"
+  },
+  "market": {
+    "condition_id": "0xbc52c83d4976a6a0db78cd438920c7c703819707900db5bae00fdac8fe6c5405",
+    "event_slug": "first-leader-out-of-power-in-2025",
+    "slug": "will-giorgia-meloni-be-the-first-leader-out-in-2025",
+    "title": "Will Giorgia Meloni be the first leader out in 2025?"
+  },
+  "timestamp": "2025-10-13T19:00:09-07:00",
+  "trade": {
+    "outcome": "No",
+    "outcome_index": 1,
+    "price": 0.998,
+    "side": "SELL",
+    "size": 1521
+  },
+  "trade_timestamp": "2025-10-13 19:00:09",
+  "trader": {
+    "bio": "",
+    "name": "0xee01b1498015d547d708fFDb80B700b25a3D590f-1739343402259",
+    "pseudonym": "Hard-To-Find-Error",
+    "wallet": "0xee01b1498015d547d708fFDb80B700b25a3D590f"
+  },
+  "transaction": {
+    "hash": "0xa5e57ae19f79106223207974d2fa82a39dfdd8e4c5df0e48ccad0d4413cb7fcc"
+  },
+  "value": 1517.958
+}
+,
+{
+  "asset": {
+    "icon": "https://polymarket-upload.s3.us-east-2.amazonaws.com/nfl.png",
+    "id": "51515706493006686915467360326198286147336826978259321854447558951715769963574"
+  },
+  "market": {
+    "condition_id": "0x626a49d9b82acaa9e86760c0cddad6a71aceefbef72f4f1c154ff8e358ae88c1",
+    "event_slug": "nfl-buf-atl-2025-10-13",
+    "slug": "nfl-buf-atl-2025-10-13",
+    "title": "Bills vs. Falcons"
+  },
+  "timestamp": "2025-10-13T19:00:33-07:00",
+  "trade": {
+    "outcome": "Falcons",
+    "outcome_index": 1,
+    "price": 0.77,
+    "side": "BUY",
+    "size": 2757
+  },
+  "trade_timestamp": "2025-10-13 19:00:33",
+  "trader": {
+    "bio": "GAMERS RISE UP AUDIT THE FED TAXATION IS THEFT SIC SEMPER TYRANNIS",
+    "name": "CrunchWrapoDeLaFuente",
+    "pseudonym": "Pastel-Mood",
+    "wallet": "0x4CC3522B689A6Bf1fB4A2444c523e7776DB47552"
+  },
+  "transaction": {
+    "hash": "0xde00795f26848d8a50341047e7aaa819d4d8408e29798dbc1032ab9b2dabf9be"
+  },
+  "value": 2122.89
+}
+,
+{
+  "asset": {
+    "icon": "https://polymarket-upload.s3.us-east-2.amazonaws.com/nfl.png",
+    "id": "51515706493006686915467360326198286147336826978259321854447558951715769963574"
+  },
+  "market": {
+    "condition_id": "0x626a49d9b82acaa9e86760c0cddad6a71aceefbef72f4f1c154ff8e358ae88c1",
+    "event_slug": "nfl-buf-atl-2025-10-13",
+    "slug": "nfl-buf-atl-2025-10-13",
+    "title": "Bills vs. Falcons"
+  },
+  "timestamp": "2025-10-13T19:00:49-07:00",
+  "trade": {
+    "outcome": "Falcons",
+    "outcome_index": 1,
+    "price": 0.77,
+    "side": "BUY",
+    "size": 2000
+  },
+  "trade_timestamp": "2025-10-13 19:00:49",
+  "trader": {
+    "bio": "",
+    "name": "GaspardCapital",
+    "pseudonym": "Unnatural-Bungalow",
+    "wallet": "0x781cAf04D98A281712cAf1677877c442789fDB68"
+  },
+  "transaction": {
+    "hash": "0x4f2b2b1dc0d920a371a729af0af911b9ceb0c31ec4754273862a6358b5c6b9c1"
+  },
+  "value": 1540
+}
+,

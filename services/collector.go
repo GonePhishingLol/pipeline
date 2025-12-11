@@ -63,13 +63,10 @@ func (c *DataCollector) CollectEvents(ctx context.Context) error {
 
 // isClosedPoliticalEvent checks if an event is closed and political
 func (c *DataCollector) isClosedPoliticalEvent(event models.GammaEvent) bool {
-	// Check if event is closed
 	if !event.Closed {
 		return false
 	}
 
-	// For now, let's be more lenient and just check for closed events
-	// You can add political filtering back later if needed
 	log.Printf("Found closed event: %s (Category: %s)", event.Title, event.Category)
 	return true
 }
@@ -196,7 +193,7 @@ func (c *DataCollector) CollectClosedMarkets(ctx context.Context) error {
 		}
 	}
 
-	// Also create a JSON file for structured data
+	// JSON for structured data
 	jsonFilename := fmt.Sprintf("logs/closed_markets_%s.json", timestamp)
 	jsonFile, err := os.Create(jsonFilename)
 	if err != nil {
@@ -220,46 +217,44 @@ func (c *DataCollector) CollectClosedMarkets(ctx context.Context) error {
 
 // CollectClosedMarketsAndTrades fetches closed markets, stores them in Supabase, then collects trades
 func (c *DataCollector) CollectClosedMarketsAndTrades(ctx context.Context) error {
-	log.Println("🚀 Starting closed markets and trades collection...")
-
 	// Step 1: Fetch all closed markets using pagination
-	log.Println("📊 Fetching all closed markets...")
+	log.Println(" Fetching all closed markets...")
 	closedMarkets, err := c.polymarketClient.GetAllClosedMarkets(ctx)
 	if err != nil {
 		return fmt.Errorf("failed to fetch closed markets: %w", err)
 	}
 
-	log.Printf("✅ Found %d closed markets", len(closedMarkets))
+	log.Printf(" Found %d closed markets", len(closedMarkets))
 
 	// Step 2: Store closed markets in Supabase
-	log.Println("💾 Storing closed markets in Supabase...")
+	log.Println("Storing closed markets in Supabase...")
 	storedCount := 0
 	for _, gammaMarket := range closedMarkets {
 		market := c.polymarketClient.ConvertGammaMarketToMarket(gammaMarket)
 
 		err := c.db.UpsertMarket(ctx, &market)
 		if err != nil {
-			log.Printf("❌ Error storing market %s: %v", market.ConditionID, err)
+			log.Printf(" Error storing market %s: %v", market.ConditionID, err)
 			continue
 		}
 		storedCount++
 	}
 
-	log.Printf("✅ Stored %d closed markets in Supabase", storedCount)
+	log.Printf(" Stored %d closed markets in Supabase", storedCount)
 
 	// Step 3: Collect trades for each closed market
-	log.Println("📈 Collecting trades for closed markets...")
+	log.Println("Collecting trades for closed markets...")
 	tradeCount := 0
 	for i, gammaMarket := range closedMarkets {
-		log.Printf("📊 Processing market %d/%d: %s", i+1, len(closedMarkets), gammaMarket.Question)
+		log.Printf("Processing market %d/%d: %s", i+1, len(closedMarkets), gammaMarket.Question)
 
 		trades, err := c.polymarketClient.GetAllTradesForMarket(ctx, gammaMarket.ConditionID)
 		if err != nil {
-			log.Printf("❌ Error fetching trades for market %s: %v", gammaMarket.ConditionID, err)
+			log.Printf("Error fetching trades for market %s: %v", gammaMarket.ConditionID, err)
 			continue
 		}
 
-		log.Printf("   Found %d trades", len(trades))
+		log.Printf("Found %d trades", len(trades))
 
 		// Store trades in Supabase
 		for _, dataAPITrade := range trades {
@@ -268,14 +263,14 @@ func (c *DataCollector) CollectClosedMarketsAndTrades(ctx context.Context) error
 
 			err := c.db.UpsertTrade(ctx, &trade)
 			if err != nil {
-				log.Printf("❌ Error storing trade %s: %v", trade.TransactionHash, err)
+				log.Printf("Error storing trade %s: %v", trade.TransactionHash, err)
 				continue
 			}
 			tradeCount++
 		}
 	}
 
-	log.Printf("✅ Collection complete! Stored %d markets and %d trades", storedCount, tradeCount)
+	log.Printf(" Collection complete! Stored %d markets and %d trades", storedCount, tradeCount)
 	return nil
 }
 
@@ -392,7 +387,7 @@ func (c *DataCollector) CollectTradesForClosedMarketsWithLogging(ctx context.Con
 			}
 
 			if len(trades) > maxTradesToShow {
-				_, err = file.WriteString(fmt.Sprintf("    ... and %d more trades\n", len(trades)-maxTradesToShow))
+				_, err = file.WriteString(fmt.Sprintf("%d more trades \n", len(trades)-maxTradesToShow))
 				if err != nil {
 					return fmt.Errorf("failed to write more trades note: %w", err)
 				}
@@ -684,10 +679,10 @@ func (c *DataCollector) GetTraderRanking(ctx context.Context, sortBy string, lim
 
 // Collect100MarketsAndStore fetches exactly 100 closed markets, logs them, and stores them in Supabase
 func (c *DataCollector) Collect100MarketsAndStore(ctx context.Context) error {
-	log.Println("🎯 Collecting exactly 100 closed markets...")
+	log.Println(" Collecting exactly 100 closed markets...")
 
 	// First, ensure we have a default event in the database
-	log.Println("📋 Ensuring default event exists...")
+	log.Println("Ensuring default event exists...")
 	defaultEvent := models.Event{
 		EventID:   1,
 		Slug:      "default-closed-markets",
@@ -698,10 +693,10 @@ func (c *DataCollector) Collect100MarketsAndStore(ctx context.Context) error {
 
 	err := c.db.UpsertEvent(ctx, &defaultEvent)
 	if err != nil {
-		log.Printf("❌ Error creating default event: %v", err)
+		log.Printf(" Error creating default event: %v", err)
 		return fmt.Errorf("failed to create default event: %w", err)
 	}
-	log.Println("✅ Default event ensured")
+	log.Println(" Default event ensured")
 
 	// Fetch closed markets with a limit of 100
 	closedMarkets, err := c.polymarketClient.GetAllClosedMarketsWithLimit(ctx, 100)
@@ -709,7 +704,7 @@ func (c *DataCollector) Collect100MarketsAndStore(ctx context.Context) error {
 		return fmt.Errorf("failed to fetch closed markets: %w", err)
 	}
 
-	log.Printf("✅ Found %d closed markets", len(closedMarkets))
+	log.Printf(" Found %d closed markets", len(closedMarkets))
 
 	// Create logs directory if it doesn't exist
 	if err := os.MkdirAll("logs", 0755); err != nil {
@@ -757,7 +752,7 @@ func (c *DataCollector) Collect100MarketsAndStore(ctx context.Context) error {
 					log.Printf("⚠️  Warning: Could not create event %d: %v", eventID, err)
 				} else {
 					createdEvents[eventID] = true
-					log.Printf("✅ Created event %d: %s", eventID, event.Title)
+					log.Printf(" Created event %d: %s", eventID, event.Title)
 				}
 			}
 		}
@@ -768,7 +763,7 @@ func (c *DataCollector) Collect100MarketsAndStore(ctx context.Context) error {
 		// Store in Supabase
 		err := c.db.UpsertMarket(ctx, &market)
 		if err != nil {
-			log.Printf("❌ Error storing market %s: %v", market.ConditionID, err)
+			log.Printf(" Error storing market %s: %v", market.ConditionID, err)
 			_, err = file.WriteString(fmt.Sprintf("Market %d: %s - ERROR STORING: %v\n", i+1, gammaMarket.Question, err))
 			if err != nil {
 				return fmt.Errorf("failed to write error: %w", err)
@@ -868,8 +863,8 @@ func (c *DataCollector) Collect100MarketsAndStore(ctx context.Context) error {
 		return fmt.Errorf("failed to write JSON data: %w", err)
 	}
 
-	log.Printf("✅ Successfully collected and stored %d markets out of %d fetched", storedCount, len(closedMarkets))
-	log.Printf("📄 Markets logged to %s and %s", filename, jsonFilename)
+	log.Printf(" Successfully collected and stored %d markets out of %d fetched", storedCount, len(closedMarkets))
+	log.Printf("Markets logged to %s and %s", filename, jsonFilename)
 
 	return nil
 }

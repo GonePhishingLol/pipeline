@@ -2,6 +2,7 @@ package main
 
 import (
 	"context"
+	"encoding/json"
 	"fmt"
 	"log"
 	"net/url"
@@ -38,6 +39,24 @@ type ClobAuth struct {
 	Key        string `json:"key"`
 	Secret     string `json:"secret"`
 	Passphrase string `json:"passphrase"`
+}
+
+// Price change message structure (new CLOB format)
+type PriceChangeMessage struct {
+	Market       string        `json:"market"`
+	PriceChanges []PriceChange `json:"price_changes"`
+	Timestamp    string        `json:"timestamp"`
+	EventType    string        `json:"event_type"`
+}
+
+type PriceChange struct {
+	AssetID string `json:"asset_id"`
+	Price   string `json:"price"`
+	Size    string `json:"size"`
+	Side    string `json:"side"`
+	Hash    string `json:"hash"`
+	BestBid string `json:"best_bid"`
+	BestAsk string `json:"best_ask"`
 }
 
 // Trade data structure from Polymarket's activity/trades
@@ -92,7 +111,7 @@ func (fw *FullWatcher) Connect() error {
 	}
 
 	fw.conn = conn
-	log.Println("✅ Connected to Polymarket Real-time Data WebSocket")
+	log.Println(" Connected to Polymarket Real-time Data WebSocket")
 
 	// Subscribe to all topics as shown in the official example
 	subscription := SubscriptionMessage{
@@ -139,13 +158,17 @@ func (fw *FullWatcher) Connect() error {
 		return fmt.Errorf("failed to subscribe to topics: %w", err)
 	}
 
-	log.Println("✅ Subscribed to all available topics:")
+	log.Println(" Subscribed to all available topics:")
 	log.Println("   📝 Comments")
 	log.Println("   📈 Activity (trades, orders)")
 	log.Println("   📋 RFQ (Request for Quote)")
 	log.Println("   💰 Crypto prices")
 	log.Println("   🔗 Chainlink prices")
-	log.Println("   📊 CLOB market data")
+	log.Println("    CLOB market data")
+
+	// Give the server a moment to process the subscription
+	time.Sleep(500 * time.Millisecond)
+
 	return nil
 }
 
@@ -179,7 +202,7 @@ func (fw *FullWatcher) Start(ctx context.Context) error {
 		return fmt.Errorf("failed to write separator: %w", err)
 	}
 
-	log.Printf("🚀 Starting full real-time watcher with threshold $%.2f", fw.threshold)
+	log.Printf(" Starting full real-time watcher with threshold $%.2f", fw.threshold)
 	log.Printf("📝 Logging to: %s", filename)
 
 	// Start listening for messages
@@ -192,13 +215,13 @@ func (fw *FullWatcher) Start(ctx context.Context) error {
 	for {
 		select {
 		case <-ctx.Done():
-			log.Println("🛑 Full watcher stopped")
+			log.Println(" Full watcher stopped")
 			return nil
 		case <-ticker.C:
 			// Send ping to keep connection alive
 			err := fw.conn.WriteMessage(websocket.PingMessage, nil)
 			if err != nil {
-				log.Printf("❌ Ping failed: %v", err)
+				log.Printf(" Ping failed: %v", err)
 				fw.handleReconnect(ctx)
 			}
 		}
@@ -213,16 +236,70 @@ func (fw *FullWatcher) listenForMessages(ctx context.Context) {
 		case <-ctx.Done():
 			return
 		default:
-			var msg WebSocketMessage
-			err := fw.conn.ReadJSON(&msg)
+			// Read raw message first to handle errors better
+			messageType, message, err := fw.conn.ReadMessage()
 			if err != nil {
 				log.Printf("❌ WebSocket read error: %v", err)
+				// Log the raw message if we got something
+				if len(message) > 0 {
+					msgPreview := string(message)
+					if len(msgPreview) > 200 {
+						msgPreview = msgPreview[:200] + "..."
+					}
+					log.Printf("   Received (first 200 chars): %s", msgPreview)
+				}
 				fw.handleReconnect(ctx)
 				return
 			}
 
+			// Check if it's a text message (JSON)
+			if messageType != websocket.TextMessage {
+				log.Printf("⚠️  Received non-text message type: %d", messageType)
+				continue
+			}
+
+			// Try to parse as new price change format first
+			var priceChangeMsg PriceChangeMessage
+			if err := json.Unmarshal(message, &priceChangeMsg); err == nil {
+				// Check if it's actually a price change message
+				if priceChangeMsg.EventType == "price_change" || priceChangeMsg.Market != "" {
+					fw.handlePriceChangeMessage(ctx, &priceChangeMsg)
+					continue
+				}
+			}
+
+			// Try to parse as old WebSocketMessage format
+			var msg WebSocketMessage
+			if err := json.Unmarshal(message, &msg); err != nil {
+				// Log the raw message for debugging
+				msgPreview := string(message)
+				if len(msgPreview) > 200 {
+					msgPreview = msgPreview[:200] + "..."
+				}
+				log.Printf("❌ Failed to parse JSON: %v", err)
+				log.Printf("   Raw message (first 200 chars): %s", msgPreview)
+				// Don't reconnect on parse errors, just skip this message
+				continue
+			}
+
 			fw.handleMessage(ctx, &msg)
 		}
+	}
+}
+
+func (fw *FullWatcher) handlePriceChangeMessage(ctx context.Context, msg *PriceChangeMessage) {
+	log.Printf("💰 Price Change | Market: %s | Event: %s | Timestamp: %s",
+		msg.Market, msg.EventType, msg.Timestamp)
+
+	for i, change := range msg.PriceChanges {
+		assetDisplay := change.AssetID
+		if len(assetDisplay) > 20 {
+			assetDisplay = assetDisplay[:20] + "..."
+		}
+		log.Printf("   Change %d: Asset=%s Side=%s Price=%s Size=%s",
+			i+1, assetDisplay, change.Side, change.Price, change.Size)
+		log.Printf("      Best Bid: %s | Best Ask: %s | Hash: %s",
+			change.BestBid, change.BestAsk, change.Hash)
 	}
 }
 
@@ -254,7 +331,7 @@ func (fw *FullWatcher) handleActivityMessage(ctx context.Context, msg *WebSocket
 	case "trades":
 		fw.handleTradeUpdate(ctx, msg)
 	case "orders_matched":
-		log.Printf("📊 Order matched: %s", msg.Type)
+		log.Printf(" Order matched: %s", msg.Type)
 	default:
 		log.Printf("📈 Activity: %s", msg.Type)
 	}
@@ -264,7 +341,7 @@ func (fw *FullWatcher) handleTradeUpdate(ctx context.Context, msg *WebSocketMess
 	// Parse trade data from payload
 	tradeData, ok := msg.Payload.(map[string]interface{})
 	if !ok {
-		log.Printf("❌ Invalid trade payload format")
+		log.Printf(" Invalid trade payload format")
 		return
 	}
 
@@ -323,14 +400,14 @@ func (fw *FullWatcher) handleChainlinkPriceMessage(ctx context.Context, msg *Web
 }
 
 func (fw *FullWatcher) handleCLOBMarketMessage(ctx context.Context, msg *WebSocketMessage) {
-	log.Printf("📊 CLOB market %s", msg.Type)
+	log.Printf(" CLOB market %s", msg.Type)
 }
 
 func (fw *FullWatcher) logLargeTrade(trade Trade, tradeValue float64) {
 	// Console output
 	log.Printf("🚨🚨🚨 LARGE TRADE ALERT 🚨🚨🚨")
 	log.Printf("💰 Value: $%.2f", tradeValue)
-	log.Printf("📊 Market: %s", trade.Title)
+	log.Printf(" Market: %s", trade.Title)
 	log.Printf("📈 Side: %s", trade.Side)
 	log.Printf("👤 Wallet: %s", trade.ProxyWallet)
 	log.Printf("🔗 Transaction: %s", trade.TransactionHash)
@@ -347,7 +424,7 @@ func (fw *FullWatcher) logLargeTrade(trade Trade, tradeValue float64) {
 		log.Printf("Error writing value: %v", err)
 	}
 
-	_, err = fw.logFile.WriteString(fmt.Sprintf("📊 Market: %s\n", trade.Title))
+	_, err = fw.logFile.WriteString(fmt.Sprintf(" Market: %s\n", trade.Title))
 	if err != nil {
 		log.Printf("Error writing market: %v", err)
 	}
@@ -413,11 +490,11 @@ func (fw *FullWatcher) handleReconnect(ctx context.Context) {
 	// Try to reconnect
 	err := fw.Connect()
 	if err != nil {
-		log.Printf("❌ Reconnection failed: %v", err)
+		log.Printf(" Reconnection failed: %v", err)
 		return
 	}
 
-	log.Println("✅ Reconnected successfully")
+	log.Println(" Reconnected successfully")
 
 	// Restart listening
 	go fw.listenForMessages(ctx)
@@ -458,7 +535,7 @@ func main() {
 	// Configuration
 	threshold := 5000.0 // $5,000 threshold
 
-	log.Printf("🚀 Starting Polymarket Full Real-time Watcher")
+	log.Printf(" Starting Polymarket Full Real-time Watcher")
 	log.Printf("💰 Threshold: $%.2f", threshold)
 	log.Printf("🌐 Using official Polymarket real-time data client")
 	log.Printf("📡 Monitoring ALL available topics")
@@ -472,7 +549,7 @@ func main() {
 
 	go func() {
 		<-sigChan
-		log.Println("🛑 Received shutdown signal, stopping...")
+		log.Println(" Received shutdown signal, stopping...")
 		cancel()
 	}()
 
@@ -483,11 +560,11 @@ func main() {
 	// Connect to WebSocket
 	err := watcher.Connect()
 	if err != nil {
-		log.Fatalf("❌ Failed to connect: %v", err)
+		log.Fatalf(" Failed to connect: %v", err)
 	}
 
 	// Start watching
 	if err := watcher.Start(ctx); err != nil {
-		log.Fatalf("❌ Full watcher failed: %v", err)
+		log.Fatalf(" Full watcher failed: %v", err)
 	}
 }

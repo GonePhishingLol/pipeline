@@ -194,17 +194,17 @@ func (w *WebSocketClient) handleTradeUpdate(ctx context.Context, msg *WebSocketM
 		// Store live trade in database
 		err := w.db.UpsertLiveTrade(ctx, &liveTrade)
 		if err != nil {
-			log.Printf("❌ Error storing live trade: %v", err)
+			log.Printf("Error storing live trade: %v", err)
 			return
 		}
 
 		// Enhanced logging for captured trades
-		log.Printf("🎯 CAPTURED TRADE: %s %s %.2f @ %.4f ($%.2f) - %s | %s (Threshold: $%.0f)",
+		log.Printf("CAPTURED TRADE: %s %s %.2f @ %.4f ($%.2f) - %s | %s (Threshold: $%.0f)",
 			liveTrade.ProxyWallet, liveTrade.Side, liveTrade.Size, liveTrade.Price, tradeValue,
 			liveTrade.Title, liveTrade.Outcome, captureThreshold)
 	} else {
 		// Log smaller trades but don't store them
-		log.Printf("📊 Small trade: %s %s %.2f @ %.4f ($%.2f) - %s | %s (Below $%.0f threshold)",
+		log.Printf("Small trade: %s %s %.2f @ %.4f ($%.2f) - %s | %s (Below $%.0f threshold)",
 			tradeUpdate.ProxyWallet, tradeUpdate.Side, tradeUpdate.Size, tradeUpdate.Price, tradeValue,
 			tradeUpdate.Title, tradeUpdate.Outcome, captureThreshold)
 	}

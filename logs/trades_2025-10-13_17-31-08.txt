@@ -1,0 +1,516 @@
+Polymarket Trade Watcher - Started at 2025-10-13 17:31:08
+Threshold: $150.00
+=                                                                               =
+
+{
+  "asset": {
+    "icon": "https://polymarket-upload.s3.us-east-2.amazonaws.com/nba.png",
+    "id": "82336979958576865391757756606434884292045859312245199356520872113244464920560"
+  },
+  "market": {
+    "condition_id": "0xf33a5be22ec165ef82835348974cada97d54f31accd146a23ed385db3c223c7c",
+    "event_slug": "nba-mia-atl-2025-10-13",
+    "slug": "nba-mia-atl-2025-10-13",
+    "title": "Heat vs. Hawks"
+  },
+  "timestamp": "2025-10-13T17:31:11-07:00",
+  "trade": {
+    "outcome": "Heat",
+    "outcome_index": 0,
+    "price": 0.5767092966271347,
+    "side": "BUY",
+    "size": 520
+  },
+  "trade_timestamp": "2025-10-13 17:31:11",
+  "trader": {
+    "bio": "",
+    "name": "hsy5652",
+    "pseudonym": "Fortunate-Fly",
+    "wallet": "0x1bC64666ac7fF862AD03bcbE93754aDE1f62c936"
+  },
+  "transaction": {
+    "hash": "0xebd0f95f84066f1aaccfa6ab4ae8f31562d8159e233a61f98379cdd92bda4563"
+  },
+  "value": 299.88883424611004
+}
+,
+{
+  "asset": {
+    "icon": "https://polymarket-upload.s3.us-east-2.amazonaws.com/nba.png",
+    "id": "74946310816256363119410691788621819487262304265203677284794892016164614653881"
+  },
+  "market": {
+    "condition_id": "0xf33a5be22ec165ef82835348974cada97d54f31accd146a23ed385db3c223c7c",
+    "event_slug": "nba-mia-atl-2025-10-13",
+    "slug": "nba-mia-atl-2025-10-13",
+    "title": "Heat vs. Hawks"
+  },
+  "timestamp": "2025-10-13T17:31:12-07:00",
+  "trade": {
+    "outcome": "Hawks",
+    "outcome_index": 1,
+    "price": 0.4200000001295525,
+    "side": "BUY",
+    "size": 463
+  },
+  "trade_timestamp": "2025-10-13 17:31:11",
+  "trader": {
+    "bio": "",
+    "name": "",
+    "pseudonym": "",
+    "wallet": "0xb786b8B6335e77DFaD19928313e97753039cB18D"
+  },
+  "transaction": {
+    "hash": "0xebd0f95f84066f1aaccfa6ab4ae8f31562d8159e233a61f98379cdd92bda4563"
+  },
+  "value": 194.4600000599828
+}
+,
+{
+  "asset": {
+    "icon": "https://polymarket-upload.s3.us-east-2.amazonaws.com/will-zohran-mamdani-win-the-2025-nyc-mayoral-election-EscSJQTT6hWg.jpg",
+    "id": "33945469250963963541781051637999677727672635213493648594066577298999471399137"
+  },
+  "market": {
+    "condition_id": "0xebddfcf7b4401dade8b4031770a1ab942b01854f3bed453d5df9425cd9f211a9",
+    "event_slug": "new-york-city-mayoral-election",
+    "slug": "will-zohran-mamdani-win-the-2025-nyc-mayoral-election",
+    "title": "Will Zohran Mamdani win the 2025 NYC mayoral election?"
+  },
+  "timestamp": "2025-10-13T17:31:15-07:00",
+  "trade": {
+    "outcome": "Yes",
+    "outcome_index": 0,
+    "price": 0.891,
+    "side": "SELL",
+    "size": 2000
+  },
+  "trade_timestamp": "2025-10-13 17:31:15",
+  "trader": {
+    "bio": "",
+    "name": "yxuimgke",
+    "pseudonym": "Bright-Robe",
+    "wallet": "0x5b75c9C9AB9bBBa1036824096D3532249650e144"
+  },
+  "transaction": {
+    "hash": "0xaf60947a84e482734c7d4924c49a928627ae590f9f9a0eee4db50599421ba2d4"
+  },
+  "value": 1782
+}
+,
+{
+  "asset": {
+    "icon": "https://polymarket-upload.s3.us-east-2.amazonaws.com/will-zohran-mamdani-win-the-2025-nyc-mayoral-election-EscSJQTT6hWg.jpg",
+    "id": "105832362350788616148612362642992403996714020918558917275151746177525518770551"
+  },
+  "market": {
+    "condition_id": "0xebddfcf7b4401dade8b4031770a1ab942b01854f3bed453d5df9425cd9f211a9",
+    "event_slug": "new-york-city-mayoral-election",
+    "slug": "will-zohran-mamdani-win-the-2025-nyc-mayoral-election",
+    "title": "Will Zohran Mamdani win the 2025 NYC mayoral election?"
+  },
+  "timestamp": "2025-10-13T17:31:16-07:00",
+  "trade": {
+    "outcome": "No",
+    "outcome_index": 1,
+    "price": 0.109,
+    "side": "SELL",
+    "size": 2000
+  },
+  "trade_timestamp": "2025-10-13 17:31:15",
+  "trader": {
+    "bio": "",
+    "name": "GoldMansacks",
+    "pseudonym": "Soupy-Appropriation",
+    "wallet": "0xd353C5971F18B51941A1D29FFDC2e63ca7Fcf6ac"
+  },
+  "transaction": {
+    "hash": "0xaf60947a84e482734c7d4924c49a928627ae590f9f9a0eee4db50599421ba2d4"
+  },
+  "value": 218
+}
+,
+{
+  "asset": {
+    "icon": "https://polymarket-upload.s3.us-east-2.amazonaws.com/nfl.png",
+    "id": "74764475795121623056006185669021820483304079465092865059622185495692711341808"
+  },
+  "market": {
+    "condition_id": "0xb4bba8acb4a85c9f4ccd0eec6393e746c0176d271c2d0e52792968a05dd64b0c",
+    "event_slug": "nfl-chi-was-2025-10-13",
+    "slug": "nfl-chi-was-2025-10-13",
+    "title": "Bears vs. Commanders"
+  },
+  "timestamp": "2025-10-13T17:31:19-07:00",
+  "trade": {
+    "outcome": "Commanders",
+    "outcome_index": 1,
+    "price": 0.7,
+    "side": "BUY",
+    "size": 991
+  },
+  "trade_timestamp": "2025-10-13 17:31:19",
+  "trader": {
+    "bio": "",
+    "name": "RN1",
+    "pseudonym": "Scary-Edible",
+    "wallet": "0x2005D16a84CEEfa912D4e380cD32E7ff827875Ea"
+  },
+  "transaction": {
+    "hash": "0x69ff181fff6aa4223bb88a60c532c3077af20cb809d41db69b9d3410d90444ce"
+  },
+  "value": 693.6999999999999
+}
+,
+{
+  "asset": {
+    "icon": "https://polymarket-upload.s3.us-east-2.amazonaws.com/nfl.png",
+    "id": "18959108866826349833783810516216172919384800898438031659526495847821857557528"
+  },
+  "market": {
+    "condition_id": "0xb4bba8acb4a85c9f4ccd0eec6393e746c0176d271c2d0e52792968a05dd64b0c",
+    "event_slug": "nfl-chi-was-2025-10-13",
+    "slug": "nfl-chi-was-2025-10-13",
+    "title": "Bears vs. Commanders"
+  },
+  "timestamp": "2025-10-13T17:31:19-07:00",
+  "trade": {
+    "outcome": "Bears",
+    "outcome_index": 0,
+    "price": 0.3031883676217312,
+    "side": "BUY",
+    "size": 1484
+  },
+  "trade_timestamp": "2025-10-13 17:31:19",
+  "trader": {
+    "bio": "",
+    "name": "TradingLetsWinski",
+    "pseudonym": "Striped-Frock",
+    "wallet": "0x019D85A95577FC47F0335dCe2c67A26344952b01"
+  },
+  "transaction": {
+    "hash": "0x69ff181fff6aa4223bb88a60c532c3077af20cb809d41db69b9d3410d90444ce"
+  },
+  "value": 449.93153755064907
+}
+,
+{
+  "asset": {
+    "icon": "https://polymarket-upload.s3.us-east-2.amazonaws.com/nfl.png",
+    "id": "74764475795121623056006185669021820483304079465092865059622185495692711341808"
+  },
+  "market": {
+    "condition_id": "0xb4bba8acb4a85c9f4ccd0eec6393e746c0176d271c2d0e52792968a05dd64b0c",
+    "event_slug": "nfl-chi-was-2025-10-13",
+    "slug": "nfl-chi-was-2025-10-13",
+    "title": "Bears vs. Commanders"
+  },
+  "timestamp": "2025-10-13T17:31:19-07:00",
+  "trade": {
+    "outcome": "Commanders",
+    "outcome_index": 1,
+    "price": 0.6900000016505324,
+    "side": "BUY",
+    "size": 333
+  },
+  "trade_timestamp": "2025-10-13 17:31:19",
+  "trader": {
+    "bio": "",
+    "name": "RN1",
+    "pseudonym": "Scary-Edible",
+    "wallet": "0x2005D16a84CEEfa912D4e380cD32E7ff827875Ea"
+  },
+  "transaction": {
+    "hash": "0x69ff181fff6aa4223bb88a60c532c3077af20cb809d41db69b9d3410d90444ce"
+  },
+  "value": 229.7700005496273
+}
+,
+{
+  "asset": {
+    "icon": "https://polymarket-upload.s3.us-east-2.amazonaws.com/100-tariff-on-china-in-effect-by-november-1-0ekIYUswuOJ6.jpg",
+    "id": "19545808353588654336669327965068990655761532485285980791887061572305935013493"
+  },
+  "market": {
+    "condition_id": "0x0873d893d590c648cb6935d27fe1f3c05d977814a8b91ec12e96d25ab4e97eae",
+    "event_slug": "100-tariff-on-china-in-effect-by-november-1",
+    "slug": "100-tariff-on-china-in-effect-by-november-1",
+    "title": "100% tariff on China in effect by November 1?"
+  },
+  "timestamp": "2025-10-13T17:31:21-07:00",
+  "trade": {
+    "outcome": "No",
+    "outcome_index": 1,
+    "price": 0.88,
+    "side": "SELL",
+    "size": 981
+  },
+  "trade_timestamp": "2025-10-13 17:31:21",
+  "trader": {
+    "bio": "0x2AE3E6F5C1B211858A4C4e8c7C58303e8FDfbc70-1730848107837",
+    "name": "aware-control",
+    "pseudonym": "Aware-Control",
+    "wallet": "0x2AE3E6F5C1B211858A4C4e8c7C58303e8FDfbc70"
+  },
+  "transaction": {
+    "hash": "0x5afae55584397846d1ca450a0dcaad6195490151294e816163ac529c86c4a11a"
+  },
+  "value": 863.28
+}
+,
+{
+  "asset": {
+    "icon": "https://polymarket-upload.s3.us-east-2.amazonaws.com/will-andrew-cuomo-drop-out-155-J1ihvBRxHXTq.jpg",
+    "id": "43483546933201794859952803214957364970167169609145371949135979861595189647397"
+  },
+  "market": {
+    "condition_id": "0x4312fc012e315252ece189e1b0f77dfdedf6b27e06bd2fbffb9ee8c9ff023601",
+    "event_slug": "will-andrew-cuomo-drop-out-155",
+    "slug": "will-andrew-cuomo-drop-out-155",
+    "title": "Will Andrew Cuomo drop out?"
+  },
+  "timestamp": "2025-10-13T17:31:25-07:00",
+  "trade": {
+    "outcome": "No",
+    "outcome_index": 1,
+    "price": 0.991,
+    "side": "SELL",
+    "size": 299
+  },
+  "trade_timestamp": "2025-10-13 17:31:25",
+  "trader": {
+    "bio": "After the fight battle is fought, The legend of Billy the farmer will live forever.",
+    "name": "ArmageddonRewardsBilly",
+    "pseudonym": "Hideous-Racer",
+    "wallet": "0xC8ab97a9089a9Ff7E6eF0688e6e591a066946418"
+  },
+  "transaction": {
+    "hash": "0x30b931fc210171754a2359d6bfcf6ea709c00c283e7aec84f7dde5785054eb04"
+  },
+  "value": 296.309
+}
+,
+{
+  "asset": {
+    "icon": "https://polymarket-upload.s3.us-east-2.amazonaws.com/Repetitive-markets/MLB.jpg",
+    "id": "108286815333860713972926561805636726032402579979013810732455815689617634914749"
+  },
+  "market": {
+    "condition_id": "0x9380af182e9792fd4794a5803d5e843b260624cf2c5810ced74b135e15066654",
+    "event_slug": "mlb-lad-mil-2025-10-13",
+    "slug": "mlb-lad-mil-2025-10-13",
+    "title": "Dodgers vs. Brewers"
+  },
+  "timestamp": "2025-10-13T17:31:27-07:00",
+  "trade": {
+    "outcome": "Brewers",
+    "outcome_index": 1,
+    "price": 0.4599999995326628,
+    "side": "BUY",
+    "size": 427
+  },
+  "trade_timestamp": "2025-10-13 17:31:27",
+  "trader": {
+    "bio": "",
+    "name": "babooaoa",
+    "pseudonym": "Zany-Locker",
+    "wallet": "0x46f5a312c49360aC53A8738a1FFaaab98B2d30bc"
+  },
+  "transaction": {
+    "hash": "0xe22b96cea4d09a483a5baa0dfc3c3ab367b758e0d26657f40db29f2b04c95f87"
+  },
+  "value": 196.41999980044702
+}
+,
+{
+  "asset": {
+    "icon": "https://polymarket-upload.s3.us-east-2.amazonaws.com/Repetitive-markets/MLB.jpg",
+    "id": "103020455920725083250275026947111810348368170439078191889583100070377715709847"
+  },
+  "market": {
+    "condition_id": "0x9380af182e9792fd4794a5803d5e843b260624cf2c5810ced74b135e15066654",
+    "event_slug": "mlb-lad-mil-2025-10-13",
+    "slug": "mlb-lad-mil-2025-10-13",
+    "title": "Dodgers vs. Brewers"
+  },
+  "timestamp": "2025-10-13T17:31:27-07:00",
+  "trade": {
+    "outcome": "Dodgers",
+    "outcome_index": 0,
+    "price": 0.5400000006212019,
+    "side": "BUY",
+    "size": 321
+  },
+  "trade_timestamp": "2025-10-13 17:31:27",
+  "trader": {
+    "bio": "",
+    "name": "RN1",
+    "pseudonym": "Scary-Edible",
+    "wallet": "0x2005D16a84CEEfa912D4e380cD32E7ff827875Ea"
+  },
+  "transaction": {
+    "hash": "0xe22b96cea4d09a483a5baa0dfc3c3ab367b758e0d26657f40db29f2b04c95f87"
+  },
+  "value": 173.3400001994058
+}
+,
+{
+  "asset": {
+    "icon": "https://polymarket-upload.s3.us-east-2.amazonaws.com/will-george-russell-be-the-2025-drivers-champion-y0n8OsGW7Zme.png",
+    "id": "65187476292874040011391040017409862733708080600473269395679062434092470001032"
+  },
+  "market": {
+    "condition_id": "0x7e8953cc66f9dabfe80fb0d1a9284bffb7a293f700b21027261fade58a082d73",
+    "event_slug": "f1-drivers-champion",
+    "slug": "will-george-russell-be-the-2025-drivers-champion",
+    "title": "Will George Russell be the 2025 Drivers Champion?"
+  },
+  "timestamp": "2025-10-13T17:31:35-07:00",
+  "trade": {
+    "outcome": "No",
+    "outcome_index": 1,
+    "price": 0.992,
+    "side": "SELL",
+    "size": 1126
+  },
+  "trade_timestamp": "2025-10-13 17:31:35",
+  "trader": {
+    "bio": "",
+    "name": "6figures",
+    "pseudonym": "Infantile-Toreador",
+    "wallet": "0x534D1A1F2219F27B9Ae764F3036b7299e31be9fA"
+  },
+  "transaction": {
+    "hash": "0xaba51ed5ef37bd95e1d789b58ceaf5315c38dff887216509cd8ccf2298cb8f9e"
+  },
+  "value": 1116.992
+}
+,
+{
+  "asset": {
+    "icon": "https://polymarket-upload.s3.us-east-2.amazonaws.com/who-will-trump-pardon-in-2025-sAHIYyGlOHvw.jpg",
+    "id": "97867454888851456088093407633296904767169841881921311368206494730663178733803"
+  },
+  "market": {
+    "condition_id": "0xc1af6d78e5269210bb1d332fc60806e4c4558dba9646713cb0d14d62ba4a5fb6",
+    "event_slug": "who-will-trump-pardon-in-2025",
+    "slug": "will-trump-pardon-roger-ver-in-2025-383",
+    "title": "Will Trump pardon Roger Ver in 2025?"
+  },
+  "timestamp": "2025-10-13T17:31:39-07:00",
+  "trade": {
+    "outcome": "No",
+    "outcome_index": 1,
+    "price": 0.67,
+    "side": "BUY",
+    "size": 700
+  },
+  "trade_timestamp": "2025-10-13 17:31:39",
+  "trader": {
+    "bio": "Beautiful syns, like beautiful things, are the privilege of the rich - Oscar Wilde",
+    "name": "Gonef",
+    "pseudonym": "Dearest-Agenda",
+    "wallet": "0xbacD00C9080A82DeD56f504ee8810AF732B0aB35"
+  },
+  "transaction": {
+    "hash": "0xebf767d1b28663d2275d31551a2fed59beeaa31f756b84e326d96a1f5350c24b"
+  },
+  "value": 469
+}
+,
+{
+  "asset": {
+    "icon": "https://polymarket-upload.s3.us-east-2.amazonaws.com/who-will-trump-pardon-in-2025-sAHIYyGlOHvw.jpg",
+    "id": "97867454888851456088093407633296904767169841881921311368206494730663178733803"
+  },
+  "market": {
+    "condition_id": "0xc1af6d78e5269210bb1d332fc60806e4c4558dba9646713cb0d14d62ba4a5fb6",
+    "event_slug": "who-will-trump-pardon-in-2025",
+    "slug": "will-trump-pardon-roger-ver-in-2025-383",
+    "title": "Will Trump pardon Roger Ver in 2025?"
+  },
+  "timestamp": "2025-10-13T17:31:39-07:00",
+  "trade": {
+    "outcome": "No",
+    "outcome_index": 1,
+    "price": 0.67,
+    "side": "SELL",
+    "size": 525
+  },
+  "trade_timestamp": "2025-10-13 17:31:39",
+  "trader": {
+    "bio": "",
+    "name": "hose",
+    "pseudonym": "",
+    "wallet": "0xCC2982E3fBbcaF9aF9Fa373Fa3AE392Fd9457774"
+  },
+  "transaction": {
+    "hash": "0xebf767d1b28663d2275d31551a2fed59beeaa31f756b84e326d96a1f5350c24b"
+  },
+  "value": 351.75
+}
+,
+{
+  "asset": {
+    "icon": "https://polymarket-upload.s3.us-east-2.amazonaws.com/nfl.png",
+    "id": "18959108866826349833783810516216172919384800898438031659526495847821857557528"
+  },
+  "market": {
+    "condition_id": "0xb4bba8acb4a85c9f4ccd0eec6393e746c0176d271c2d0e52792968a05dd64b0c",
+    "event_slug": "nfl-chi-was-2025-10-13",
+    "slug": "nfl-chi-was-2025-10-13",
+    "title": "Bears vs. Commanders"
+  },
+  "timestamp": "2025-10-13T17:31:49-07:00",
+  "trade": {
+    "outcome": "Bears",
+    "outcome_index": 0,
+    "price": 0.3,
+    "side": "BUY",
+    "size": 506
+  },
+  "trade_timestamp": "2025-10-13 17:31:49",
+  "trader": {
+    "bio": "",
+    "name": "0x07BaEfBC62cf7E6679690C9C184277C1C39DfFFe-1760401002224",
+    "pseudonym": "Thankful-Archeology",
+    "wallet": "0x07BaEfBC62cf7E6679690C9C184277C1C39DfFFe"
+  },
+  "transaction": {
+    "hash": "0x7bd33ca9cf6064076e4369bc9f0eb53807e6abceea0db26f900d0d603e09cf36"
+  },
+  "value": 151.79999999999998
+}
+,
+{
+  "asset": {
+    "icon": "https://polymarket-upload.s3.us-east-2.amazonaws.com/nfl.png",
+    "id": "74764475795121623056006185669021820483304079465092865059622185495692711341808"
+  },
+  "market": {
+    "condition_id": "0xb4bba8acb4a85c9f4ccd0eec6393e746c0176d271c2d0e52792968a05dd64b0c",
+    "event_slug": "nfl-chi-was-2025-10-13",
+    "slug": "nfl-chi-was-2025-10-13",
+    "title": "Bears vs. Commanders"
+  },
+  "timestamp": "2025-10-13T17:31:49-07:00",
+  "trade": {
+    "outcome": "Commanders",
+    "outcome_index": 1,
+    "price": 0.7,
+    "side": "BUY",
+    "size": 406
+  },
+  "trade_timestamp": "2025-10-13 17:31:49",
+  "trader": {
+    "bio": "",
+    "name": "0x2Ea",
+    "pseudonym": "Frayed-Radiator",
+    "wallet": "0x2Ea8E33aAbF9d711066f7C1FB6E2aA02dB1C1fbf"
+  },
+  "transaction": {
+    "hash": "0x7bd33ca9cf6064076e4369bc9f0eb53807e6abceea0db26f900d0d603e09cf36"
+  },
+  "value": 284.2
+}
+,
